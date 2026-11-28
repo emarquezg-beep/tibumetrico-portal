@@ -396,6 +396,12 @@ const jugadoresFiltrados = computed(() => {
     } else if (ordenarPor.value === 'wpa_li') {
       va = a.wpa_li ?? 0
       vb = b.wpa_li ?? 0
+    } else if (ordenarPor.value === 'war') {
+      va = a.war ?? 0
+      vb = b.war ?? 0
+    } else if (ordenarPor.value === 're24') {
+      va = a.re24 ?? 0
+      vb = b.re24 ?? 0
     }
     if (va !== vb) return (va - vb) * mult
     return a.nombre.localeCompare(b.nombre)
@@ -764,7 +770,7 @@ function headshotUrl(pid) {
           </section>
 
           <!-- RETÍCULA ASIMÉTRICA -->
-          <!-- PILARES METODOLÓGICOS FIJADOS (POWER RANKING ? WPA ? oWAR/fWAR) -->
+          <!-- PILARES METODOLÓGICOS FIJADOS (POWER RANKING · WPA · oWAR/fWAR) -->
           <section class="bg-white border-b border-[#D4D4D8] py-10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
@@ -1117,6 +1123,18 @@ function headshotUrl(pid) {
                     Power (0-100)
                   </button>
                   <button
+                    @click="ordenarPor = 'war'"
+                    :class="['px-2.5 py-1 font-bold transition cursor-pointer', ordenarPor === 'war' ? 'bg-[#1E3A5F] text-white' : 'text-[#52525B] hover:text-[#161616]']"
+                  >
+                    WAR {{ metaLvbp.season }}
+                  </button>
+                  <button
+                    @click="ordenarPor = 're24'"
+                    :class="['px-2.5 py-1 font-bold transition cursor-pointer', ordenarPor === 're24' ? 'bg-[#1E3A5F] text-white' : 'text-[#52525B] hover:text-[#161616]']"
+                  >
+                    RE24
+                  </button>
+                  <button
                     @click="ordenarPor = 'wpa'"
                     :class="['px-2.5 py-1 font-bold transition cursor-pointer', ordenarPor === 'wpa' ? 'bg-[#1E3A5F] text-white' : 'text-[#52525B] hover:text-[#161616]']"
                   >
@@ -1162,6 +1180,12 @@ function headshotUrl(pid) {
                     <th class="py-3 px-4">Rol</th>
                     <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPor = 'power'">
                       Power {{ ordenarPor === 'power' ? (ordenDir === 'desc' ? '↓' : '↑') : '' }}
+                    </th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPor = 'war'">
+                      WAR {{ metaLvbp.season }} {{ ordenarPor === 'war' ? (ordenDir === 'desc' ? '↓' : '↑') : '' }}
+                    </th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPor = 're24'">
+                      RE24 {{ ordenarPor === 're24' ? (ordenDir === 'desc' ? '↓' : '↑') : '' }}
                     </th>
                     <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPor = 'wpa'">
                       WPA {{ metaLvbp.season }} {{ ordenarPor === 'wpa' ? (ordenDir === 'desc' ? '↓' : '↑') : '' }}
@@ -1209,6 +1233,15 @@ function headshotUrl(pid) {
                           {{ j.power_ranking.toFixed(1) }}
                         </span>
                       </td>
+                      <td
+                        :title="`oWAR: ${(j.owar ?? 0).toFixed(2)} · fWAR: ${(j.fwar ?? 0).toFixed(2)}`"
+                        :class="['py-3 px-4 text-right font-mono text-xs', colorWpa(j.war)]"
+                      >
+                        {{ j.war > 0 ? '+' : '' }}{{ (j.war ?? 0).toFixed(2) }}
+                      </td>
+                      <td :class="['py-3 px-4 text-right font-mono text-xs', colorWpa((j.re24 ?? 0) / 10)]">
+                        {{ j.re24 > 0 ? '+' : '' }}{{ (j.re24 ?? 0).toFixed(1) }}
+                      </td>
                       <td :class="['py-3 px-4 text-right font-mono text-xs', colorWpa(j.wpa)]">
                         {{ j.wpa > 0 ? '+' : '' }}{{ (j.wpa ?? 0).toFixed(2) }}
                       </td>
@@ -1231,7 +1264,7 @@ function headshotUrl(pid) {
 
                     <!-- Ficha Expandida LVBP -->
                     <tr v-if="expandidoId === j.player_id" class="bg-[#FAFAFA]">
-                      <td colspan="10" class="p-4 md:p-6 border-t border-b border-[#D4D4D8]">
+                      <td colspan="12" class="p-4 md:p-6 border-t border-b border-[#D4D4D8]">
                         <div class="space-y-6">
                           <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#E4E4E7]">
                             <h3 class="text-sm font-extrabold uppercase tracking-wide text-[#161616]">
