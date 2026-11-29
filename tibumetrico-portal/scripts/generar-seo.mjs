@@ -87,12 +87,19 @@ escribirPagina('historico', {
   canonical: `${SITE_URL}/historico`,
 })
 
+escribirPagina('organizaciones', {
+  title: 'Organizaciones LVBP 365 Días · Reservas, MLB, MiLB y LMBP · TIBUMÉTRICO',
+  description: 'Seguimiento completo de las 8 franquicias de la LVBP los 365 días del año: reservas criollas, actividad en MLB, Ligas Menores y Liga Mayor (LMBP).',
+  canonical: `${SITE_URL}/organizaciones`,
+})
+
 // 2. Una pagina pre-renderizada por cada articulo (/articulo/<slug>)
 const urlsSitemap = [
   { loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'daily' },
   { loc: `${SITE_URL}/lvbp`, priority: '0.9', changefreq: 'daily' },
   { loc: `${SITE_URL}/caribe`, priority: '0.9', changefreq: 'daily' },
   { loc: `${SITE_URL}/historico`, priority: '0.85', changefreq: 'daily' },
+  { loc: `${SITE_URL}/organizaciones`, priority: '0.85', changefreq: 'daily' },
 ]
 
 for (const art of TODOS_LOS_ARTICULOS) {

@@ -40,6 +40,10 @@ function actualizarMetaSeo() {
     title = 'Ranking Histórico WAR-LVBP (2015–2026) & RE24 · TIBUMÉTRICO'
     desc = 'Líderes históricos acumulados de oWAR, fWAR y RE24 en la era play-by-play de la LVBP (2015–2026).'
     path = '/historico'
+  } else if (vistaActiva.value === 'organizaciones') {
+    title = 'Organizaciones LVBP 365 Días · Reservas, MLB, MiLB y LMBP · TIBUMÉTRICO'
+    desc = 'Seguimiento completo de las 8 franquicias de la LVBP los 365 días del año: reservas criollas, actividad en MLB, Ligas Menores y Liga Mayor (LMBP).'
+    path = '/organizaciones'
   }
 
   const canonicalUrl = `${base}${path}`
@@ -91,6 +95,9 @@ function sincronizarDesdeUrl() {
     articuloAbierto.value = null
   } else if (path === '/historico') {
     vistaActiva.value = 'historico'
+    articuloAbierto.value = null
+  } else if (path === '/organizaciones') {
+    vistaActiva.value = 'organizaciones'
     articuloAbierto.value = null
   } else {
     vistaActiva.value = 'editorial'
@@ -169,10 +176,11 @@ onMounted(async () => {
   sincronizarDesdeUrl()
   window.addEventListener('popstate', sincronizarDesdeUrl)
   try {
-    const [resLvbp, resCaribe, resHist] = await Promise.all([
+    const [resLvbp, resCaribe, resHist, resOrg] = await Promise.all([
       fetch('/data/portal_jugadores.json', { cache: 'no-store' }),
       fetch('/data/portal_caribe.json', { cache: 'no-store' }).catch(() => null),
       fetch('/data/portal_historico.json', { cache: 'no-store' }).catch(() => null),
+      fetch('/data/portal_organizaciones.json', { cache: 'no-store' }).catch(() => null),
     ])
 
     if (!resLvbp.ok) throw new Error(`HTTP ${resLvbp.status} al cargar LVBP`)
@@ -212,6 +220,15 @@ onMounted(async () => {
         total_jugadores: dataHist.total_jugadores || 0,
       }
       jugadoresHistorico.value = dataHist.jugadores || []
+    }
+    if (resOrg && resOrg.ok) {
+      const dataOrg = await resOrg.json()
+      metaOrganizaciones.value = {
+        season: dataOrg.season || 2026,
+        total_equipos: dataOrg.total_equipos || 8,
+        total_jugadores: dataOrg.total_jugadores || 0,
+      }
+      organizacionesLvbp.value = dataOrg.equipos || []
     }
   } catch (e) {
     error.value = `Error cargando datos del portal: ${e.message}`
@@ -498,6 +515,36 @@ function toggleExpandirHist(pid) {
   expandidoHistId.value = expandidoHistId.value === pid ? null : pid
 }
 
+// Datos Organizaciones LVBP 365 días
+const metaOrganizaciones = ref({ season: 2026, total_equipos: 8, total_jugadores: 0 })
+const organizacionesLvbp = ref([])
+const equipoOrgSeleccionado = ref('Tiburones de La Guaira')
+const busquedaOrg = ref('')
+const filtroNivelOrg = ref('TODOS') // 'TODOS' | 'LVBP' | 'MLB' | 'MILB' | 'LMBP' | 'INACTIVO'
+const filtroRolOrg = ref('TODOS')
+const expandidoOrgId = ref(null)
+
+const orgActualObj = computed(() => {
+  return organizacionesLvbp.value.find((e) => e.equipo === equipoOrgSeleccionado.value) || organizacionesLvbp.value[0] || null
+})
+
+const jugadoresOrgFiltrados = computed(() => {
+  if (!orgActualObj.value) return []
+  const q = busquedaOrg.value.trim().toLowerCase()
+  return (orgActualObj.value.jugadores || []).filter((j) => {
+    if (filtroNivelOrg.value !== 'TODOS' && j.nivel_clave !== filtroNivelOrg.value) return false
+    if (filtroRolOrg.value !== 'TODOS' && j.rol !== filtroRolOrg.value) return false
+    if (q && !j.nombre.toLowerCase().includes(q) && !(j.equipo_actual || '').toLowerCase().includes(q) && !(j.liga_actual || '').toLowerCase().includes(q)) {
+      return false
+    }
+    return true
+  })
+})
+
+function toggleExpandirOrg(pid) {
+  expandidoOrgId.value = expandidoOrgId.value === pid ? null : pid
+}
+
 const resultadoSimulacion = computed(() => {
   const eqA = equiposCaribe.value.find((e) => e.equipo === simEquipoA.value)
   const eqB = equiposCaribe.value.find((e) => e.equipo === simEquipoB.value)
@@ -652,6 +699,19 @@ function headshotUrl(pid) {
             ]"
           >
             Histórico ({{ metaHistorico.desde }}–{{ metaHistorico.hasta }})
+          </button>
+
+          <button
+            v-if="organizacionesLvbp.length > 0"
+            @click="cambiarVista('organizaciones')"
+            :class="[
+              'px-2.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border whitespace-nowrap',
+              vistaActiva === 'organizaciones'
+                ? 'bg-[#2E5A44] text-white border-[#2E5A44]'
+                : 'bg-transparent text-[#52525B] border-transparent hover:text-[#161616] hover:border-[#D4D4D8]',
+            ]"
+          >
+            Organizaciones ({{ metaOrganizaciones.total_jugadores }})
           </button>
 
           <span
@@ -2208,6 +2268,250 @@ function headshotUrl(pid) {
                                 <td class="py-1.5 px-3 text-right text-[#1E3A5F]">{{ det.woba_fip }}</td>
                                 <td :class="['py-1.5 px-3 text-right', colorWpa(det.re24 / 10)]">{{ det.re24 > 0 ? '+' : '' }}{{ det.re24.toFixed(1) }}</td>
                                 <td class="py-1.5 px-3 text-right font-bold text-[#161616]">{{ det.war > 0 ? '+' : '' }}{{ det.war.toFixed(2) }}</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </td>
+                    </tr>
+                  </template>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </template>
+      <!-- ======================================================= -->
+      <!-- VISTA 5: ORGANIZACIONES LVBP 365 DÍAS (RESERVA TOTAL)   -->
+      <!-- ======================================================= -->
+      <template v-else-if="vistaActiva === 'organizaciones'">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+          <!-- Selector de las 8 Organizaciones -->
+          <section class="bg-white border border-[#E4E4E7] p-5 space-y-4">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+              <div>
+                <span class="text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-[#2E5A44]">
+                  Seguimiento 365 Días · {{ metaOrganizaciones.total_jugadores }} Criollos en Reserva
+                </span>
+                <h1 class="text-xl sm:text-2xl font-black tracking-tight text-[#161616]">
+                  Profundidad de Franquicias LVBP (Invierno, MLB, MiLB y Liga Mayor)
+                </h1>
+              </div>
+              <span class="text-xs font-mono text-[#71717A]">Haz clic en una franquicia para inspeccionar su reserva completa</span>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5">
+              <button
+                v-for="(org, idx) in organizacionesLvbp"
+                :key="org.team_id"
+                @click="equipoOrgSeleccionado = org.equipo; expandidoOrgId = null"
+                :class="[
+                  'p-3 text-left border transition cursor-pointer flex flex-col justify-between',
+                  orgActualObj?.equipo === org.equipo
+                    ? 'bg-[#161616] text-white border-[#161616]'
+                    : 'bg-[#F4F4F2] text-[#18181B] border-[#D4D4D8] hover:border-[#161616]',
+                ]"
+              >
+                <div class="flex items-center justify-between text-[10px] font-mono opacity-75">
+                  <span>#{{ idx + 1 }}</span>
+                  <span>Top15: {{ org.rating_top15.toFixed(1) }}</span>
+                </div>
+                <div class="font-bold text-xs leading-snug mt-1.5">{{ org.equipo }}</div>
+                <div class="text-[10px] font-mono opacity-80 mt-2">
+                  {{ org.total_reserva }} peloteros
+                </div>
+              </button>
+            </div>
+          </section>
+
+          <!-- Resumen y Filtros de la Organización Seleccionada -->
+          <section v-if="orgActualObj" class="p-4 bg-white border border-[#E4E4E7] space-y-3">
+            <div class="flex flex-col lg:flex-row gap-3 items-stretch lg:items-center justify-between">
+              <div class="flex-1">
+                <input
+                  v-model="busquedaOrg"
+                  type="text"
+                  :placeholder="`Buscar en reserva de ${orgActualObj.equipo} por nombre, liga o equipo actual...`"
+                  class="w-full px-3.5 py-2 bg-[#F4F4F2] border border-[#D4D4D8] text-sm text-[#18181B] placeholder-[#71717A] focus:outline-none focus:border-[#161616]"
+                />
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <div class="inline-flex flex-wrap bg-[#F4F4F2] p-0.5 border border-[#D4D4D8] text-xs">
+                  <button
+                    v-for="niv in [
+                      { k: 'TODOS', lbl: `Todos (${orgActualObj.total_reserva})` },
+                      { k: 'LVBP', lbl: `LVBP (${orgActualObj.activos_lvbp})` },
+                      { k: 'MLB', lbl: `MLB (${orgActualObj.en_mlb})` },
+                      { k: 'MILB', lbl: `MiLB (${orgActualObj.en_milb})` },
+                      { k: 'LMBP', lbl: `LMBP (${orgActualObj.en_lmbp})` },
+                      { k: 'INACTIVO', lbl: 'Sin juego 2026' }
+                    ]"
+                    :key="niv.k"
+                    @click="filtroNivelOrg = niv.k"
+                    :class="['px-2.5 py-1 font-semibold transition cursor-pointer whitespace-nowrap', filtroNivelOrg === niv.k ? 'bg-[#2E5A44] text-white' : 'text-[#52525B] hover:text-[#161616]']"
+                  >
+                    {{ niv.lbl }}
+                  </button>
+                </div>
+
+                <div class="inline-flex bg-[#F4F4F2] p-0.5 border border-[#D4D4D8] text-xs">
+                  <button
+                    v-for="r in ['TODOS', 'Bateador', 'Lanzador']"
+                    :key="r"
+                    @click="filtroRolOrg = r"
+                    :class="['px-2.5 py-1 font-semibold transition cursor-pointer', filtroRolOrg === r ? 'bg-[#161616] text-white' : 'text-[#52525B] hover:text-[#161616]']"
+                  >
+                    {{ r === 'TODOS' ? 'Todos' : r + 'es' }}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="text-xs font-mono text-[#71717A] flex justify-between items-center pt-1">
+              <span>Mostrando {{ jugadoresOrgFiltrados.length }} peloteros de {{ orgActualObj.equipo }}</span>
+              <span>Ordenado por Power Ranking Interliga (0–100)</span>
+            </div>
+          </section>
+
+          <!-- Tabla de Reserva Organizacional -->
+          <section v-if="orgActualObj" class="bg-white border border-[#E4E4E7] overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-[#D4D4D8] text-[10px] font-bold uppercase tracking-wider text-[#52525B] bg-[#F4F4F2]">
+                    <th class="py-3 px-4 w-12">#</th>
+                    <th class="py-3 px-4">Pelotero</th>
+                    <th class="py-3 px-4">Estado LVBP</th>
+                    <th class="py-3 px-4">Liga & Equipo Actual</th>
+                    <th class="py-3 px-4">Actuación Reciente</th>
+                    <th class="py-3 px-4 text-right">Equiv. LVBP</th>
+                    <th class="py-3 px-4 text-right">Muestra 4A</th>
+                    <th class="py-3 px-4 text-right">Power Rating</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#E4E4E7] text-sm">
+                  <template v-for="(j, idx) in jugadoresOrgFiltrados" :key="j.player_id">
+                    <tr @click="toggleExpandirOrg(j.player_id)" class="hover:bg-[#F4F4F2]/70 transition cursor-pointer">
+                      <td class="py-3 px-4 font-mono text-xs text-[#71717A]">{{ idx + 1 }}</td>
+                      <td class="py-3 px-4">
+                        <div class="flex items-center gap-3">
+                          <img :src="headshotUrl(j.player_id)" :alt="j.nombre" class="w-9 h-9 rounded-full object-cover bg-[#F4F4F2] border border-[#E4E4E7] shrink-0" loading="lazy" />
+                          <div>
+                            <div class="font-bold text-[#161616] leading-tight">{{ j.nombre }}</div>
+                            <div class="text-[11px] font-mono text-[#71717A]">{{ j.pos }} · {{ j.rol }}</div>
+                          </div>
+                        </div>
+                      </td>
+                      <td class="py-3 px-4">
+                        <span
+                          :class="[
+                            'inline-block px-2 py-0.5 text-[10px] font-mono font-bold uppercase border',
+                            j.estado_lvbp === 'Activo'
+                              ? 'bg-[#2E5A44]/10 text-[#2E5A44] border-[#2E5A44]/30'
+                              : j.estado_lvbp === 'Anunciado'
+                                ? 'bg-[#1E3A5F]/10 text-[#1E3A5F] border-[#1E3A5F]/30'
+                                : 'bg-[#F4F4F2] text-[#71717A] border-[#D4D4D8]',
+                          ]"
+                        >
+                          {{ j.estado_lvbp }}
+                        </span>
+                      </td>
+                      <td class="py-3 px-4">
+                        <div class="text-xs font-bold text-[#161616]">{{ j.liga_actual }}</div>
+                        <div class="text-[11px] text-[#52525B]">{{ j.equipo_actual }}</div>
+                      </td>
+                      <td class="py-3 px-4 font-mono text-xs text-[#3F3F46] whitespace-nowrap">{{ j.resumen_actual }}</td>
+                      <td class="py-3 px-4 text-right font-mono text-xs text-[#52525B] whitespace-nowrap">
+                        <template v-if="j.rol === 'Lanzador'">{{ j.kbb_eq != null ? j.kbb_eq.toFixed(1) + '% K-BB' : '—' }}</template>
+                        <template v-else>{{ j.ops_eq != null ? j.ops_eq.toFixed(3) + ' OPS' : '—' }}</template>
+                      </td>
+                      <td class="py-3 px-4 text-right font-mono text-xs text-[#71717A] whitespace-nowrap">
+                        {{ j.rol === 'Lanzador' ? j.bf_4y + ' BF' : j.pa_4y + ' PA' }}
+                      </td>
+                      <td class="py-3 px-4 text-right">
+                        <span :class="['inline-block px-2.5 py-0.5 font-mono font-bold text-xs border', badgeRating(j.power_ranking)]">
+                          {{ j.power_ranking.toFixed(1) }}
+                        </span>
+                      </td>
+                    </tr>
+
+                    <!-- Expediente completo multi-liga al hacer clic -->
+                    <tr v-if="expandidoOrgId === j.player_id" class="bg-[#FAFAFA]">
+                      <td colspan="8" class="p-4 md:p-6 border-t border-b border-[#D4D4D8] space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                          <div class="text-xs font-extrabold uppercase tracking-wider text-[#161616]">
+                            Expediente Completo Multi-Liga · {{ j.nombre }}
+                          </div>
+                          <div class="text-[11px] font-mono text-[#71717A]">
+                            Asignación: {{ j.fuente_asignacion }}
+                            <template v-if="j.historial_equipos?.length">
+                              · Movimientos: {{ j.historial_equipos.map(m => `${m.de} → ${m.a}`).join(', ') }}
+                            </template>
+                          </div>
+                        </div>
+
+                        <div v-if="j.historial_bateo?.length" class="overflow-x-auto bg-white border border-[#D4D4D8]">
+                          <div class="px-3 py-1.5 bg-[#F4F4F2] border-b border-[#D4D4D8] text-[10px] font-bold uppercase tracking-wider text-[#52525B]">
+                            Historial de Bateo (MLB, MiLB, LMBP, LVBP)
+                          </div>
+                          <table class="w-full text-xs text-left whitespace-nowrap">
+                            <thead class="bg-[#FAFAFA] text-[#52525B] uppercase text-[10px] border-b border-[#E4E4E7]">
+                              <tr>
+                                <th class="py-1.5 px-3">Temp.</th>
+                                <th class="py-1.5 px-3">Liga</th>
+                                <th class="py-1.5 px-3">Equipo</th>
+                                <th class="py-1.5 px-3 text-right">PA</th>
+                                <th class="py-1.5 px-3 text-right">AVG</th>
+                                <th class="py-1.5 px-3 text-right">OBP</th>
+                                <th class="py-1.5 px-3 text-right">SLG</th>
+                                <th class="py-1.5 px-3 text-right">OPS</th>
+                                <th class="py-1.5 px-3 text-right">HR</th>
+                              </tr>
+                            </thead>
+                            <tbody class="divide-y divide-[#E4E4E7] font-mono">
+                              <tr v-for="(b, bIdx) in j.historial_bateo" :key="bIdx">
+                                <td class="py-1.5 px-3 font-bold">{{ b.season }}</td>
+                                <td class="py-1.5 px-3 font-sans text-[#1E3A5F] font-semibold">{{ b.liga }}</td>
+                                <td class="py-1.5 px-3 font-sans">{{ b.equipo }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ b.pa }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ Number(b.avg || 0).toFixed(3) }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ Number(b.obp || 0).toFixed(3) }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ Number(b.slg || 0).toFixed(3) }}</td>
+                                <td class="py-1.5 px-3 text-right font-bold">{{ Number(b.ops || 0).toFixed(3) }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ b.hr }}</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+
+                        <div v-if="j.historial_pitcheo?.length" class="overflow-x-auto bg-white border border-[#D4D4D8]">
+                          <div class="px-3 py-1.5 bg-[#F4F4F2] border-b border-[#D4D4D8] text-[10px] font-bold uppercase tracking-wider text-[#52525B]">
+                            Historial de Pitcheo (MLB, MiLB, LMBP, LVBP)
+                          </div>
+                          <table class="w-full text-xs text-left whitespace-nowrap">
+                            <thead class="bg-[#FAFAFA] text-[#52525B] uppercase text-[10px] border-b border-[#E4E4E7]">
+                              <tr>
+                                <th class="py-1.5 px-3">Temp.</th>
+                                <th class="py-1.5 px-3">Liga</th>
+                                <th class="py-1.5 px-3">Equipo</th>
+                                <th class="py-1.5 px-3 text-right">IP</th>
+                                <th class="py-1.5 px-3 text-right">ERA</th>
+                                <th class="py-1.5 px-3 text-right">WHIP</th>
+                                <th class="py-1.5 px-3 text-right">K</th>
+                                <th class="py-1.5 px-3 text-right">BB</th>
+                              </tr>
+                            </thead>
+                            <tbody class="divide-y divide-[#E4E4E7] font-mono">
+                              <tr v-for="(p, pIdx) in j.historial_pitcheo" :key="pIdx">
+                                <td class="py-1.5 px-3 font-bold">{{ p.season }}</td>
+                                <td class="py-1.5 px-3 font-sans text-[#1E3A5F] font-semibold">{{ p.liga }}</td>
+                                <td class="py-1.5 px-3 font-sans">{{ p.equipo }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ p.ip }}</td>
+                                <td class="py-1.5 px-3 text-right font-bold">{{ Number(p.era || 0).toFixed(2) }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ Number(p.whip || 0).toFixed(2) }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ p.k }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ p.bb }}</td>
                               </tr>
                             </tbody>
                           </table>

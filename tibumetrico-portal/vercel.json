@@ -6,6 +6,7 @@
     { "source": "/caribe", "destination": "/caribe/index.html" },
     { "source": "/historico", "destination": "/historico/index.html" },
     { "source": "/publicar", "destination": "/publicar/index.html" },
+    { "source": "/organizaciones", "destination": "/organizaciones/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
