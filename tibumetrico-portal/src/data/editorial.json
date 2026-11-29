@@ -406,7 +406,12 @@
           "tipo": "parrafo",
           "texto": "Margarita es el ejemplo perfecto de por qué la sabermetría separa el talento del resultado. Su plantilla sigue teniendo la profundidad ofensiva para competir de tú a tú en el Caribe, pero mientras su cuerpo de lanzadores no reduzca un WHIP colectivo de 1.71 ni contenga el daño en entradas tardías, el talento proyectado seguirá atrapado en el fondo de la tabla."
         }
-      ]
+      ],
+      "metricaArte": {
+        "valor": "-3.23 WPA",
+        "sub": "Impacto neto en victorias",
+        "acento": "terracotta"
+      }
     },
     {
       "id": "que-es-re24-lvbp-matriz-estados-metodologia",

@@ -103,7 +103,20 @@ const cargando = ref(true)
 const error = ref(null)
 
 // Datos LVBP
-const metaLvbp = ref({ season: 2026, fecha_corte: '', total_activos: 0, total_anunciados: 0, total_importados: 0 })
+const metaLvbp = ref({ season: 2026, fecha_corte: '', generado_utc: '', total_activos: 0, total_anunciados: 0, total_importados: 0 })
+
+const etiquetaActualizacion = computed(() => {
+  if (metaLvbp.value.generado_utc) {
+    const dt = new Date(metaLvbp.value.generado_utc)
+    if (!Number.isNaN(dt.getTime())) {
+      const fecha = dt.toLocaleDateString('es-VE', { day: '2-digit', month: 'short', year: 'numeric' })
+      const hora = dt.toLocaleTimeString('es-VE', { hour: '2-digit', minute: '2-digit', hour12: true })
+      return `${fecha} · ${hora}`
+    }
+  }
+  return metaLvbp.value.fecha_corte || 'SIN FECHA'
+})
+
 const jugadoresLvbp = ref([])
 
 // Datos Caribe
@@ -149,6 +162,7 @@ onMounted(async () => {
     metaLvbp.value = {
       season: dataLvbp.season,
       fecha_corte: dataLvbp.fecha_corte,
+      generado_utc: dataLvbp.generado_utc || '',
       total_activos: dataLvbp.total_activos,
       total_anunciados: dataLvbp.total_anunciados,
       total_importados: dataLvbp.total_importados || 0,
@@ -575,9 +589,12 @@ function headshotUrl(pid) {
             <span>Caribe · 4 Ligas</span>
             <span class="text-[10px] opacity-75">({{ metaCaribe.total_equipos }})</span>
           </button>
-
-          <span class="hidden lg:inline-block pl-3 ml-1 border-l border-[#D4D4D8] text-[11px] font-mono text-[#52525B]">
-            CORTE {{ metaLvbp.fecha_corte || 'HOY' }}
+          <span
+            title="Última sincronización automática de datos"
+            class="inline-flex items-center gap-1.5 pl-3 ml-1 border-l border-[#D4D4D8] text-[11px] font-mono text-[#52525B]"
+          >
+            <span class="w-1.5 h-1.5 rounded-full bg-[#2E5A44]"></span>
+            ACT. {{ etiquetaActualizacion }}
           </span>
         </nav>
       </div>
@@ -894,14 +911,14 @@ function headshotUrl(pid) {
                     <div
                       :class="[
                         'p-6 border-b border-[#E4E4E7] flex flex-col justify-between h-44',
-                        art.metricaArte.acento === 'terracotta' ? 'bg-[#161616] text-white' : 'bg-[#1E3A5F] text-white',
+                        art.metricaArte?.acento === 'terracotta' ? 'bg-[#161616] text-white' : 'bg-[#1E3A5F] text-white',
                       ]"
                     >
                       <span class="text-[10px] font-mono uppercase tracking-[0.2em] opacity-75">
-                        {{ art.metricaArte.sub }}
+                        {{ art.metricaArte?.sub || art.categoria }}
                       </span>
                       <div class="text-4xl font-black font-mono tracking-tight">
-                        {{ art.metricaArte.valor }}
+                        {{ art.metricaArte?.valor || art.datoDestacado?.cifra || 'LVBP' }}
                       </div>
                     </div>
 
