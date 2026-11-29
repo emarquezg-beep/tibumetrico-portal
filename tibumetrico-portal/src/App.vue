@@ -36,6 +36,10 @@ function actualizarMetaSeo() {
     title = 'Power Ranking Serie del Caribe (4 Ligas) & Simulador ? TIBUMÉTRICO'
     desc = 'Ranking unificado de las 32 franquicias de LVBP, LIDOM, LMP y LBPRC bajo una misma escala y simulador de duelos interligas.'
     path = '/caribe'
+  } else if (vistaActiva.value === 'historico') {
+    title = 'Ranking Histórico WAR-LVBP (2015–2026) & RE24 · TIBUMÉTRICO'
+    desc = 'Líderes históricos acumulados de oWAR, fWAR y RE24 en la era play-by-play de la LVBP (2015–2026).'
+    path = '/historico'
   }
 
   const canonicalUrl = `${base}${path}`
@@ -85,6 +89,9 @@ function sincronizarDesdeUrl() {
   } else if (path === '/caribe') {
     vistaActiva.value = 'caribe'
     articuloAbierto.value = null
+  } else if (path === '/historico') {
+    vistaActiva.value = 'historico'
+    articuloAbierto.value = null
   } else {
     vistaActiva.value = 'editorial'
     articuloAbierto.value = null
@@ -124,6 +131,16 @@ const metaCaribe = ref({ season: 2026, total_equipos: 0, total_jugadores: 0, tot
 const equiposCaribe = ref([])
 const jugadoresCaribe = ref([])
 
+// Datos Histórico WAR (2015-2026)
+const metaHistorico = ref({ desde: 2015, hasta: 2026, total_jugadores: 0 })
+const jugadoresHistorico = ref([])
+const busquedaHist = ref('')
+const filtroEquipoHist = ref('TODOS')
+const filtroRolHist = ref('TODOS')
+const ordenarPorHist = ref('war') // 'war' | 'owar' | 'fwar' | 're24' | 'temporadas'
+const ordenDirHist = ref('desc')
+const expandidoHistId = ref(null)
+
 // Filtros y Ordenamiento LVBP
 const busqueda = ref('')
 const filtroEquipo = ref('TODOS')
@@ -155,6 +172,7 @@ onMounted(async () => {
     const [resLvbp, resCaribe] = await Promise.all([
       fetch('/data/portal_jugadores.json', { cache: 'no-store' }),
       fetch('/data/portal_caribe.json', { cache: 'no-store' }).catch(() => null),
+      fetch('/data/portal_historico.json', { cache: 'no-store' }).catch(() => null),
     ])
 
     if (!resLvbp.ok) throw new Error(`HTTP ${resLvbp.status} al cargar LVBP`)
@@ -185,6 +203,15 @@ onMounted(async () => {
         const rivalOtraLiga = equiposCaribe.value.find((e) => e.liga !== equiposCaribe.value[0].liga)
         simEquipoB.value = rivalOtraLiga ? rivalOtraLiga.equipo : equiposCaribe.value[1].equipo
       }
+    }
+    if (resHist && resHist.ok) {
+      const dataHist = await resHist.json()
+      metaHistorico.value = {
+        desde: dataHist.desde || 2015,
+        hasta: dataHist.hasta || 2026,
+        total_jugadores: dataHist.total_jugadores || 0,
+      }
+      jugadoresHistorico.value = dataHist.jugadores || []
     }
   } catch (e) {
     error.value = `Error cargando datos del portal: ${e.message}`
@@ -447,6 +474,30 @@ const jugadoresCaribeFiltrados = computed(() => {
     .slice(0, 250)
 })
 
+const jugadoresHistoricoFiltrados = computed(() => {
+  const q = busquedaHist.value.trim().toLowerCase()
+  const lista = jugadoresHistorico.value.filter((j) => {
+    if (filtroRolHist.value !== 'TODOS' && j.rol !== filtroRolHist.value) return false
+    if (filtroEquipoHist.value !== 'TODOS' && !(j.equipos || []).includes(filtroEquipoHist.value)) return false
+    if (q && !j.nombre.toLowerCase().includes(q) && !(j.equipos || []).join(' ').toLowerCase().includes(q)) return false
+    return true
+  })
+
+  const mult = ordenDirHist.value === 'desc' ? -1 : 1
+  return [...lista]
+    .sort((a, b) => {
+      const va = a[ordenarPorHist.value] ?? 0
+      const vb = b[ordenarPorHist.value] ?? 0
+      if (va !== vb) return (va - vb) * mult
+      return a.nombre.localeCompare(b.nombre)
+    })
+    .slice(0, 200)
+})
+
+function toggleExpandirHist(pid) {
+  expandidoHistId.value = expandidoHistId.value === pid ? null : pid
+}
+
 const resultadoSimulacion = computed(() => {
   const eqA = equiposCaribe.value.find((e) => e.equipo === simEquipoA.value)
   const eqB = equiposCaribe.value.find((e) => e.equipo === simEquipoB.value)
@@ -588,6 +639,18 @@ function headshotUrl(pid) {
           >
             <span>Caribe · 4 Ligas</span>
             <span class="text-[10px] opacity-75">({{ metaCaribe.total_equipos }})</span>
+          </button>
+          <button
+            v-if="jugadoresHistorico.length > 0"
+            @click="cambiarVista('historico')"
+            :class="[
+              'px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border',
+              vistaActiva === 'historico'
+                ? 'bg-[#B84A39] text-white border-[#B84A39]'
+                : 'bg-transparent text-[#52525B] border-transparent hover:text-[#161616] hover:border-[#D4D4D8]',
+            ]"
+          >
+            Histórico ({{ metaHistorico.desde }}–{{ metaHistorico.hasta }})
           </button>
           <span
             title="Última sincronización automática de datos"
@@ -1961,6 +2024,191 @@ function headshotUrl(pid) {
                               </table>
                             </div>
                           </div>
+                        </div>
+                      </td>
+                    </tr>
+                  </template>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </template>
+      <!-- ======================================================= -->
+      <!-- VISTA 4: RANKING HISTÓRICO WAR-LVBP (2015–2026)         -->
+      <!-- ======================================================= -->
+      <template v-else-if="vistaActiva === 'historico'">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+          <!-- Cabecera de contexto metodológico -->
+          <section class="bg-[#161616] text-white p-6 sm:p-8 border border-[#27272A]">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div>
+                <span class="text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-[#A1A1AA]">
+                  Era Play-by-Play Oficial · {{ metaHistorico.desde }}–{{ metaHistorico.hasta }}
+                </span>
+                <h1 class="text-2xl sm:text-3xl font-black tracking-tight mt-1">
+                  Líderes Históricos Acumulados · WAR & RE24 LVBP
+                </h1>
+                <p class="text-xs sm:text-sm text-[#D4D4D8] mt-2 max-w-3xl leading-relaxed">
+                  Acumulado de carrera sobre {{ metaHistorico.total_jugadores.toLocaleString() }} peloteros con registro jugada por jugada desde 2015. Combina oWAR (bateo ajustado por parque, corrido de bases y posición) y fWAR (FIP con apalancamiento gmLI).
+                </p>
+              </div>
+              <div class="bg-[#202023] border border-[#2E2E32] px-5 py-3.5 shrink-0">
+                <div class="text-[10px] font-mono uppercase tracking-wider text-[#A1A1AA]">Muestra Auditada</div>
+                <div class="text-2xl font-black font-mono text-white mt-0.5">12 Temporadas</div>
+                <div class="text-[11px] font-mono text-[#A1A1AA]">189,931 PA · 43,613 Innings</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Filtros y Ordenamiento -->
+          <section class="p-4 bg-white border border-[#E4E4E7] space-y-3">
+            <div class="flex flex-col lg:flex-row gap-3 items-stretch lg:items-center justify-between">
+              <div class="flex-1">
+                <input
+                  v-model="busquedaHist"
+                  type="text"
+                  placeholder="Buscar pelotero histórico por nombre o franquicia (ej. Gorkys, Lara, Tiburones)..."
+                  class="w-full px-3.5 py-2 bg-[#F4F4F2] border border-[#D4D4D8] text-sm text-[#18181B] placeholder-[#71717A] focus:outline-none focus:border-[#161616]"
+                />
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <select v-model="filtroEquipoHist" class="px-3 py-2 bg-[#F4F4F2] border border-[#D4D4D8] text-xs font-semibold text-[#18181B] focus:outline-none focus:border-[#161616]">
+                  <option value="TODOS">Todas las franquicias</option>
+                  <option v-for="eq in ['Zulia', 'Lara', 'Caribes', 'Leones', 'Magallanes', 'Bravos', 'Tiburones', 'Tigres']" :key="eq" :value="eq">{{ eq }}</option>
+                </select>
+
+                <div class="inline-flex bg-[#F4F4F2] p-0.5 border border-[#D4D4D8] text-xs">
+                  <button
+                    v-for="r in ['TODOS', 'Bateador', 'Lanzador']"
+                    :key="r"
+                    @click="filtroRolHist = r"
+                    :class="['px-2.5 py-1 font-semibold transition cursor-pointer', filtroRolHist === r ? 'bg-[#161616] text-white' : 'text-[#52525B] hover:text-[#161616]']"
+                  >
+                    {{ r === 'TODOS' ? 'Todos' : r + 'es' }}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-[#E4E4E7] flex flex-wrap items-center justify-between gap-3 text-xs">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-bold uppercase tracking-wider text-[10px] text-[#52525B]">Ordenar acumulado por:</span>
+                <div class="inline-flex bg-[#F4F4F2] p-0.5 border border-[#D4D4D8]">
+                  <button
+                    v-for="opt in [
+                      { k: 'war', lbl: 'WAR Total' },
+                      { k: 'owar', lbl: 'oWAR' },
+                      { k: 'fwar', lbl: 'fWAR' },
+                      { k: 're24', lbl: 'RE24' },
+                      { k: 'temporadas', lbl: 'Temporadas' }
+                    ]"
+                    :key="opt.k"
+                    @click="ordenarPorHist = opt.k"
+                    :class="['px-2.5 py-1 font-bold transition cursor-pointer', ordenarPorHist === opt.k ? 'bg-[#B84A39] text-white' : 'text-[#52525B] hover:text-[#161616]']"
+                  >
+                    {{ opt.lbl }}
+                  </button>
+                </div>
+
+                <button
+                  @click="ordenDirHist = ordenDirHist === 'desc' ? 'asc' : 'desc'"
+                  class="px-2.5 py-1 bg-[#F4F4F2] border border-[#D4D4D8] font-semibold text-[#161616] hover:border-[#161616] transition cursor-pointer"
+                >
+                  {{ ordenDirHist === 'desc' ? '↓ Mayor a menor' : '↑ Menor a mayor' }}
+                </button>
+              </div>
+
+              <span class="text-[#71717A] font-mono">Mostrando Top {{ jugadoresHistoricoFiltrados.length }}</span>
+            </div>
+          </section>
+
+          <!-- Tabla Histórica -->
+          <section class="bg-white border border-[#E4E4E7] overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-[#D4D4D8] text-[10px] font-bold uppercase tracking-wider text-[#52525B] bg-[#F4F4F2]">
+                    <th class="py-3 px-4 w-12">#</th>
+                    <th class="py-3 px-4">Pelotero</th>
+                    <th class="py-3 px-4">Franquicias</th>
+                    <th class="py-3 px-4 text-center">Temp.</th>
+                    <th class="py-3 px-4 text-right">Volumen</th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPorHist = 'owar'">oWAR</th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPorHist = 'fwar'">fWAR</th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPorHist = 'war'">WAR Total</th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPorHist = 're24'">RE24</th>
+                    <th class="py-3 px-4 text-right">Pico Temp.</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#E4E4E7] text-sm">
+                  <template v-for="(j, idx) in jugadoresHistoricoFiltrados" :key="j.player_id">
+                    <tr @click="toggleExpandirHist(j.player_id)" class="hover:bg-[#F4F4F2]/70 transition cursor-pointer">
+                      <td class="py-3 px-4 font-mono text-xs text-[#71717A]">{{ idx + 1 }}</td>
+                      <td class="py-3 px-4">
+                        <div class="flex items-center gap-3">
+                          <img :src="headshotUrl(j.player_id)" :alt="j.nombre" class="w-9 h-9 rounded-full object-cover bg-[#F4F4F2] border border-[#E4E4E7] shrink-0" loading="lazy" />
+                          <div>
+                            <div class="font-bold text-[#161616] leading-tight">{{ j.nombre }}</div>
+                            <div class="text-[11px] font-mono text-[#71717A]">{{ j.pos }} · {{ j.desde }}–{{ j.hasta }}</div>
+                          </div>
+                        </div>
+                      </td>
+                      <td class="py-3 px-4 text-xs font-medium text-[#3F3F46]">{{ (j.equipos || []).join(' / ') }}</td>
+                      <td class="py-3 px-4 text-center font-mono text-xs text-[#52525B]">{{ j.temporadas }}</td>
+                      <td class="py-3 px-4 text-right font-mono text-xs text-[#52525B]">
+                        <template v-if="j.rol === 'Lanzador'">{{ j.ip }} IP · {{ j.k }} K</template>
+                        <template v-else>{{ j.pa.toLocaleString() }} PA · {{ j.hr }} HR</template>
+                      </td>
+                      <td class="py-3 px-4 text-right font-mono text-xs text-[#52525B]">{{ j.owar.toFixed(2) }}</td>
+                      <td class="py-3 px-4 text-right font-mono text-xs text-[#52525B]">{{ j.fwar.toFixed(2) }}</td>
+                      <td class="py-3 px-4 text-right">
+                        <span class="inline-block px-2.5 py-0.5 font-mono font-bold text-xs bg-[#1E3A5F]/10 text-[#1E3A5F] border border-[#1E3A5F]/25">
+                          {{ j.war > 0 ? '+' : '' }}{{ j.war.toFixed(2) }}
+                        </span>
+                      </td>
+                      <td :class="['py-3 px-4 text-right font-mono text-xs', colorWpa(j.re24 / 15)]">
+                        {{ j.re24 > 0 ? '+' : '' }}{{ j.re24.toFixed(1) }}
+                      </td>
+                      <td class="py-3 px-4 text-right font-mono text-xs text-[#18181B]">
+                        <template v-if="j.mejor_temp">
+                          <strong>{{ j.mejor_temp.war.toFixed(2) }}</strong> <span class="text-[#71717A]">({{ j.mejor_temp.season }})</span>
+                        </template>
+                      </td>
+                    </tr>
+
+                    <!-- Desglose temporada por temporada -->
+                    <tr v-if="expandidoHistId === j.player_id" class="bg-[#FAFAFA]">
+                      <td colspan="10" class="p-4 md:p-6 border-t border-b border-[#D4D4D8]">
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-[#161616] mb-3">
+                          Desglose por Temporada · {{ j.nombre }}
+                        </div>
+                        <div class="overflow-x-auto bg-white border border-[#D4D4D8]">
+                          <table class="w-full text-xs text-left whitespace-nowrap">
+                            <thead class="bg-[#F4F4F2] text-[#52525B] uppercase text-[10px] border-b border-[#D4D4D8]">
+                              <tr>
+                                <th class="py-2 px-3">Temp.</th>
+                                <th class="py-2 px-3">Equipo</th>
+                                <th class="py-2 px-3">Rol</th>
+                                <th class="py-2 px-3 text-right">Volumen</th>
+                                <th class="py-2 px-3 text-right">Eficiencia</th>
+                                <th class="py-2 px-3 text-right">RE24</th>
+                                <th class="py-2 px-3 text-right">WAR</th>
+                              </tr>
+                            </thead>
+                            <tbody class="divide-y divide-[#E4E4E7] font-mono">
+                              <tr v-for="(det, dIdx) in j.detalle" :key="dIdx">
+                                <td class="py-1.5 px-3 font-bold text-[#161616]">{{ det.season }}</td>
+                                <td class="py-1.5 px-3 font-sans text-[#3F3F46]">{{ det.equipo }}</td>
+                                <td class="py-1.5 px-3 font-sans text-[#52525B]">{{ det.tipo }}</td>
+                                <td class="py-1.5 px-3 text-right">{{ det.vol }}</td>
+                                <td class="py-1.5 px-3 text-right text-[#1E3A5F]">{{ det.woba_fip }}</td>
+                                <td :class="['py-1.5 px-3 text-right', colorWpa(det.re24 / 10)]">{{ det.re24 > 0 ? '+' : '' }}{{ det.re24.toFixed(1) }}</td>
+                                <td class="py-1.5 px-3 text-right font-bold text-[#161616]">{{ det.war > 0 ? '+' : '' }}{{ det.war.toFixed(2) }}</td>
+                              </tr>
+                            </tbody>
+                          </table>
                         </div>
                       </td>
                     </tr>
