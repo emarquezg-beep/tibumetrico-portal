@@ -1,9 +1,18 @@
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
-    return res.status(405).json({ error: 'Método no permitido' })
+    return res.status(405).json({ error: 'M?todo no permitido' })
   }
 
-  const { password, destino, articulo, notaBreve } = req.body || {}
+  let body = req.body
+  if (typeof body === 'string') {
+    try {
+      body = JSON.parse(body)
+    } catch {
+      return res.status(400).json({ error: 'Cuerpo JSON inv?lido' })
+    }
+  }
+
+  const { password, destino, articulo, notaBreve } = body || {}
   const expectedPassword = process.env.EDITOR_PASSWORD
 
   if (!expectedPassword || password !== expectedPassword) {
@@ -28,14 +37,13 @@ export default async function handler(req, res) {
   }
 
   try {
-    // 1. Obtener archivo actual y su SHA desde GitHub
     const getResp = await fetch(
       `https://api.github.com/repos/${owner}/${repo}/contents/${filePath}?ref=${branch}`,
       { headers: ghHeaders }
     )
     if (!getResp.ok) {
       const errTxt = await getResp.text()
-      return res.status(502).json({ error: `Error leyendo GitHub: ${errTxt}` })
+      return res.status(502).json({ error: `Error leyendo GitHub (${getResp.status}): ${errTxt}` })
     }
     const fileData = await getResp.json()
     const currentJsonStr = Buffer.from(fileData.content, 'base64').toString('utf-8')
@@ -51,17 +59,16 @@ export default async function handler(req, res) {
       commitMsg = `Publicar nota breve: ${notaBreve.titulo.slice(0, 50)}`
     } else {
       if (!articulo || !articulo.titulo || !articulo.slug || !Array.isArray(articulo.contenido)) {
-        return res.status(400).json({ error: 'El artículo está incompleto' })
+        return res.status(400).json({ error: 'El art?culo est? incompleto' })
       }
 
       if (destino === 'principal') {
-        // Mover el principal anterior a destacados si existe
         if (editorial.principal) {
           const anterior = {
             ...editorial.principal,
             metricaArte: editorial.principal.metricaArte || {
               valor: editorial.principal.datoDestacado?.cifra || 'LVBP',
-              sub: 'Investigación previa',
+              sub: 'Investigaci?n previa',
               acento: 'navy',
             },
           }
@@ -80,25 +87,22 @@ export default async function handler(req, res) {
                 ...f,
                 ...articulo,
                 numero: num,
-                estadoBadge: 'FIJADO · METODOLOGÍA ACTIVA',
+                estadoBadge: 'FIJADO ? METODOLOG?A ACTIVA',
                 publicado: true,
               }
             : f
         )
-        commitMsg = `Publicar guía metodológica #${num}: ${articulo.slug}`
+        commitMsg = `Publicar gu?a metodol?gica #${num}: ${articulo.slug}`
       } else {
-        // Destacados por defecto
         editorial.destacados = [
           articulo,
           ...(editorial.destacados || []).filter((a) => a.slug !== articulo.slug),
         ]
-        commitMsg = `Publicar artículo: ${articulo.slug}`
+        commitMsg = `Publicar art?culo: ${articulo.slug}`
       }
     }
 
-    // 2. Guardar nuevo JSON en GitHub (dispara deploy automatico en Vercel)
-    const updatedBase64 = Buffer.from(JSON.stringify(editorial, null, 2) + '
-', 'utf-8').toString('base64')
+    const updatedBase64 = Buffer.from(JSON.stringify(editorial, null, 2) + '\n', 'utf-8').toString('base64')
     const putResp = await fetch(
       `https://api.github.com/repos/${owner}/${repo}/contents/${filePath}`,
       {
@@ -115,7 +119,7 @@ export default async function handler(req, res) {
 
     if (!putResp.ok) {
       const errPut = await putResp.text()
-      return res.status(502).json({ error: `Error escribiendo en GitHub: ${errPut}` })
+      return res.status(502).json({ error: `Error escribiendo en GitHub (${putResp.status}): ${errPut}` })
     }
 
     const putData = await putResp.json()

@@ -182,7 +182,13 @@ async function publicarArticulo() {
         articulo: payloadArticulo,
       }),
     })
-    const data = await resp.json()
+    const rawText = await resp.text()
+    let data = {}
+    try {
+      data = JSON.parse(rawText)
+    } catch {
+      throw new Error(rawText.slice(0, 200) || `Error HTTP ${resp.status}`)
+    }
     if (!resp.ok) {
       throw new Error(data.error || 'No se pudo publicar')
     }
