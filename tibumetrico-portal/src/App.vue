@@ -169,7 +169,7 @@ onMounted(async () => {
   sincronizarDesdeUrl()
   window.addEventListener('popstate', sincronizarDesdeUrl)
   try {
-    const [resLvbp, resCaribe] = await Promise.all([
+    const [resLvbp, resCaribe, resHist] = await Promise.all([
       fetch('/data/portal_jugadores.json', { cache: 'no-store' }),
       fetch('/data/portal_caribe.json', { cache: 'no-store' }).catch(() => null),
       fetch('/data/portal_historico.json', { cache: 'no-store' }).catch(() => null),
