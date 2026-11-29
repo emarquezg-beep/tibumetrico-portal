@@ -593,20 +593,20 @@ function headshotUrl(pid) {
     <!-- CABECERA EDITORIAL MINIMALISTA -->
     <header class="border-b border-[#D4D4D8] bg-[#F4F4F2]/95 backdrop-blur sticky top-0 z-30">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-        <button @click="cambiarVista('editorial')" class="text-left group cursor-pointer flex items-baseline gap-3">
+<button @click="cambiarVista('editorial')" class="text-left group cursor-pointer flex items-baseline gap-3 shrink-0">
           <span class="text-2xl font-black tracking-tighter text-[#161616] uppercase leading-none">
             TIBUMÉTRICO
           </span>
-          <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#52525B] hidden sm:inline">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#52525B] hidden xl:inline whitespace-nowrap">
             El estándar sabermétrico de la LVBP y el Caribe
           </span>
         </button>
 
-        <nav class="flex flex-wrap items-center gap-1 sm:gap-2">
+        <nav class="flex flex-wrap items-center gap-1 sm:gap-1.5">
           <button
             @click="cambiarVista('editorial')"
             :class="[
-              'px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border',
+              'px-2.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border whitespace-nowrap',
               vistaActiva === 'editorial'
                 ? 'bg-[#161616] text-white border-[#161616]'
                 : 'bg-transparent text-[#52525B] border-transparent hover:text-[#161616] hover:border-[#D4D4D8]',
@@ -618,7 +618,7 @@ function headshotUrl(pid) {
           <button
             @click="cambiarVista('lvbp')"
             :class="[
-              'px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border',
+              'px-2.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border whitespace-nowrap',
               vistaActiva === 'lvbp'
                 ? 'bg-[#1E3A5F] text-white border-[#1E3A5F]'
                 : 'bg-transparent text-[#52525B] border-transparent hover:text-[#161616] hover:border-[#D4D4D8]',
@@ -631,7 +631,7 @@ function headshotUrl(pid) {
             v-if="equiposCaribe.length > 0"
             @click="cambiarVista('caribe')"
             :class="[
-              'px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border flex items-center gap-1.5',
+              'px-2.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border flex items-center gap-1 whitespace-nowrap',
               vistaActiva === 'caribe'
                 ? 'bg-[#1E3A5F] text-white border-[#1E3A5F]'
                 : 'bg-transparent text-[#52525B] border-transparent hover:text-[#161616] hover:border-[#D4D4D8]',
@@ -640,11 +640,12 @@ function headshotUrl(pid) {
             <span>Caribe · 4 Ligas</span>
             <span class="text-[10px] opacity-75">({{ metaCaribe.total_equipos }})</span>
           </button>
+
           <button
             v-if="jugadoresHistorico.length > 0"
             @click="cambiarVista('historico')"
             :class="[
-              'px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border',
+              'px-2.5 py-1.5 text-xs font-bold uppercase tracking-wider transition cursor-pointer border whitespace-nowrap',
               vistaActiva === 'historico'
                 ? 'bg-[#B84A39] text-white border-[#B84A39]'
                 : 'bg-transparent text-[#52525B] border-transparent hover:text-[#161616] hover:border-[#D4D4D8]',
@@ -652,9 +653,10 @@ function headshotUrl(pid) {
           >
             Histórico ({{ metaHistorico.desde }}–{{ metaHistorico.hasta }})
           </button>
+
           <span
             title="Última sincronización automática de datos"
-            class="inline-flex items-center gap-1.5 pl-3 ml-1 border-l border-[#D4D4D8] text-[11px] font-mono text-[#52525B]"
+            class="inline-flex items-center gap-1.5 pl-2.5 ml-0.5 border-l border-[#D4D4D8] text-[11px] font-mono text-[#52525B] whitespace-nowrap"
           >
             <span class="w-1.5 h-1.5 rounded-full bg-[#2E5A44]"></span>
             ACT. {{ etiquetaActualizacion }}
@@ -2134,12 +2136,12 @@ function headshotUrl(pid) {
                     <th class="py-3 px-4">Pelotero</th>
                     <th class="py-3 px-4">Franquicias</th>
                     <th class="py-3 px-4 text-center">Temp.</th>
-                    <th class="py-3 px-4 text-right">Volumen</th>
-                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPorHist = 'owar'">oWAR</th>
-                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPorHist = 'fwar'">fWAR</th>
-                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPorHist = 'war'">WAR Total</th>
-                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616]" @click="ordenarPorHist = 're24'">RE24</th>
-                    <th class="py-3 px-4 text-right">Pico Temp.</th>
+                    <th class="py-3 px-4 text-right whitespace-nowrap">Volumen</th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616] whitespace-nowrap" @click="ordenarPorHist = 'owar'">oWAR</th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616] whitespace-nowrap" @click="ordenarPorHist = 'fwar'">fWAR</th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616] whitespace-nowrap" @click="ordenarPorHist = 'war'">WAR Total</th>
+                    <th class="py-3 px-4 text-right cursor-pointer hover:text-[#161616] whitespace-nowrap" @click="ordenarPorHist = 're24'">RE24</th>
+                    <th class="py-3 px-4 text-right whitespace-nowrap">Pico Temp.</th>
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-[#E4E4E7] text-sm">
@@ -2157,7 +2159,7 @@ function headshotUrl(pid) {
                       </td>
                       <td class="py-3 px-4 text-xs font-medium text-[#3F3F46]">{{ (j.equipos || []).join(' / ') }}</td>
                       <td class="py-3 px-4 text-center font-mono text-xs text-[#52525B]">{{ j.temporadas }}</td>
-                      <td class="py-3 px-4 text-right font-mono text-xs text-[#52525B]">
+                      <td class="py-3 px-4 text-right font-mono text-xs text-[#52525B] whitespace-nowrap">
                         <template v-if="j.rol === 'Lanzador'">{{ j.ip }} IP · {{ j.k }} K</template>
                         <template v-else>{{ j.pa.toLocaleString() }} PA · {{ j.hr }} HR</template>
                       </td>
