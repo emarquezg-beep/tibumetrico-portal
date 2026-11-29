@@ -248,6 +248,90 @@
   },
   "destacados": [
     {
+      "id": "que-es-re24-lvbp-matriz-estados-metodologia",
+      "slug": "que-es-re24-lvbp-matriz-estados-metodologia",
+      "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
+      "fecha": "28 Noviembre 2026",
+      "fechaISO": "2026-11-28",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "4 min de lectura",
+      "titulo": "Qué es el RE24 en la LVBP y cómo construimos la matriz de 24 estados desde cero",
+      "seoDescription": "Explicamos cómo calculamos la matriz RE24 de la LVBP (0.561 carreras base) y el RE24 individual con 43,613 medias entradas en DuckDB y Python.",
+      "keywords": "RE24 beisbol, matriz RE24 LVBP, expectativa de carreras LVBP, sabermetria venezolana, bateo oportuno RE24, runners_json MLB API, DuckDB beisbol, Tibumetrico",
+      "bajada": "Cómo reconstruimos jugada por jugada los 24 escenarios de bases y outs de la LVBP usando Python y DuckDB, por qué la expectativa base supera a MLB y cómo leer el RE24 al lado del WAR.",
+      "datoDestacado": {
+        "cifra": "0.561 R",
+        "etiqueta": "Expectativa de carreras al iniciar un inning vacío sin outs en la LVBP (vs. ~0.48 en MLB)"
+      },
+      "metricaArte": {
+        "valor": "0.561 R",
+        "sub": "Expectativa de carreras al iniciar un inning vacío sin outs en la LVBP (vs. ~0.48 en MLB)",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el portal de Tibumétrico verás una columna nueva justo al lado del WAR: el RE24 (Run Expectancy based on the 24 Base-Out States). Aunque su nombre suena críptico, responde a la pregunta más antigua y apasionada del béisbol: cuántas carreras reales le aportó o le evitó un pelotero a su equipo considerando exactamente dónde estaban los corredores y cuántos outs había en la pizarra cuando le tocó actuar."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de las carreras impulsadas (CI), que dependen en exceso de la posición en el lineup y premian igual un elevado con bases llenas que un batazo decisivo, el RE24 mide el cambio neto en la expectativa de anotación de cada jugada. Construirlo para la LVBP exigió armar primero la matriz oficial de 24 estados de la liga desde el play-by-play crudo."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Cómo reconstruimos los 24 estados desde la API de MLB"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El mayor obstáculo histórico para hacer sabermetría avanzada en Venezuela ha sido la calidad de los datos de corredores. En lugar de intentar adivinar posiciones leyendo textos descriptivos, nuestra tubería en Python 3.12 y DuckDB lee directamente la estructura runners_json del feed oficial de MLB (statsapi.mlb.com). Agrupamos los segmentos de movimiento de cada corredor por su identificador único —origen en el primer segmento, destino en el último— para eliminar corredores fantasma y validar cada media entrada."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sobre el periodo 2015–2026 de temporada regular (excluyendo juegos suspendidos, forfeits y anomalías documentadas de outs), el motor procesó 44,466 medias entradas y validó 43,613 con consistencia estricta, logrando un 98.08% de cobertura sobre 189,931 apariciones al plato. Para construir la matriz base sin distorsiones, excluimos las entradas extras (donde a partir de 2020 rige la regla del corredor automático en segunda base) y verificamos automáticamente en prueba_war.py que la matriz cumpla monotonicidad estricta: a más outs con las mismas bases, siempre menor expectativa de carreras."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Qué revela la matriz RE24 propia de la LVBP"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al calcular el promedio de carreras anotadas desde cada estado hasta el tercer out, la matriz retrata con nitidez la naturaleza ofensiva de nuestra liga. Iniciar una entrada con bases limpias y cero outs (000, 0 outs) equivale en la LVBP a 0.561 carreras esperadas, claramente por encima del ~0.48 habitual en Grandes Ligas. Con bases llenas y sin outs (111, 0 outs), la expectativa salta a 2.643 carreras, mientras que con dos outs y bases vacías cae a 0.110."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La tabla también destapa verdades tácticas que contradicen muchos lugares comunes. Por ejemplo, con un out en la pizarra, tener únicamente corredor en tercera base (001, 1 out) vale 1.005 carreras esperadas, prácticamente lo mismo que tener corredores en primera y segunda (110, 1 out = 1.004). La razón es pura geometría del juego: el corredor en tercera puede anotar con un elevado de sacrificio o un rodado productivo, mientras que primera y segunda abre la puerta al dobleplay que liquida el inning."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«El oWAR te dice qué tan bueno fue el bateador en abstracto; el RE24 te dice cuántas carreras reales produjo cuando el juego le puso corredores en circulación.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Del tablero de la liga al número individual (bateadores y lanzadores)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una vez fijada la matriz de 24 valores, calcular el RE24 individual de cada jugada se reduce a una ecuación limpia: Expectativa Después menos Expectativa Antes más las Carreras Anotadas en la jugada. Si un bateador encuentra corredor en primera sin outs (0.960) y conecta un doble que impulsa la carrera y lo deja en segunda sin outs (1.268), su aporte en ese turno es 1.268 - 0.960 + 1 = +1.308 carreras. Al sumar cada aparición de la temporada obtenemos el RE24 acumulado."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el caso de los lanzadores, seguimos la convención estándar de invertir el signo para que un RE24 positivo represente carreras evitadas por encima del promedio de la liga. De este modo, tanto en bateo como en pitcheo, el cero equivale al desempeño promedio y cualquier número positivo refleja producción neta a favor del equipo. Este cálculo corre automáticamente cada madrugada dentro de calcular_owar.py y calcular_fwar.py y se publica sin intervención manual en el portal."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Por qué mostramos WAR y RE24 juntos en Tibumétrico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Publicar ambas columnas lado a lado evita la trampa más común en el análisis de temporadas cortas. El WAR es deliberadamente neutral al contexto: un jonrón solitario vale lo mismo que un Grand Slam, porque el bateador no controla si los compañeros delante de él se embasaron. El RE24, en cambio, abraza el contexto real del terreno y captura el bateo oportuno y el dominio con corredores en posición anotadora."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un pelotero exhibe un oWAR sólido acompañado de un RE24 negativo, suele estar siendo víctima de mala secuencia situacional y es candidato a repuntar; cuando ocurre lo contrario, ha maximizado sus turnos con tráfico en bases. Leer ambas métricas en conjunto —y entender que una mide proceso neutral y la otra impacto real en carreras— convierte la tabla de Tibumétrico en una herramienta completa para evaluar la LVBP sin humo ni caja negra."
+        }
+      ]
+    },
+    {
       "id": "brazos-mlb-dominan-caribe-2026",
       "slug": "brazos-mlb-dominan-caribe-2026",
       "categoria": "POWER RANKING · SERIE DEL CARIBE",
