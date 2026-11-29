@@ -88,17 +88,91 @@
       "bajada": "Construcción de la matriz propia de Expectativa de Victoria (24 estados de bases y outs) en la LVBP, cálculo del índice de apremio (pLI) y separación entre contexto y ejecución."
     },
     {
-      "id": "metodologia-owar-fwar-caribe",
-      "slug": "metodologia-owar-fwar-caribe",
+      "id": "como-calculamos-owar-fwar-lvbp-metodologia",
+      "slug": "como-calculamos-owar-fwar-lvbp-metodologia",
       "numero": "03",
-      "estadoBadge": "FIJADO · EN DESARROLLO",
-      "publicado": false,
-      "categoria": "METODOLOGÍA · VALOR SOBRE REEMPLAZO",
-      "fecha": "En construcción",
-      "autor": "Tibumétrico Lab",
-      "lectura": "Modelo en curso",
-      "titulo": "oWAR y fWAR adaptado al Caribe: nivel de reemplazo, ajuste de parque y valor acumulado",
-      "bajada": "Definición empírica del nivel de reemplazo en temporadas cortas de 56 juegos, ajuste por factores de parque (Guatamare, Maracaibo, Caracas, Valencia) y conversión de carreras a victorias."
+      "estadoBadge": "FIJADO ? METODOLOG?A ACTIVA",
+      "publicado": true,
+      "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
+      "fecha": "28 Noviembre 2026",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "5 min de lectura",
+      "titulo": "Cómo calculamos oWAR y fWAR en la LVBP: metodología, fórmulas y límites reales",
+      "bajada": "Desglose técnico de nuestro motor de oWAR y fWAR calibrado con 189,931 apariciones al plato de la LVBP, el stack en Python y DuckDB que lo actualiza cada madrugada y por qué somos transparentes con sus límites.",
+      "fechaISO": "2026-11-28",
+      "seoDescription": "Descubre cómo Tibumétrico calcula oWAR y fWAR para la LVBP con 189,931 PA, factores de parque, gmLI y un stack en Python y DuckDB sin ocultar límites.",
+      "keywords": "oWAR LVBP, fWAR LVBP, como se calcula el WAR en beisbol, sabermetria LVBP, factores de parque LVBP, gmLI relevistas, wOBA LVBP, Tibumetrico",
+      "datoDestacado": {
+        "cifra": "189,931 PA",
+        "etiqueta": "Apariciones al plato (2015–2026) usadas para calibrar wOBA, RPW y WAR propios de la LVBP"
+      },
+      "metricaArte": {
+        "valor": "189,931 PA",
+        "sub": "Apariciones al plato (2015–2026) usadas para calibrar wOBA, RPW y WAR propios de la LVBP",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hablar de WAR (Wins Above Replacement) en la Liga Venezolana de Béisbol Profesional suele generar dos reacciones inmediatas: escepticismo por falta de datos o debates encendidos cuando la métrica contradice al promedio de bateo tradicional. En Tibumétrico decidimos construir un motor propio de oWAR para bateadores y fWAR para lanzadores calibrado exclusivamente sobre el entorno real de la LVBP, sin importar constantes prestadas de Grandes Ligas y declarando desde el primer día qué podemos medir con rigor y qué no."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Nuestro cálculo no parte de resúmenes de boxscore, sino de 43,613 medias entradas válidas y 189,931 apariciones al plato oficiales de temporada regular entre 2015 y 2026. El resultado es un sistema reproducible que reproduce la historia competitiva de la liga: campañas históricas como la de Jesús Valdez en 2017 (3.52 oWAR), Breyvic Valera en 2016 (3.19 oWAR) o Raúl Rivero en 2016 (1.93 fWAR) lideran las tablas con una escala ajustada a torneos de 56 a 63 juegos."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. El stack tecnológico: del feed oficial al portal cada madrugada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ninguna métrica avanzada es defendible si depende de hojas de cálculo manuales. Toda la tubería de Tibumétrico corre sobre Python 3.12 y DuckDB. Cada madrugada a las 4:00 AM, un flujo automatizado descarga los archivos jugada por jugada desde la API oficial de estadísticas de MLB (statsapi.mlb.com, liga 135) y los materializa en una base analítica de solo lectura (tibumetrico_analisis.duckdb) con tablas separadas de juegos, apariciones al plato, lanzamientos y rosters."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sobre esa base corren tres scripts encadenados: calibrar_re24_woba.py recalcula la matriz de expectativa de carreras y los pesos lineales; calcular_owar.py y calcular_fwar.py generan los valores individuales; y sincronizar_portal_jugadores.py empaqueta los resultados en portal_jugadores.json. El flujo concluye con un commit automático hacia el repositorio web en Vue y Vite desplegado en Vercel bajo arquitectura Git-Ops. Antes de pasar a producción, el motor completo debe superar 16 pruebas automatizadas en prueba_war.py que verifican monotonicidad, escalas y casos borde."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Cómo calculamos el oWAR-LVBP para bateadores"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El corazón del oWAR es el wRAA (Weighted Runs Above Average), pero calculado con pesos lineales nativos de Venezuela. En la LVBP se anotan más de 10 carreras por juego, lo que produce un OBP y wOBA de liga de 0.3516 (escala 1.1621) y un valor de 11.081 carreras por victoria (RPW). Bajo este entorno, un boleto pesa 0.778, un pelotazo 0.797, un sencillo 0.940, un doble 1.312, un triple 1.631 y un jonrón 2.029. Embasarse tiene un valor relativo mayor que en MLB porque el tráfico en bases dispara los rallies con mayor frecuencia."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al wRAA le sumamos cuatro capas: primero, el ajuste de parque calibrado bayesianamente sobre 21 temporadas (desde Valencia con 1.108 y Caracas con 1.077 hasta Maracaibo con 0.820), ponderado por los estadios reales donde el bateador tomó cada turno. Segundo, el corrido de bases (BsR), combinando robos y atrapados extraídos directamente del campo runners_json (+0.20 por robo, -0.40 por atrapado) más el ajuste por dobleplays bateados. Tercero, un ajuste posicional escalado a 56 juegos (desde +4.3 carreras para el receptor y +2.6 para el campocorto hasta -4.3 para la primera base y -6.0 para el designado por cada 240 PA). Cuarto, el nivel de reemplazo (20 carreras por cada 600 PA), dividiendo la suma final entre el RPW de la temporada."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«No estimamos la defensa individual con errores de boxscore porque introduciría más ruido que señal: lo llamamos oWAR precisamente por rigor metodológico.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Cómo calculamos el fWAR-LVBP para lanzadores (con gmLI)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para los lanzadores implementamos la metodología de FanGraphs basada en FIP (Fielding Independent Pitching), aislando lo que el pitcher controla directamente: ponches, boletos no intencionales, pelotazos, jonrones e innings lanzados. En lugar de depender de carreras limpias, calibramos el FIP anual a la escala de carreras totales permitidas por cada nueve entradas (FIPR9) de la LVBP y lo ajustamos por el factor de parque exacto de los estadios donde trabajó cada brazo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un punto crítico en una liga donde los abridores promedian cerca de 3.5 entradas es valorar justamente al bullpen. Por eso integramos el Leverage Index al entrar al juego (gmLI), calculado empíricamente desde nuestra tabla de Expectativa de Victoria de la LVBP (incluyendo la corrección de entrada efectiva para juegos de doble cartelera a 7 innings). Siguiendo el estándar exacto de FanGraphs, aplicamos el multiplicador suavizado (1 + gmLI) / 2 a las apariciones de relevo y 1.00 a las aperturas. Además, para evitar distorsiones en lanzadores híbridos, tanto el nivel de reemplazo (+1.15 sobre RA9 para abridores y +0.85 para relevistas) como el multiplicador gmLI se ponderan por outs reales lanzados en cada rol, no por cantidad de juegos."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Los límites que declaramos de frente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La transparencia es la mejor defensa contra cualquier crítica. En la LVBP no existe tracking óptico tipo Statcast: el feed oficial no trae velocidad de salida, ángulos de batazo ni ubicación de fildeadores para construir UZR u OAA. Por eso nuestro índice ofensivo se llama oWAR y no WAR total; reconoce la dificultad de la posición defensiva, pero no finge medir el alcance individual del guante. Del mismo modo, en temporadas de 56 juegos las muestras son cortas y un jugador en racha puede oscilar con rapidez."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con estas reglas sobre la mesa, el oWAR y el fWAR de Tibumétrico ofrecen la radiografía más cercana al estándar profesional de MLB disponible hoy para el béisbol venezolano: neutral al contexto de compañeros en base, corregida por estadio y presión de juego, y auditada automáticamente cada mañana."
+        }
+      ]
     }
   ],
   "principal": {
