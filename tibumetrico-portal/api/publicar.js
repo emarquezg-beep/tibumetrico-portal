@@ -19,9 +19,9 @@ export default async function handler(req, res) {
     return res.status(401).json({ error: 'Clave de editor incorrecta' })
   }
 
-  const token = process.env.GITHUB_TOKEN
-  const owner = process.env.GITHUB_OWNER || 'emarquezg-beep'
-  const repo = process.env.GITHUB_REPO || 'tibumetrico-portal'
+  const token = (process.env.GITHUB_TOKEN || '').trim()
+  const owner = (process.env.GITHUB_OWNER || 'emarquezg-beep').trim()
+  const repo = (process.env.GITHUB_REPO || 'tibumetrico-portal').trim()
   const branch = 'main'
   const filePath = 'src/data/editorial.json'
 
@@ -43,7 +43,7 @@ export default async function handler(req, res) {
     )
     if (!getResp.ok) {
       const errTxt = await getResp.text()
-      return res.status(502).json({ error: `Error leyendo GitHub (${getResp.status}): ${errTxt}` })
+      return res.status(502).json({ error: `Error leyendo GitHub (${owner}/${repo} - ${getResp.status}): ${errTxt}` })
     }
     const fileData = await getResp.json()
     const currentJsonStr = Buffer.from(fileData.content, 'base64').toString('utf-8')
