@@ -81,11 +81,18 @@ escribirPagina('caribe', {
   canonical: `${SITE_URL}/caribe`,
 })
 
+escribirPagina('historico', {
+  title: 'Ranking Histórico WAR-LVBP (2015–2026) & RE24 · TIBUMÉTRICO',
+  description: 'Líderes históricos acumulados de oWAR, fWAR y RE24 en la era play-by-play de la LVBP (2015–2026).',
+  canonical: `${SITE_URL}/historico`,
+})
+
 // 2. Una pagina pre-renderizada por cada articulo (/articulo/<slug>)
 const urlsSitemap = [
   { loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'daily' },
   { loc: `${SITE_URL}/lvbp`, priority: '0.9', changefreq: 'daily' },
   { loc: `${SITE_URL}/caribe`, priority: '0.9', changefreq: 'daily' },
+  { loc: `${SITE_URL}/historico`, priority: '0.85', changefreq: 'daily' },
 ]
 
 for (const art of TODOS_LOS_ARTICULOS) {
