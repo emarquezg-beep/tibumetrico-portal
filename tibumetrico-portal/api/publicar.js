@@ -23,7 +23,7 @@ export default async function handler(req, res) {
   const owner = (process.env.GITHUB_OWNER || 'emarquezg-beep').trim()
   const repo = (process.env.GITHUB_REPO || 'tibumetrico-portal').trim()
   const branch = 'main'
-  const filePath = 'src/data/editorial.json'
+  const filePath = 'tibumetrico-portal/src/data/editorial.json'
 
   if (!token) {
     return res.status(500).json({ error: 'Falta configurar GITHUB_TOKEN en Vercel' })
