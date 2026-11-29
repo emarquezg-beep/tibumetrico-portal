@@ -75,17 +75,91 @@
       ]
     },
     {
-      "id": "metodologia-wpa-leverage-index-lvbp",
-      "slug": "metodologia-wpa-leverage-index-lvbp",
+      "id": "wpa-wpa-li-leverage-index-lvbp-metodologia",
+      "slug": "wpa-wpa-li-leverage-index-lvbp-metodologia",
       "numero": "02",
-      "estadoBadge": "FIJADO · PRÓXIMAMENTE",
-      "publicado": false,
-      "categoria": "METODOLOGÍA · IMPACTO SITUACIONAL",
-      "fecha": "Próxima publicación",
-      "autor": "Tibumétrico Lab",
-      "lectura": "Guía técnica",
-      "titulo": "WPA, WPA/LI y Leverage Index: cómo medimos cada turno según el apremio del juego",
-      "bajada": "Construcción de la matriz propia de Expectativa de Victoria (24 estados de bases y outs) en la LVBP, cálculo del índice de apremio (pLI) y separación entre contexto y ejecución."
+      "estadoBadge": "FIJADO ? METODOLOG?A ACTIVA",
+      "publicado": true,
+      "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
+      "fecha": "28 Noviembre 2026",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "5 min de lectura",
+      "titulo": "WPA, WPA/LI y Leverage Index en la LVBP: cómo medimos cada turno según el apremio",
+      "bajada": "Cómo construimos la tabla propia de Expectativa de Victoria de la LVBP en Python y DuckDB, qué mide exactamente el Leverage Index (LI) y por qué separar WPA de WPA/LI evita engañarnos con el contexto.",
+      "fechaISO": "2026-11-28",
+      "seoDescription": "Explicamos cómo Tibumétrico calcula WPA, WPA/LI y Leverage Index (LI) en la LVBP con tabla propia de expectativa de victoria en Python y DuckDB.",
+      "keywords": "WPA LVBP, WPA LI beisbol, Leverage Index LVBP, expectativa de victoria beisbol, pLI apremio del juego, sabermetria LVBP, DuckDB beisbol, Tibumetrico",
+      "datoDestacado": {
+        "cifra": "4.77 pp",
+        "etiqueta": "Cambio absoluto promedio de probabilidad de victoria (|WPA|) por aparición en la LVBP"
+      },
+      "metricaArte": {
+        "valor": "4.77 pp",
+        "sub": "Cambio absoluto promedio de probabilidad de victoria (|WPA|) por aparición en la LVBP",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el béisbol no todos los turnos pesan lo mismo. Un jonrón solitario en el octavo inning cuando un equipo gana por siete carreras apenas mueve la aguja del resultado; un sencillo dentro del cuadro en la baja del noveno con el juego empatado puede decidir la noche. Para capturar esa diferencia sin caer en subjetividades, en Tibumétrico medimos cada aparición al plato de la LVBP con tres métricas encadenadas: WPA (Probabilidad de Victoria Añadida), Leverage Index (LI, índice de apremio) y WPA/LI."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al igual que con el WAR y el RE24, no importamos tablas genéricas de Grandes Ligas. El entorno anotador de Venezuela —donde se fabrican más de 10 carreras por encuentro y la ventaja de localía ronda el 54.5%— cambia la velocidad a la que oscila un marcador. Por eso calibramos nuestra propia matriz de Expectativa de Victoria (WE) sobre la historia oficial de la liga."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Cómo construimos la Expectativa de Victoria (WE) propia de la LVBP"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Todo el cálculo vive en nuestro pipeline automatizado en Python 3.12 y DuckDB (tibumetrico_analisis.duckdb), alimentado diariamente desde el feed oficial jugada por jugada de la API de MLB (liga 135). Para cada turno reconstruimos cinco variables de estado antes del pitcheo: la entrada efectiva, la mitad del inning (visitante o local), la cantidad de outs (0, 1 o 2), las ocho combinaciones posibles de corredores extraídas de runners_json y el diferencial de carreras acotado entre -6 y +6."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sobre ese tablero histórico medimos con qué frecuencia terminó ganando el equipo local desde cada situación, aplicando suavizado jerárquico en los estados poco frecuentes (exigiendo un mínimo de 25 observaciones por celda antes de agrupar) y corrigiendo las dobles carteleras a 7 entradas mediante entrada efectiva (inning + 2). Los números retratan fielmente la dinámica del circuito: salir adelante por una carrera tras el primer inning en la LVBP otorga una probabilidad de victoria del 62.3% (66.5% para el local y 57.7% para el visitante), mientras que en el cierre del juego cada batazo dispara saltos dramáticos, como el Grand Slam para dejar en el terreno de Juniel Querecuto el 23 de noviembre de 2026, que llevó la probabilidad de triunfo de 85.3% a 100.0% (+14.7 puntos porcentuales en un solo swing)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. De la probabilidad al WPA y al Leverage Index (LI)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con la tabla de Expectativa de Victoria calibrada, el WPA de cada turno es una resta directa: Probabilidad de Victoria Después menos Probabilidad de Victoria Antes. Si un bateador eleva las opciones de su equipo de 42.0% a 68.5%, suma +0.265 WPA; al lanzador que permitió ese batazo se le cargan exactamente -0.265 WPA. Al acumular todos los turnos de la campaña obtenemos el WPA total del jugador."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Leverage Index (LI), en cambio, no mira qué pasó en el turno, sino cuánta tensión existía antes de lanzar la primera pelota. Se calcula dividiendo la oscilación absoluta esperada de probabilidad en ese estado específico entre el cambio promedio de toda la liga. En la LVBP, el movimiento absoluto promedio (|WPA|) por aparición al plato es de 0.0477 (4.77 puntos porcentuales), superior al ~0.035–0.040 de MLB debido al mayor volumen ofensivo. Un estado con LI igual a 1.00 representa presión promedio; situaciones de empate o ventaja mínima en el octavo y noveno inning con corredores en base superan fácilmente un LI de 2.00 (umbral de alta presión que también usamos en nuestro auditor de bullpen), mientras que los juegos abiertos por seis o más carreras caen al piso acotado de 0.20."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«El Leverage Index mide la temperatura del momento antes de que salga el pitcheo; el WPA mide quién respondió cuando el juego estaba hirviendo.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Por qué calculamos WPA/LI y pLI: neutralizar la suerte del calendario"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La crítica más justa que suele hacerse al WPA acumulado es que depende de la oportunidad situacional. Un bateador puede tener una noche brillante en un juego que su equipo pierde 10-2 y apenas sumar +0.05 WPA porque el marcador estaba decidido, mientras otro conecta un imparable similar en un duelo cerrado y acumula +0.35 WPA. Un pelotero no controla en qué estado del marcador le toca su turno en la alineación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para responder a esa objeción publicamos dos columnas complementarias generadas cada madrugada por wpa_temporada.py y sincronizadas en portal_jugadores.json: el pLI (Leverage Index promedio de todas las apariciones del jugador, que revela quién enfrenta sistemáticamente los momentos más tensos) y el WPA/LI. Al dividir el aporte de probabilidad de cada turno entre el apremio del momento, el WPA/LI neutraliza el contexto del marcador y estima cuántas victorias habría añadido ese pelotero si todos sus turnos hubieran ocurrido bajo presión neutral (LI = 1.00)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Cómo leer estas métricas junto al WAR y el RE24"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ninguna métrica sabermétrica debe leerse aislada, y menos en torneos cortos de 56 juegos donde dos swings en el noveno inning pueden alterar el acumulado mensual. El WPA es un estadístico descriptivo de resultado histórico: cuenta la historia real de quién inclinó la balanza en los juegos disputados, pero no pretende predecir talento futuro por sí solo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Por eso en Tibumétrico integramos todo el ecosistema en una misma tabla: el Power Ranking (0-100) mide proyección de talento multi-liga; el oWAR y el fWAR miden valor aportado neutral al contexto de compañeros en base; el RE24 mide producción real de carreras según bases y outs; y la tríada WPA, WPA/LI y pLI mide el impacto directo sobre la probabilidad de ganar bajo la presión exacta de cada entrada."
+        }
+      ]
     },
     {
       "id": "como-calculamos-owar-fwar-lvbp-metodologia",
