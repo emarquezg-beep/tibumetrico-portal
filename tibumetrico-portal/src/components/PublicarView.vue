@@ -120,7 +120,7 @@ function importarDesdeJsonSkill() {
           if (b.tipo === 'cita') return `> ${b.texto}`
           return b.texto
         })
-        .join('')
+        .join('\n\n')
     } else if (typeof obj.cuerpo === 'string') {
       cuerpoTexto.value = obj.cuerpo
     }
