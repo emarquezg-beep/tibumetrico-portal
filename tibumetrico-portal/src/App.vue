@@ -545,6 +545,14 @@ function toggleExpandirOrg(pid) {
   expandidoOrgId.value = expandidoOrgId.value === pid ? null : pid
 }
 
+function badgeRating(val) {
+  const n = Number(val || 50)
+  if (n >= 75) return 'bg-[#2E5A44]/10 text-[#2E5A44] border-[#2E5A44]/30'
+  if (n >= 60) return 'bg-[#1E3A5F]/10 text-[#1E3A5F] border-[#1E3A5F]/25'
+  if (n < 45) return 'bg-[#B84A39]/10 text-[#B84A39] border-[#B84A39]/25'
+  return 'bg-[#F4F4F2] text-[#3F3F46] border-[#D4D4D8]'
+}
+
 const resultadoSimulacion = computed(() => {
   const eqA = equiposCaribe.value.find((e) => e.equipo === simEquipoA.value)
   const eqB = equiposCaribe.value.find((e) => e.equipo === simEquipoB.value)
