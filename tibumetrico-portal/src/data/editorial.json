@@ -78,7 +78,7 @@
       "id": "wpa-wpa-li-leverage-index-lvbp-metodologia",
       "slug": "wpa-wpa-li-leverage-index-lvbp-metodologia",
       "numero": "02",
-      "estadoBadge": "FIJADO ? METODOLOG?A ACTIVA",
+      "estadoBadge": "FIJADO · METODOLOGÍA ACTIVA",
       "publicado": true,
       "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
       "fecha": "28 Noviembre 2026",
@@ -165,7 +165,7 @@
       "id": "como-calculamos-owar-fwar-lvbp-metodologia",
       "slug": "como-calculamos-owar-fwar-lvbp-metodologia",
       "numero": "03",
-      "estadoBadge": "FIJADO ? METODOLOG?A ACTIVA",
+      "estadoBadge": "FIJADO · METODOLOGÍA ACTIVA",
       "publicado": true,
       "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
       "fecha": "28 Noviembre 2026",
@@ -250,77 +250,164 @@
     }
   ],
   "principal": {
-    "id": "paradoja-bravos-margarita-2026",
-    "slug": "paradoja-bravos-margarita-2026",
-    "categoria": "INVESTIGACIÓN · POWER RANKING VS. REALIDAD",
-    "fecha": "26 Noviembre 2026",
-    "fechaISO": "2026-11-26",
-    "autor": "Ernesto Márquez · Tibumétrico Research",
-    "lectura": "6 min de lectura",
-    "titulo": "La paradoja de Bravos de Margarita: por qué un roster Top 4 del Caribe marcha último en la LVBP",
-    "seoDescription": "Análisis sabermétrico de Bravos de Margarita en la LVBP 2026-27: récord Pitagórico (13.8-20.2), WHIP colectivo de 1.71 y el impacto negativo de -3.23 WPA.",
-    "keywords": "Bravos de Margarita, LVBP 2026, Power Ranking Caribe, sabermetría, WPA, FIP, Tibumétrico",
-    "bajada": "Nuestro modelo unificado ubica a Margarita como la cuarta plantilla más talentosa de las cuatro ligas invernales, pero su récord de 13-21 los tiene en el sótano. Cruzamos Pitágoras, FIP y WPA para explicar la brecha entre el papel y el terreno.",
+    "id": "como-calculamos-owar-fwar-lvbp-metodologia",
+    "slug": "como-calculamos-owar-fwar-lvbp-metodologia",
+    "numero": "03",
+    "estadoBadge": "FIJADO · METODOLOGÍA ACTIVA",
+    "publicado": true,
+    "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
+    "fecha": "28 Noviembre 2026",
+    "autor": "Ernesto Marquez · Tibumetrico Research",
+    "lectura": "5 min de lectura",
+    "titulo": "Cómo calculamos oWAR y fWAR en la LVBP: metodología, fórmulas y límites reales",
+    "bajada": "Desglose técnico de nuestro motor de oWAR y fWAR calibrado con 189,931 apariciones al plato de la LVBP, el stack en Python y DuckDB que lo actualiza cada madrugada y por qué somos transparentes con sus límites.",
+    "fechaISO": "2026-11-28",
+    "seoDescription": "Descubre cómo Tibumétrico calcula oWAR y fWAR para la LVBP con 189,931 PA, factores de parque, gmLI y un stack en Python y DuckDB sin ocultar límites.",
+    "keywords": "oWAR LVBP, fWAR LVBP, como se calcula el WAR en beisbol, sabermetria LVBP, factores de parque LVBP, gmLI relevistas, wOBA LVBP, Tibumetrico",
     "datoDestacado": {
-      "cifra": "-3.23 WPA",
-      "etiqueta": "Victorias restadas entre solo cuatro piezas de uso constante (Núñez, Idrogo, Hernández y Herrera)"
+      "cifra": "189,931 PA",
+      "etiqueta": "Apariciones al plato (2015–2026) usadas para calibrar wOBA, RPW y WAR propios de la LVBP"
+    },
+    "metricaArte": {
+      "valor": "189,931 PA",
+      "sub": "Apariciones al plato (2015–2026) usadas para calibrar wOBA, RPW y WAR propios de la LVBP",
+      "acento": "navy"
     },
     "contenido": [
       {
         "tipo": "parrafo",
-        "texto": "A primera vista parece un fallo del algoritmo: en el Power Ranking unificado del Caribe —que evalúa a 32 franquicias bajo una misma escala calibrada con cuatro años de datos en MLB, Ligas Menores, LMBP y ligas invernales—, Bravos de Margarita aparece en el puesto #4 global. Sin embargo, al mirar la tabla de posiciones de la LVBP tras 34 encuentros, el equipo insular ocupa el último lugar con marca de 13-21 (.382). ¿Por qué un modelo proyecta como élite a un club que juega por debajo de .400?"
-      },
-      {
-        "tipo": "subtitulo",
-        "texto": "1. Proyección de talento vs. tabla de posiciones: por qué no se maquilla el modelo"
+        "texto": "Hablar de WAR (Wins Above Replacement) en la Liga Venezolana de Béisbol Profesional suele generar dos reacciones inmediatas: escepticismo por falta de datos o debates encendidos cuando la métrica contradice al promedio de bateo tradicional. En Tibumétrico decidimos construir un motor propio de oWAR para bateadores y fWAR para lanzadores calibrado exclusivamente sobre el entorno real de la LVBP, sin importar constantes prestadas de Grandes Ligas y declarando desde el primer día qué podemos medir con rigor y qué no."
       },
       {
         "tipo": "parrafo",
-        "texto": "En sabermetría (como ocurre con los sistemas ZiPS o Steamer de FanGraphs), un índice de talento no es un resumen de la tabla de posiciones; es una medición de la capacidad base de los peloteros que integran el roster. Bravos viene de tres campañas consecutivas en el podio de la LVBP (3.º, 2.º y 2.º) y conserva un núcleo veterano con amplio recorrido en MLB, Triple-A y LMBP: Alfred Gutiérrez (73.6), David Peralta (72.5), Cristian Alvarado (70.1), Carlos Pérez (69.8), Félix Doubront (67.6), Edward Olivares (67.0) y Alexi Amarista (65.1). Si ajustáramos el algoritmo para que coincidiera con una racha de 34 juegos, el sistema dejaría de proyectar para limitarse a repetir el pasado."
+        "texto": "Nuestro cálculo no parte de resúmenes de boxscore, sino de 43,613 medias entradas válidas y 189,931 apariciones al plato oficiales de temporada regular entre 2015 y 2026. El resultado es un sistema reproducible que reproduce la historia competitiva de la liga: campañas históricas como la de Jesús Valdez en 2017 (3.52 oWAR), Breyvic Valera en 2016 (3.19 oWAR) o Raúl Rivero en 2016 (1.93 fWAR) lideran las tablas con una escala ajustada a torneos de 56 a 63 juegos."
       },
       {
         "tipo": "subtitulo",
-        "texto": "2. Descartando la mala suerte: la prueba de Pitágoras"
+        "texto": "1. El stack tecnológico: del feed oficial al portal cada madrugada"
       },
       {
         "tipo": "parrafo",
-        "texto": "Cuando un equipo talentoso cae al sótano, la primera hipótesis suele ser la mala suerte en juegos cerrados. Los números la descartan de plano: Margarita ha anotado 187 carreras y permitido 231 (diferencial de -44). Su récord Pitagórico esperado es de 13.8 ganados y 20.2 perdidos (.405), apenas 0.8 victorias por encima de su 13-21 real. Aunque tienen marca de 2-5 en encuentros decididos por una carrera y 7-11 como locales en Guatamare, los insulares están perdiendo porque reciben 6.79 carreras por juego."
+        "texto": "Ninguna métrica avanzada es defendible si depende de hojas de cálculo manuales. Toda la tubería de Tibumétrico corre sobre Python 3.12 y DuckDB. Cada madrugada a las 4:00 AM, un flujo automatizado descarga los archivos jugada por jugada desde la API oficial de estadísticas de MLB (statsapi.mlb.com, liga 135) y los materializa en una base analítica de solo lectura (tibumetrico_analisis.duckdb) con tablas separadas de juegos, apariciones al plato, lanzamientos y rosters."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Sobre esa base corren tres scripts encadenados: calibrar_re24_woba.py recalcula la matriz de expectativa de carreras y los pesos lineales; calcular_owar.py y calcular_fwar.py generan los valores individuales; y sincronizar_portal_jugadores.py empaqueta los resultados en portal_jugadores.json. El flujo concluye con un commit automático hacia el repositorio web en Vue y Vite desplegado en Vercel bajo arquitectura Git-Ops. Antes de pasar a producción, el motor completo debe superar 16 pruebas automatizadas en prueba_war.py que verifican monotonicidad, escalas y casos borde."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "2. Cómo calculamos el oWAR-LVBP para bateadores"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El corazón del oWAR es el wRAA (Weighted Runs Above Average), pero calculado con pesos lineales nativos de Venezuela. En la LVBP se anotan más de 10 carreras por juego, lo que produce un OBP y wOBA de liga de 0.3516 (escala 1.1621) y un valor de 11.081 carreras por victoria (RPW). Bajo este entorno, un boleto pesa 0.778, un pelotazo 0.797, un sencillo 0.940, un doble 1.312, un triple 1.631 y un jonrón 2.029. Embasarse tiene un valor relativo mayor que en MLB porque el tráfico en bases dispara los rallies con mayor frecuencia."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Al wRAA le sumamos cuatro capas: primero, el ajuste de parque calibrado bayesianamente sobre 21 temporadas (desde Valencia con 1.108 y Caracas con 1.077 hasta Maracaibo con 0.820), ponderado por los estadios reales donde el bateador tomó cada turno. Segundo, el corrido de bases (BsR), combinando robos y atrapados extraídos directamente del campo runners_json (+0.20 por robo, -0.40 por atrapado) más el ajuste por dobleplays bateados. Tercero, un ajuste posicional escalado a 56 juegos (desde +4.3 carreras para el receptor y +2.6 para el campocorto hasta -4.3 para la primera base y -6.0 para el designado por cada 240 PA). Cuarto, el nivel de reemplazo (20 carreras por cada 600 PA), dividiendo la suma final entre el RPW de la temporada."
       },
       {
         "tipo": "cita",
-        "texto": "«Bravos no es víctima de la varianza ni de la mala suerte: su diferencial de -44 carreras respalda casi al decimal su récord real de 13-21.»"
+        "texto": "«No estimamos la defensa individual con errores de boxscore porque introduciría más ruido que señal: lo llamamos oWAR precisamente por rigor metodológico.»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "3. Tráfico extremo en las bases (WHIP 1.71) y 42 jonrones permitidos"
+        "texto": "3. Cómo calculamos el fWAR-LVBP para lanzadores (con gmLI)"
       },
       {
         "tipo": "parrafo",
-        "texto": "La autopsia del pitcheo revela el origen del problema. Tanto la rotación (151.0 IP, 4.4 entradas por apertura, WHIP de 1.70 y FIP de 4.67) como el bullpen (142.2 IP, WHIP de 1.73, FIP de 5.23 y un diferencial K-BB% de apenas +4.81%) están congestionando las almohadillas a un ritmo insostenible de casi dos corredores por entrada. A ello se suman 42 cuadrangulares recibidos en 34 compromisos (1.24 HR por juego), neutralizando por completo la ventaja natural de lanzar en un estadio favorable al pitcheo como Margarita (Factor de Parque 0.941)."
+        "texto": "Para los lanzadores implementamos la metodología de FanGraphs basada en FIP (Fielding Independent Pitching), aislando lo que el pitcher controla directamente: ponches, boletos no intencionales, pelotazos, jonrones e innings lanzados. En lugar de depender de carreras limpias, calibramos el FIP anual a la escala de carreras totales permitidas por cada nueve entradas (FIPR9) de la LVBP y lo ajustamos por el factor de parque exacto de los estadios donde trabajó cada brazo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un punto crítico en una liga donde los abridores promedian cerca de 3.5 entradas es valorar justamente al bullpen. Por eso integramos el Leverage Index al entrar al juego (gmLI), calculado empíricamente desde nuestra tabla de Expectativa de Victoria de la LVBP (incluyendo la corrección de entrada efectiva para juegos de doble cartelera a 7 innings). Siguiendo el estándar exacto de FanGraphs, aplicamos el multiplicador suavizado (1 + gmLI) / 2 a las apariciones de relevo y 1.00 a las aperturas. Además, para evitar distorsiones en lanzadores híbridos, tanto el nivel de reemplazo (+1.15 sobre RA9 para abridores y +0.85 para relevistas) como el multiplicador gmLI se ponderan por outs reales lanzados en cada rol, no por cantidad de juegos."
       },
       {
         "tipo": "subtitulo",
-        "texto": "4. La brecha entre el Power Rating y el impacto real (WPA)"
+        "texto": "4. Los límites que declaramos de frente"
       },
       {
         "tipo": "parrafo",
-        "texto": "A diferencia de otros clubes donde las estrellas se ausentan, los referentes de Bravos han estado en el terreno (Peralta, Pérez, Doubront, Olivares, Amarista y Gutiérrez suman presencia en los 34 juegos). El problema es la ejecución situacional: solo David Peralta (+1.23 WPA, +1.04 WPA/LI) está rindiendo a nivel de MVP. Carlos Pérez muestra un bateo productivo en contexto neutral (+0.88 WPA/LI), pero la falta de batazos oportunos reduce su WPA total a +0.20, mientras Alvarado (-0.30), Doubront (-0.12) y Olivares (-0.02) operan en terreno neutro o negativo."
+        "texto": "La transparencia es la mejor defensa contra cualquier crítica. En la LVBP no existe tracking óptico tipo Statcast: el feed oficial no trae velocidad de salida, ángulos de batazo ni ubicación de fildeadores para construir UZR u OAA. Por eso nuestro índice ofensivo se llama oWAR y no WAR total; reconoce la dificultad de la posición defensiva, pero no finge medir el alcance individual del guante. Del mismo modo, en temporadas de 56 juegos las muestras son cortas y un jugador en racha puede oscilar con rapidez."
       },
       {
         "tipo": "parrafo",
-        "texto": "En el extremo opuesto, cuatro piezas de uso frecuente han hundido las probabilidades de victoria del club en momentos apremiantes: el relevista cubano Darien Núñez (61.5 de rating, pero -0.96 WPA frente a -0.15 WPA/LI, señal inequívoca de colapsos en innings de alto apremio), César Idrogo (-0.87 WPA en 23 juegos), Alejandro Hernández (-0.72 WPA) y José Herrera (-0.68 WPA). Entre los cuatro acumulan -3.23 victorias restadas."
-      },
-      {
-        "tipo": "subtitulo",
-        "texto": "Conclusión: qué esperar en el cierre de temporada"
-      },
-      {
-        "tipo": "parrafo",
-        "texto": "Margarita es el ejemplo perfecto de por qué la sabermetría separa el talento del resultado. Su plantilla sigue teniendo la profundidad ofensiva para competir de tú a tú en el Caribe, pero mientras su cuerpo de lanzadores no reduzca un WHIP colectivo de 1.71 ni contenga el daño en entradas tardías, el talento proyectado seguirá atrapado en el fondo de la tabla."
+        "texto": "Con estas reglas sobre la mesa, el oWAR y el fWAR de Tibumétrico ofrecen la radiografía más cercana al estándar profesional de MLB disponible hoy para el béisbol venezolano: neutral al contexto de compañeros en base, corregida por estadio y presión de juego, y auditada automáticamente cada mañana."
       }
     ]
   },
   "destacados": [
+    {
+      "id": "paradoja-bravos-margarita-2026",
+      "slug": "paradoja-bravos-margarita-2026",
+      "categoria": "INVESTIGACIÓN · POWER RANKING VS. REALIDAD",
+      "fecha": "26 Noviembre 2026",
+      "fechaISO": "2026-11-26",
+      "autor": "Ernesto Márquez · Tibumétrico Research",
+      "lectura": "6 min de lectura",
+      "titulo": "La paradoja de Bravos de Margarita: por qué un roster Top 4 del Caribe marcha último en la LVBP",
+      "seoDescription": "Análisis sabermétrico de Bravos de Margarita en la LVBP 2026-27: récord Pitagórico (13.8-20.2), WHIP colectivo de 1.71 y el impacto negativo de -3.23 WPA.",
+      "keywords": "Bravos de Margarita, LVBP 2026, Power Ranking Caribe, sabermetría, WPA, FIP, Tibumétrico",
+      "bajada": "Nuestro modelo unificado ubica a Margarita como la cuarta plantilla más talentosa de las cuatro ligas invernales, pero su récord de 13-21 los tiene en el sótano. Cruzamos Pitágoras, FIP y WPA para explicar la brecha entre el papel y el terreno.",
+      "datoDestacado": {
+        "cifra": "-3.23 WPA",
+        "etiqueta": "Victorias restadas entre solo cuatro piezas de uso constante (Núñez, Idrogo, Hernández y Herrera)"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "A primera vista parece un fallo del algoritmo: en el Power Ranking unificado del Caribe —que evalúa a 32 franquicias bajo una misma escala calibrada con cuatro años de datos en MLB, Ligas Menores, LMBP y ligas invernales—, Bravos de Margarita aparece en el puesto #4 global. Sin embargo, al mirar la tabla de posiciones de la LVBP tras 34 encuentros, el equipo insular ocupa el último lugar con marca de 13-21 (.382). ¿Por qué un modelo proyecta como élite a un club que juega por debajo de .400?"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Proyección de talento vs. tabla de posiciones: por qué no se maquilla el modelo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En sabermetría (como ocurre con los sistemas ZiPS o Steamer de FanGraphs), un índice de talento no es un resumen de la tabla de posiciones; es una medición de la capacidad base de los peloteros que integran el roster. Bravos viene de tres campañas consecutivas en el podio de la LVBP (3.º, 2.º y 2.º) y conserva un núcleo veterano con amplio recorrido en MLB, Triple-A y LMBP: Alfred Gutiérrez (73.6), David Peralta (72.5), Cristian Alvarado (70.1), Carlos Pérez (69.8), Félix Doubront (67.6), Edward Olivares (67.0) y Alexi Amarista (65.1). Si ajustáramos el algoritmo para que coincidiera con una racha de 34 juegos, el sistema dejaría de proyectar para limitarse a repetir el pasado."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Descartando la mala suerte: la prueba de Pitágoras"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un equipo talentoso cae al sótano, la primera hipótesis suele ser la mala suerte en juegos cerrados. Los números la descartan de plano: Margarita ha anotado 187 carreras y permitido 231 (diferencial de -44). Su récord Pitagórico esperado es de 13.8 ganados y 20.2 perdidos (.405), apenas 0.8 victorias por encima de su 13-21 real. Aunque tienen marca de 2-5 en encuentros decididos por una carrera y 7-11 como locales en Guatamare, los insulares están perdiendo porque reciben 6.79 carreras por juego."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«Bravos no es víctima de la varianza ni de la mala suerte: su diferencial de -44 carreras respalda casi al decimal su récord real de 13-21.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Tráfico extremo en las bases (WHIP 1.71) y 42 jonrones permitidos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La autopsia del pitcheo revela el origen del problema. Tanto la rotación (151.0 IP, 4.4 entradas por apertura, WHIP de 1.70 y FIP de 4.67) como el bullpen (142.2 IP, WHIP de 1.73, FIP de 5.23 y un diferencial K-BB% de apenas +4.81%) están congestionando las almohadillas a un ritmo insostenible de casi dos corredores por entrada. A ello se suman 42 cuadrangulares recibidos en 34 compromisos (1.24 HR por juego), neutralizando por completo la ventaja natural de lanzar en un estadio favorable al pitcheo como Margarita (Factor de Parque 0.941)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. La brecha entre el Power Rating y el impacto real (WPA)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de otros clubes donde las estrellas se ausentan, los referentes de Bravos han estado en el terreno (Peralta, Pérez, Doubront, Olivares, Amarista y Gutiérrez suman presencia en los 34 juegos). El problema es la ejecución situacional: solo David Peralta (+1.23 WPA, +1.04 WPA/LI) está rindiendo a nivel de MVP. Carlos Pérez muestra un bateo productivo en contexto neutral (+0.88 WPA/LI), pero la falta de batazos oportunos reduce su WPA total a +0.20, mientras Alvarado (-0.30), Doubront (-0.12) y Olivares (-0.02) operan en terreno neutro o negativo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el extremo opuesto, cuatro piezas de uso frecuente han hundido las probabilidades de victoria del club en momentos apremiantes: el relevista cubano Darien Núñez (61.5 de rating, pero -0.96 WPA frente a -0.15 WPA/LI, señal inequívoca de colapsos en innings de alto apremio), César Idrogo (-0.87 WPA en 23 juegos), Alejandro Hernández (-0.72 WPA) y José Herrera (-0.68 WPA). Entre los cuatro acumulan -3.23 victorias restadas."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Conclusión: qué esperar en el cierre de temporada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Margarita es el ejemplo perfecto de por qué la sabermetría separa el talento del resultado. Su plantilla sigue teniendo la profundidad ofensiva para competir de tú a tú en el Caribe, pero mientras su cuerpo de lanzadores no reduzca un WHIP colectivo de 1.71 ni contenga el daño en entradas tardías, el talento proyectado seguirá atrapado en el fondo de la tabla."
+        }
+      ]
+    },
     {
       "id": "que-es-re24-lvbp-matriz-estados-metodologia",
       "slug": "que-es-re24-lvbp-matriz-estados-metodologia",

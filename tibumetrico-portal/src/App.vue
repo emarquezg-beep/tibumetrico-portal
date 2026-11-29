@@ -532,8 +532,8 @@ function headshotUrl(pid) {
           <span class="text-2xl font-black tracking-tighter text-[#161616] uppercase leading-none">
             TIBUMÉTRICO
           </span>
-          <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#52525B] hidden sm:inline">
-            Sabermetría & Análisis · {{ metaLvbp.season }}
+          <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#52525B] hidden sm:inline">
+            El estándar sabermétrico de la LVBP y el Caribe
           </span>
         </button>
 
