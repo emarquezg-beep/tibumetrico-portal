@@ -338,6 +338,90 @@
   },
   "destacados": [
     {
+      "id": "recalibracion-equivalencia-lmbp-lvbp-guzman-rocchio",
+      "slug": "recalibracion-equivalencia-lmbp-lvbp-guzman-rocchio",
+      "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
+      "fecha": "29 Noviembre 2026",
+      "fechaISO": "2026-11-29",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "4 min de lectura",
+      "titulo": "Por qué recalibramos la LMBP: el caso Jesús Guzmán vs. Brayan Rocchio",
+      "seoDescription": "Auditamos 48,855 PA de la LMBP y 81,658 de la LVBP tras el caso Guzmán vs. Rocchio: la mediana estricta (0.941) corrigió el puente ofensivo.",
+      "keywords": "equivalencia LMBP LVBP, Power Ranking LVBP 2026, Jesus Guzman Brayan Rocchio, sabermetria beisbol venezolano, OPS equivalente Liga Mayor, calibracion modelos beisbol, Tibumetrico",
+      "bajada": "Una auditoría interna al Power Ranking detectó una anomalía entre un veterano de la Liga Mayor y un titular de Grandes Ligas. Así la resolvimos con datos y dos líneas de código.",
+      "datoDestacado": {
+        "cifra": "0.941",
+        "etiqueta": "Mediana estricta LVBP/LMBP en 75 pares de jugadores con al menos 80 PA en ambas ligas (2022–2026)"
+      },
+      "metricaArte": {
+        "valor": "0.941",
+        "sub": "Mediana estricta LVBP/LMBP en 75 pares de jugadores con al menos 80 PA en ambas ligas (2022–2026)",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "Un modelo sabermétrico serio no se mide por su capacidad de producir números complejos, sino por su disposición a ser auditado cuando esos números contradicen la realidad del terreno. Al desplegar nuestro nuevo módulo de Organizaciones 365 Días —que evalúa a los 1,092 peloteros criollos en reserva de la LVBP— saltó una alerta inmediata en la tabla de Tiburones de La Guaira: Jesús Guzmán (59.2 de Power Rating) aparecía ligeramente por encima de Brayan Rocchio (59.1)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A simple vista, el resultado no superaba la prueba del sentido común beisbolero. Guzmán, un bateador veterano prácticamente retirado del circuito invernal y limitado a la Liga Mayor de Béisbol Profesional (LMBP), venía de registrar .688 de OPS en 190 apariciones en 2026 con Delfines de La Guaira. Rocchio, por su parte, es el campocorto titular de los Guardianes de Cleveland en Grandes Ligas, donde acaba de sumar 592 apariciones con .704 de OPS (.253/.313/.391). Había que abrir el capó del motor."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Anatomía de la paradoja: por qué empataron en el ranking"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El diagnóstico reveló tres factores actuando en simultáneo. Primero, nuestro Power Rating de bateadores mide exclusivamente producción ofensiva proyectada en contexto LVBP, sin incorporar valor defensivo ni ajuste posicional (donde Rocchio saca una ventaja abismal como shortstop de MLB). Segundo, el algoritmo pondera los últimos cuatro años (1.00 / 0.65 / 0.35 / 0.18), por lo que el .704 de Rocchio en 2026 —escalado por el puente MLB → LVBP de 1.155— se promediaba con sus campañas ofensivas más discretas en Grandes Ligas, dejándolo en .772 de OPS equivalente sobre 1,574 PA."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El tercer factor era el verdadero foco de distorsión: el puente de traducción de la Liga Mayor hacia la LVBP estaba calibrado en 0.970. Bajo ese multiplicador casi 1 a 1, las campañas previas de Guzmán en la LMBP —.943 de OPS en 2025, .941 en 2024 y .875 en 2023— pesaban en el modelo como si hubieran sido temporadas de nivel Jugador Más Valioso en el invierno venezolano, inflando su OPS equivalente a .774 y eclipsando su caída de 2026."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«El pitcheo de la LMBP ya mostraba una caída de -2.66% en K-BB% frente a la LVBP; si el nivel de los brazos es inferior, el bateo no podía traducirse casi uno a uno.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Auditoría sobre 130,513 apariciones: el engaño de la media"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En lugar de aplicar un castigo arbitrario a la Liga Mayor, sometimos la hipótesis a una auditoría estricta con datos reales del período 2022–2026. El primer hallazgo explica por qué el parámetro inicial parecía razonable: al compartir los mismos estadios venezolanos y una base similar de peloteros criollos, el entorno ofensivo global es prácticamente idéntico, con un OPS promedio de 0.798 en la LMBP (48,855 PA) frente a 0.796 en la LVBP (81,658 PA)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sin embargo, al aislar exclusivamente a los jugadores que disputaron ambas ligas en el mismo año calendario con un mínimo estricto de 80 apariciones al plato en cada circuito (n=75 pares), apareció el sesgo de muestra pequeña. Mientras la media aritmética se ubicaba en 0.992 —inflada por unos pocos bateadores que ligaron rachas calientes en invierno—, la mediana real cayó a 0.941. Pasar del verano venezolano al pitcheo importado y de Triple-A/MLB de la LVBP cuesta, en el caso típico, alrededor de un 6% de OPS."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Cuando la arquitectura responde: análisis primero, dos líneas de código después"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Este episodio dejó una lección técnica igual de valiosa que la estadística. El trabajo pesado fue puramente analítico: cuestionar una salida anómala, cruzar más de ciento treinta mil apariciones y distinguir la media de la mediana para aislar el sesgo de supervivencia. Una vez identificada la causa raíz, la solidez de la infraestructura de Tibumétrico hizo el resto."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Gracias a que el motor de equivalencias, la caché multi-liga y los exportadores del portal están desacoplados y estandarizados, no hubo que reescribir ningún módulo ni rehacer bases de datos. Bastó modificar un par de líneas —reemplazar el factor 0.970 por 0.941 en el calculador de ratings y en el sincronizador del portal— y volver a ejecutar el flujo para recalibrar en cuestión de segundos a los más de mil peloteros del sistema y publicar los datos corregidos en producción."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«En un proyecto bien estructurado, corregir un sesgo metodológico no requiere semanas de programación: requiere rigor para encontrarlo y dos líneas de código para resolverlo.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. El estándar hacia adelante"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A partir de hoy, el puente empírico de bateo LMBP → LVBP queda fijado oficialmente en 0.941 en todo el ecosistema de Tibumétrico, desde el Power Ranking diario hasta el seguimiento de Organizaciones 365 Días. Seguiremos auditando cada parámetro con la misma transparencia: cuando los datos y el ojo beisbolero chocan, la respuesta nunca es maquillar el resultado, sino afinar la lupa hasta entender por qué."
+        }
+      ]
+    },
+    {
       "id": "paradoja-bravos-margarita-2026",
       "slug": "paradoja-bravos-margarita-2026",
       "categoria": "INVESTIGACIÓN · POWER RANKING VS. REALIDAD",
