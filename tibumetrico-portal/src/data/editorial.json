@@ -250,93 +250,185 @@
     }
   ],
   "principal": {
-    "id": "como-calculamos-owar-fwar-lvbp-metodologia",
-    "slug": "como-calculamos-owar-fwar-lvbp-metodologia",
-    "numero": "03",
-    "estadoBadge": "FIJADO · METODOLOGÍA ACTIVA",
-    "publicado": true,
-    "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
-    "fecha": "28 Noviembre 2026",
+    "id": "espejismo-primer-inning-tiburones-la-guaira-lvbp-2026",
+    "slug": "espejismo-primer-inning-tiburones-la-guaira-lvbp-2026",
+    "categoria": "INVESTIGACION · LVBP 2026-27",
+    "fecha": "30 Noviembre 2026",
+    "fechaISO": "2026-11-30",
     "autor": "Ernesto Marquez · Tibumetrico Research",
     "lectura": "5 min de lectura",
-    "titulo": "Cómo calculamos oWAR y fWAR en la LVBP: metodología, fórmulas y límites reales",
-    "bajada": "Desglose técnico de nuestro motor de oWAR y fWAR calibrado con 189,931 apariciones al plato de la LVBP, el stack en Python y DuckDB que lo actualiza cada madrugada y por qué somos transparentes con sus límites.",
-    "fechaISO": "2026-11-28",
-    "seoDescription": "Descubre cómo Tibumétrico calcula oWAR y fWAR para la LVBP con 189,931 PA, factores de parque, gmLI y un stack en Python y DuckDB sin ocultar límites.",
-    "keywords": "oWAR LVBP, fWAR LVBP, como se calcula el WAR en beisbol, sabermetria LVBP, factores de parque LVBP, gmLI relevistas, wOBA LVBP, Tibumetrico",
+    "titulo": "El espejismo del primer inning: por qué La Guaira domina el arranque y cede al cierre",
+    "seoDescription": "Datos al 29-nov (juego 38): La Guaira batea .982 OPS en el 1.º y .716 desde el 7.º, mientras sus abridores sobrecargan a un relevo que rinde al ritmo de la liga.",
+    "keywords": "Tiburones de La Guaira 2026, primer inning LVBP, bullpen Tiburones de La Guaira, ofensiva ultimos innings LVBP, sabermetria beisbol venezolano, cerrar el cuadro primer inning, Tibumetrico",
+    "bajada": "Tiburones anota en el 1.er inning en el 55.3% de sus juegos, pero su diferencial pasa de +1.05 en los primeros seis episodios a -1.16 desde el séptimo.",
     "datoDestacado": {
-      "cifra": "189,931 PA",
-      "etiqueta": "Apariciones al plato (2015–2026) usadas para calibrar wOBA, RPW y WAR propios de la LVBP"
+      "cifra": "-1.16 R/J",
+      "etiqueta": "Diferencial de carreras de La Guaira desde el 7.º inning en 2026 (al juego 38), frente a +1.05 en los innings 1 al 6"
     },
     "metricaArte": {
-      "valor": "189,931 PA",
-      "sub": "Apariciones al plato (2015–2026) usadas para calibrar wOBA, RPW y WAR propios de la LVBP",
+      "valor": "-1.16 R/J",
+      "sub": "Diferencial de carreras de La Guaira desde el 7.º inning en 2026 (al juego 38), frente a +1.05 en los innings 1 al 6",
       "acento": "navy"
     },
     "contenido": [
       {
         "tipo": "parrafo",
-        "texto": "Hablar de WAR (Wins Above Replacement) en la Liga Venezolana de Béisbol Profesional suele generar dos reacciones inmediatas: escepticismo por falta de datos o debates encendidos cuando la métrica contradice al promedio de bateo tradicional. En Tibumétrico decidimos construir un motor propio de oWAR para bateadores y fWAR para lanzadores calibrado exclusivamente sobre el entorno real de la LVBP, sin importar constantes prestadas de Grandes Ligas y declarando desde el primer día qué podemos medir con rigor y qué no."
-      },
-      {
-        "tipo": "parrafo",
-        "texto": "Nuestro cálculo no parte de resúmenes de boxscore, sino de 43,613 medias entradas válidas y 189,931 apariciones al plato oficiales de temporada regular entre 2015 y 2026. El resultado es un sistema reproducible que reproduce la historia competitiva de la liga: campañas históricas como la de Jesús Valdez en 2017 (3.52 oWAR), Breyvic Valera en 2016 (3.19 oWAR) o Raúl Rivero en 2016 (1.93 fWAR) lideran las tablas con una escala ajustada a torneos de 56 a 63 juegos."
+        "texto": "En el béisbol venezolano existe una obsesión recurrente con el primer episodio. Hace unas semanas, el debate giraba en torno a la decisión de cerrar el cuadro en el arranque para evitar una carrera temprana; hoy, la conversación entre la fanaticada de los Tiburones de La Guaira se centra en la frustración de ver escapar ventajas construidas desde el inicio. Al cruzar nuestras dos investigaciones sobre el primer inning —el costo histórico de permitir carreras (2006–2026, 4,766 juegos) y el comportamiento de La Guaira en 2026 (datos al 29 de noviembre, juego 38, fuente: API de estadísticas de MLB)— emerge una misma conclusión: en la LVBP, el primer inning no gana juegos por sí solo, ni defendiéndolo ni ganándolo."
       },
       {
         "tipo": "subtitulo",
-        "texto": "1. El stack tecnológico: del feed oficial al portal cada madrugada"
+        "texto": "1. Lo que dice la historia: una carrera temprana no sentencia el partido"
       },
       {
         "tipo": "parrafo",
-        "texto": "Ninguna métrica avanzada es defendible si depende de hojas de cálculo manuales. Toda la tubería de Tibumétrico corre sobre Python 3.12 y DuckDB. Cada madrugada a las 4:00 AM, un flujo automatizado descarga los archivos jugada por jugada desde la API oficial de estadísticas de MLB (statsapi.mlb.com, liga 135) y los materializa en una base analítica de solo lectura (tibumetrico_analisis.duckdb) con tablas separadas de juegos, apariciones al plato, lanzamientos y rosters."
+        "texto": "En nuestro análisis histórico de 21 temporadas (4,766 juegos de ronda regular), medimos el costo real de permitir anotaciones en la primera entrada. Para un equipo local defendiendo la alta del 1.º con la pizarra 0-0, conceder la primera carrera cuesta 9.4 puntos porcentuales de probabilidad de victoria, mientras que abrir la puerta a la segunda (10.4 puntos) y a la tercera o más (15.3 puntos) resulta todavía más costoso. Por esa razón, sacrificar outs o arriesgar un rally grande para evitar una sola carrera en el primer episodio no encuentra respaldo empírico."
       },
       {
         "tipo": "parrafo",
-        "texto": "Sobre esa base corren tres scripts encadenados: calibrar_re24_woba.py recalcula la matriz de expectativa de carreras y los pesos lineales; calcular_owar.py y calcular_fwar.py generan los valores individuales; y sincronizar_portal_jugadores.py empaqueta los resultados en portal_jugadores.json. El flujo concluye con un commit automático hacia el repositorio web en Vue y Vite desplegado en Vercel bajo arquitectura Git-Ops. Antes de pasar a producción, el motor completo debe superar 16 pruebas automatizadas en prueba_war.py que verifican monotonicidad, escalas y casos borde."
+        "texto": "La contracara ofensiva confirma el mismo principio. En la era 2015–2026 (2,505 juegos, con un promedio de 10.13 carreras por partido), terminar el primer inning arriba por una carrera apenas se traduce en un 62.3% de victorias (n=624). En una liga de alto volumen ofensivo, la ventaja inicial es un buen punto de partida, pero deja ocho episodios completos por resolver."
       },
       {
         "tipo": "subtitulo",
-        "texto": "2. Cómo calculamos el oWAR-LVBP para bateadores"
+        "texto": "2. La paradoja de La Guaira 2026: ataque histórico al inicio, conversión discreta"
       },
       {
         "tipo": "parrafo",
-        "texto": "El corazón del oWAR es el wRAA (Weighted Runs Above Average), pero calculado con pesos lineales nativos de Venezuela. En la LVBP se anotan más de 10 carreras por juego, lo que produce un OBP y wOBA de liga de 0.3516 (escala 1.1621) y un valor de 11.081 carreras por victoria (RPW). Bajo este entorno, un boleto pesa 0.778, un pelotazo 0.797, un sencillo 0.940, un doble 1.312, un triple 1.631 y un jonrón 2.029. Embasarse tiene un valor relativo mayor que en MLB porque el tráfico en bases dispara los rallies con mayor frecuencia."
+        "texto": "Tiburones de La Guaira es el caso de estudio perfecto de esta dinámica en la temporada 2026-27. Al corte del juego 38 (29 de noviembre), los escualos han anotado al menos una carrera en el primer inning en 21 de 38 encuentros (55.3%), muy por encima del promedio de la liga (34.1%, 101 de 296) y de su propio registro histórico previo (31.7% entre 2006 y 2025). Es la segunda marca más alta en 161 campañas de equipo a la altura del juego 38, solo detrás de los 22 de Leones en 2024."
       },
       {
         "tipo": "parrafo",
-        "texto": "Al wRAA le sumamos cuatro capas: primero, el ajuste de parque calibrado bayesianamente sobre 21 temporadas (desde Valencia con 1.108 y Caracas con 1.077 hasta Maracaibo con 0.820), ponderado por los estadios reales donde el bateador tomó cada turno. Segundo, el corrido de bases (BsR), combinando robos y atrapados extraídos directamente del campo runners_json (+0.20 por robo, -0.40 por atrapado) más el ajuste por dobleplays bateados. Tercero, un ajuste posicional escalado a 56 juegos (desde +4.3 carreras para el receptor y +2.6 para el campocorto hasta -4.3 para la primera base y -6.0 para el designado por cada 240 PA). Cuarto, el nivel de reemplazo (20 carreras por cada 600 PA), dividiendo la suma final entre el RPW de la temporada."
+        "texto": "Sin embargo, su récord en esos 21 partidos es de 12-9 (57.1%), por debajo del 66.2% (53-27) que registra el resto de la LVBP cuando anota en la apertura. Aunque en una muestra de 21 juegos esa brecha sigue siendo estadísticamente compatible con el azar (p=0.2530), el desglose por tramos muestra con precisión dónde se evapora el trabajo temprano: La Guaira domina los primeros seis episodios con un diferencial de +1.05 carreras por juego, pero entrega el saldo completo del séptimo inning en adelante con un -1.16 por partido (1.45 anotadas frente a 2.61 permitidas)."
       },
       {
         "tipo": "cita",
-        "texto": "«No estimamos la defensa individual con errores de boxscore porque introduciría más ruido que señal: lo llamamos oWAR precisamente por rigor metodológico.»"
+        "texto": "«La Guaira domina los innings 1 al 6 (+1.05 carreras por juego) y cede toda la ventaja desde el séptimo (-1.16), combinando una caída de 266 puntos de OPS con un bullpen sobrecargado.»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "3. Cómo calculamos el fWAR-LVBP para lanzadores (con gmLI)"
+        "texto": "3. La mitad invisible del problema: una ofensiva que se apaga al cierre"
       },
       {
         "tipo": "parrafo",
-        "texto": "Para los lanzadores implementamos la metodología de FanGraphs basada en FIP (Fielding Independent Pitching), aislando lo que el pitcher controla directamente: ponches, boletos no intencionales, pelotazos, jonrones e innings lanzados. En lugar de depender de carreras limpias, calibramos el FIP anual a la escala de carreras totales permitidas por cada nueve entradas (FIPR9) de la LVBP y lo ajustamos por el factor de parque exacto de los estadios donde trabajó cada brazo."
+        "texto": "Cuando un equipo pierde ventajas tardías, el foco casi siempre recae exclusivamente sobre el relevo. Los números de 2026 revelan que la alineación de La Guaira tiene un peso equivalente en la ecuación. El OPS colectivo de Tiburones arranca en .982 en el primer inning (198 PA, frente a .824 del resto de la liga) y se mantiene en .889 en los innings 2 y 3 (347 PA). A partir de la mitad del encuentro la curva desciende sin pausa: .781 entre el 4.º y el 6.º (521 PA, frente a .833 de la liga) hasta desplomarse a .716 del 7.º en adelante (475 PA, 102 puntos por debajo del .818 del resto del circuito)."
       },
       {
         "tipo": "parrafo",
-        "texto": "Un punto crítico en una liga donde los abridores promedian cerca de 3.5 entradas es valorar justamente al bullpen. Por eso integramos el Leverage Index al entrar al juego (gmLI), calculado empíricamente desde nuestra tabla de Expectativa de Victoria de la LVBP (incluyendo la corrección de entrada efectiva para juegos de doble cartelera a 7 innings). Siguiendo el estándar exacto de FanGraphs, aplicamos el multiplicador suavizado (1 + gmLI) / 2 a las apariciones de relevo y 1.00 a las aperturas. Además, para evitar distorsiones en lanzadores híbridos, tanto el nivel de reemplazo (+1.15 sobre RA9 para abridores y +0.85 para relevistas) como el multiplicador gmLI se ponderan por outs reales lanzados en cada rol, no por cantidad de juegos."
+        "texto": "El contraste dentro de los 21 juegos donde La Guaira anotó en el primero es contundente. En las 12 victorias, la ofensiva produjo 2.67 carreras en el 1.º y sumó 7.00 carreras adicionales en el resto del compromiso (con 4.42 permitidas). En las 9 derrotas, en cambio, anotó 1.33 en el 1.º y apenas 3.11 en los ocho innings posteriores, mientras el pitcheo permitió 8.22 por juego. Además, el bajón no responde simplemente a enfrentar relevistas: contra el bullpen rival en los innings 2 y 3, La Guaira batea .845 (73 PA), pero cae a .716 desde el 7.º (475 PA)."
       },
       {
         "tipo": "subtitulo",
-        "texto": "4. Los límites que declaramos de frente"
+        "texto": "4. El matiz del bullpen: mismo ritmo que la liga, pero mayor carga de trabajo"
       },
       {
         "tipo": "parrafo",
-        "texto": "La transparencia es la mejor defensa contra cualquier crítica. En la LVBP no existe tracking óptico tipo Statcast: el feed oficial no trae velocidad de salida, ángulos de batazo ni ubicación de fildeadores para construir UZR u OAA. Por eso nuestro índice ofensivo se llama oWAR y no WAR total; reconoce la dificultad de la posición defensiva, pero no finge medir el alcance individual del guante. Del mismo modo, en temporadas de 56 juegos las muestras son cortas y un jugador en racha puede oscilar con rapidez."
+        "texto": "Al separar el pitcheo de La Guaira por rol (carreras permitidas durante la permanencia del lanzador), aparece el segundo hallazgo clave. Los relevistas escualos permiten 16.4 carreras por cada 100 turnos enfrentados, una tasa incluso ligeramente inferior al promedio de la liga (16.8). El excedente de carreras permitidas por el bullpen (4.32 por juego frente a 4.10 de la liga) no nace de un peor rendimiento por bateador, sino del volumen de trabajo."
       },
       {
         "tipo": "parrafo",
-        "texto": "Con estas reglas sobre la mesa, el oWAR y el fWAR de Tibumétrico ofrecen la radiografía más cercana al estándar profesional de MLB disponible hoy para el béisbol venezolano: neutral al contexto de compañeros en base, corregida por estadio y presión de juego, y auditada automáticamente cada mañana."
+        "texto": "La sobrecarga se origina en la rotación abridora. Los iniciadores de La Guaira permiten 15.6 carreras por cada 100 turnos (liga: 13.1) y salen más temprano del montículo, cubriendo apenas 13.8 turnos por juego frente a los 16.3 del promedio del circuito. Esa brecha obliga al relevo a absorber 26.3 turnos por encuentro (liga: 24.4), exponiendo a un cuerpo de relevistas de rendimiento estándar a más entradas de alta exigencia justo cuando su propia ofensiva deja de producir."
+      },
+      {
+        "tipo": "cita",
+        "texto": "«El relevo de La Guaira permite 16.4 carreras por cada 100 turnos, al mismo ritmo que la liga (16.8); su desgaste nace de unos abridores que apenas cubren 13.8 turnos por juego.»"
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "5. Qué vigilar en los últimos 18 juegos de la ronda regular"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Con 18 encuentros por disputar en la temporada regular de 56 juegos, los datos dejan dos indicadores claros para seguir de cerca sin caer en explicaciones simplistas. Sostener ventajas en la LVBP exige atacar ambos frentes al mismo tiempo: extender la duración de los abridores para aliviar el volumen del bullpen y recuperar la producción ofensiva en el último tercio del juego, donde el equipo acumula hoy su mayor déficit competitivo."
       }
     ]
   },
   "destacados": [
+    {
+      "id": "como-calculamos-owar-fwar-lvbp-metodologia",
+      "slug": "como-calculamos-owar-fwar-lvbp-metodologia",
+      "numero": "03",
+      "estadoBadge": "FIJADO · METODOLOGÍA ACTIVA",
+      "publicado": true,
+      "categoria": "METODOLOGÍA · SABERMETRÍA LVBP",
+      "fecha": "28 Noviembre 2026",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "5 min de lectura",
+      "titulo": "Cómo calculamos oWAR y fWAR en la LVBP: metodología, fórmulas y límites reales",
+      "bajada": "Desglose técnico de nuestro motor de oWAR y fWAR calibrado con 189,931 apariciones al plato de la LVBP, el stack en Python y DuckDB que lo actualiza cada madrugada y por qué somos transparentes con sus límites.",
+      "fechaISO": "2026-11-28",
+      "seoDescription": "Descubre cómo Tibumétrico calcula oWAR y fWAR para la LVBP con 189,931 PA, factores de parque, gmLI y un stack en Python y DuckDB sin ocultar límites.",
+      "keywords": "oWAR LVBP, fWAR LVBP, como se calcula el WAR en beisbol, sabermetria LVBP, factores de parque LVBP, gmLI relevistas, wOBA LVBP, Tibumetrico",
+      "datoDestacado": {
+        "cifra": "189,931 PA",
+        "etiqueta": "Apariciones al plato (2015–2026) usadas para calibrar wOBA, RPW y WAR propios de la LVBP"
+      },
+      "metricaArte": {
+        "valor": "189,931 PA",
+        "sub": "Apariciones al plato (2015–2026) usadas para calibrar wOBA, RPW y WAR propios de la LVBP",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "Hablar de WAR (Wins Above Replacement) en la Liga Venezolana de Béisbol Profesional suele generar dos reacciones inmediatas: escepticismo por falta de datos o debates encendidos cuando la métrica contradice al promedio de bateo tradicional. En Tibumétrico decidimos construir un motor propio de oWAR para bateadores y fWAR para lanzadores calibrado exclusivamente sobre el entorno real de la LVBP, sin importar constantes prestadas de Grandes Ligas y declarando desde el primer día qué podemos medir con rigor y qué no."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Nuestro cálculo no parte de resúmenes de boxscore, sino de 43,613 medias entradas válidas y 189,931 apariciones al plato oficiales de temporada regular entre 2015 y 2026. El resultado es un sistema reproducible que reproduce la historia competitiva de la liga: campañas históricas como la de Jesús Valdez en 2017 (3.52 oWAR), Breyvic Valera en 2016 (3.19 oWAR) o Raúl Rivero en 2016 (1.93 fWAR) lideran las tablas con una escala ajustada a torneos de 56 a 63 juegos."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. El stack tecnológico: del feed oficial al portal cada madrugada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ninguna métrica avanzada es defendible si depende de hojas de cálculo manuales. Toda la tubería de Tibumétrico corre sobre Python 3.12 y DuckDB. Cada madrugada a las 4:00 AM, un flujo automatizado descarga los archivos jugada por jugada desde la API oficial de estadísticas de MLB (statsapi.mlb.com, liga 135) y los materializa en una base analítica de solo lectura (tibumetrico_analisis.duckdb) con tablas separadas de juegos, apariciones al plato, lanzamientos y rosters."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sobre esa base corren tres scripts encadenados: calibrar_re24_woba.py recalcula la matriz de expectativa de carreras y los pesos lineales; calcular_owar.py y calcular_fwar.py generan los valores individuales; y sincronizar_portal_jugadores.py empaqueta los resultados en portal_jugadores.json. El flujo concluye con un commit automático hacia el repositorio web en Vue y Vite desplegado en Vercel bajo arquitectura Git-Ops. Antes de pasar a producción, el motor completo debe superar 16 pruebas automatizadas en prueba_war.py que verifican monotonicidad, escalas y casos borde."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Cómo calculamos el oWAR-LVBP para bateadores"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El corazón del oWAR es el wRAA (Weighted Runs Above Average), pero calculado con pesos lineales nativos de Venezuela. En la LVBP se anotan más de 10 carreras por juego, lo que produce un OBP y wOBA de liga de 0.3516 (escala 1.1621) y un valor de 11.081 carreras por victoria (RPW). Bajo este entorno, un boleto pesa 0.778, un pelotazo 0.797, un sencillo 0.940, un doble 1.312, un triple 1.631 y un jonrón 2.029. Embasarse tiene un valor relativo mayor que en MLB porque el tráfico en bases dispara los rallies con mayor frecuencia."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al wRAA le sumamos cuatro capas: primero, el ajuste de parque calibrado bayesianamente sobre 21 temporadas (desde Valencia con 1.108 y Caracas con 1.077 hasta Maracaibo con 0.820), ponderado por los estadios reales donde el bateador tomó cada turno. Segundo, el corrido de bases (BsR), combinando robos y atrapados extraídos directamente del campo runners_json (+0.20 por robo, -0.40 por atrapado) más el ajuste por dobleplays bateados. Tercero, un ajuste posicional escalado a 56 juegos (desde +4.3 carreras para el receptor y +2.6 para el campocorto hasta -4.3 para la primera base y -6.0 para el designado por cada 240 PA). Cuarto, el nivel de reemplazo (20 carreras por cada 600 PA), dividiendo la suma final entre el RPW de la temporada."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«No estimamos la defensa individual con errores de boxscore porque introduciría más ruido que señal: lo llamamos oWAR precisamente por rigor metodológico.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Cómo calculamos el fWAR-LVBP para lanzadores (con gmLI)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para los lanzadores implementamos la metodología de FanGraphs basada en FIP (Fielding Independent Pitching), aislando lo que el pitcher controla directamente: ponches, boletos no intencionales, pelotazos, jonrones e innings lanzados. En lugar de depender de carreras limpias, calibramos el FIP anual a la escala de carreras totales permitidas por cada nueve entradas (FIPR9) de la LVBP y lo ajustamos por el factor de parque exacto de los estadios donde trabajó cada brazo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un punto crítico en una liga donde los abridores promedian cerca de 3.5 entradas es valorar justamente al bullpen. Por eso integramos el Leverage Index al entrar al juego (gmLI), calculado empíricamente desde nuestra tabla de Expectativa de Victoria de la LVBP (incluyendo la corrección de entrada efectiva para juegos de doble cartelera a 7 innings). Siguiendo el estándar exacto de FanGraphs, aplicamos el multiplicador suavizado (1 + gmLI) / 2 a las apariciones de relevo y 1.00 a las aperturas. Además, para evitar distorsiones en lanzadores híbridos, tanto el nivel de reemplazo (+1.15 sobre RA9 para abridores y +0.85 para relevistas) como el multiplicador gmLI se ponderan por outs reales lanzados en cada rol, no por cantidad de juegos."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Los límites que declaramos de frente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La transparencia es la mejor defensa contra cualquier crítica. En la LVBP no existe tracking óptico tipo Statcast: el feed oficial no trae velocidad de salida, ángulos de batazo ni ubicación de fildeadores para construir UZR u OAA. Por eso nuestro índice ofensivo se llama oWAR y no WAR total; reconoce la dificultad de la posición defensiva, pero no finge medir el alcance individual del guante. Del mismo modo, en temporadas de 56 juegos las muestras son cortas y un jugador en racha puede oscilar con rapidez."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con estas reglas sobre la mesa, el oWAR y el fWAR de Tibumétrico ofrecen la radiografía más cercana al estándar profesional de MLB disponible hoy para el béisbol venezolano: neutral al contexto de compañeros en base, corregida por estadio y presión de juego, y auditada automáticamente cada mañana."
+        }
+      ]
+    },
     {
       "id": "recalibracion-equivalencia-lmbp-lvbp-guzman-rocchio",
       "slug": "recalibracion-equivalencia-lmbp-lvbp-guzman-rocchio",
