@@ -250,98 +250,178 @@
     }
   ],
   "principal": {
-    "id": "espejismo-primer-inning-tiburones-la-guaira-lvbp-2026",
-    "slug": "espejismo-primer-inning-tiburones-la-guaira-lvbp-2026",
+    "id": "tiburones-corredores-cero-outs-re24-gidp-lvbp-2026",
+    "slug": "tiburones-corredores-cero-outs-re24-gidp-lvbp-2026",
     "categoria": "INVESTIGACION · LVBP 2026-27",
     "fecha": "30 Noviembre 2026",
     "fechaISO": "2026-11-30",
     "autor": "Ernesto Marquez · Tibumetrico Research",
-    "lectura": "5 min de lectura",
-    "titulo": "El espejismo del primer inning: por qué La Guaira domina el arranque y cede al cierre",
-    "seoDescription": "Datos al 29-nov (juego 38): La Guaira batea .982 OPS en el 1.º y .716 desde el 7.º, mientras sus abridores sobrecargan a un relevo que rinde al ritmo de la liga.",
-    "keywords": "Tiburones de La Guaira 2026, primer inning LVBP, bullpen Tiburones de La Guaira, ofensiva ultimos innings LVBP, sabermetria beisbol venezolano, cerrar el cuadro primer inning, Tibumetrico",
-    "bajada": "Tiburones anota en el 1.er inning en el 55.3% de sus juegos, pero su diferencial pasa de +1.05 en los primeros seis episodios a -1.16 desde el séptimo.",
+    "lectura": "4 min de lectura",
+    "titulo": "Tiburones con corredores y cero outs: el costo real de 20 dobles matanzas",
+    "seoDescription": "Datos al 29-nov (149 juegos): Tiburones lidera la LVBP en tráfico con 0 outs (137 episodios), pero sus 20 GIDP frenan su conversión RE24 a +0.07 por entrada.",
+    "keywords": "Tiburones de La Guaira 2026, matriz RE24 LVBP, bateo con bases llenas cero outs, doble matanza GIDP LVBP, sabermetria beisbol venezolano, Daniel Montano Adbert Alzolay, Tibumetrico",
+    "bajada": "La Guaira lidera la LVBP en entradas abiertas con corredores y cero outs (137), pero ocupa el último lugar en diferencial sobre expectativa (+0.07 por episodio) debido a 20 dobles matanzas.",
     "datoDestacado": {
-      "cifra": "-1.16 R/J",
-      "etiqueta": "Diferencial de carreras de La Guaira desde el 7.º inning en 2026 (al juego 38), frente a +1.05 en los innings 1 al 6"
+      "cifra": "20 GIDP",
+      "etiqueta": "Dobles matanzas de Tiburones en 209 turnos con corredores y 0 outs en 2026 (líder de toda la LVBP)"
     },
     "metricaArte": {
-      "valor": "-1.16 R/J",
-      "sub": "Diferencial de carreras de La Guaira desde el 7.º inning en 2026 (al juego 38), frente a +1.05 en los innings 1 al 6",
+      "valor": "20 GIDP",
+      "sub": "Dobles matanzas de Tiburones en 209 turnos con corredores y 0 outs en 2026 (líder de toda la LVBP)",
       "acento": "navy"
     },
     "contenido": [
       {
         "tipo": "parrafo",
-        "texto": "En el béisbol venezolano existe una obsesión recurrente con el primer episodio. Hace unas semanas, el debate giraba en torno a la decisión de cerrar el cuadro en el arranque para evitar una carrera temprana; hoy, la conversación entre la fanaticada de los Tiburones de La Guaira se centra en la frustración de ver escapar ventajas construidas desde el inicio. Al cruzar nuestras dos investigaciones sobre el primer inning —el costo histórico de permitir carreras (2006–2026, 4,766 juegos) y el comportamiento de La Guaira en 2026 (datos al 29 de noviembre, juego 38, fuente: API de estadísticas de MLB)— emerge una misma conclusión: en la LVBP, el primer inning no gana juegos por sí solo, ni defendiéndolo ni ganándolo."
+        "texto": "Pocas jugadas generan tanta frustración inmediata en la grada como llenar las bases sin outs en el octavo inning y salir de la entrada sin anotar. Eso ocurrió el 29 de noviembre en el duelo entre Tiburones de La Guaira y Leones del Caracas ante los envíos de Adbert Alzolay, desatando críticas sobre la supuesta falta de agresividad y bateo oportuno del conjunto escualo. Para separar la emoción del último episodio de la tendencia real de la campaña, auditamos los 149 juegos disputados en la temporada 2026-27 (corte al 29 de noviembre, fuente: API de estadísticas de MLB) utilizando nuestra matriz propia de expectativa de carreras (RE24) calibrada para la LVBP."
       },
       {
         "tipo": "subtitulo",
-        "texto": "1. Lo que dice la historia: una carrera temprana no sentencia el partido"
+        "texto": "1. Mucho tráfico temprano, mínima conversión sobre expectativa"
       },
       {
         "tipo": "parrafo",
-        "texto": "En nuestro análisis histórico de 21 temporadas (4,766 juegos de ronda regular), medimos el costo real de permitir anotaciones en la primera entrada. Para un equipo local defendiendo la alta del 1.º con la pizarra 0-0, conceder la primera carrera cuesta 9.4 puntos porcentuales de probabilidad de victoria, mientras que abrir la puerta a la segunda (10.4 puntos) y a la tercera o más (15.3 puntos) resulta todavía más costoso. Por esa razón, sacrificar outs o arriesgar un rally grande para evitar una sola carrera en el primer episodio no encuentra respaldo empírico."
+        "texto": "El primer hallazgo desmonta la idea de que La Guaira carece de presencia ofensiva en las almohadillas. Tiburones es el equipo que más amenazas tempranas fabrica en toda la liga: ha abierto 137 episodios únicos con corredores en circulación y cero outs, superando con holgura a Cardenales de Lara (120) y Águilas del Zulia (116). En esas 137 entradas anotó al menos una carrera en 69 ocasiones (50.4%, muy cerca del 51.4% global del circuito)."
       },
       {
         "tipo": "parrafo",
-        "texto": "La contracara ofensiva confirma el mismo principio. En la era 2015–2026 (2,505 juegos, con un promedio de 10.13 carreras por partido), terminar el primer inning arriba por una carrera apenas se traduce en un 62.3% de victorias (n=624). En una liga de alto volumen ofensivo, la ventaja inicial es un buen punto de partida, pero deja ocho episodios completos por resolver."
-      },
-      {
-        "tipo": "subtitulo",
-        "texto": "2. La paradoja de La Guaira 2026: ataque histórico al inicio, conversión discreta"
-      },
-      {
-        "tipo": "parrafo",
-        "texto": "Tiburones de La Guaira es el caso de estudio perfecto de esta dinámica en la temporada 2026-27. Al corte del juego 38 (29 de noviembre), los escualos han anotado al menos una carrera en el primer inning en 21 de 38 encuentros (55.3%), muy por encima del promedio de la liga (34.1%, 101 de 296) y de su propio registro histórico previo (31.7% entre 2006 y 2025). Es la segunda marca más alta en 161 campañas de equipo a la altura del juego 38, solo detrás de los 22 de Leones en 2024."
-      },
-      {
-        "tipo": "parrafo",
-        "texto": "Sin embargo, su récord en esos 21 partidos es de 12-9 (57.1%), por debajo del 66.2% (53-27) que registra el resto de la LVBP cuando anota en la apertura. Aunque en una muestra de 21 juegos esa brecha sigue siendo estadísticamente compatible con el azar (p=0.2530), el desglose por tramos muestra con precisión dónde se evapora el trabajo temprano: La Guaira domina los primeros seis episodios con un diferencial de +1.05 carreras por juego, pero entrega el saldo completo del séptimo inning en adelante con un -1.16 por partido (1.45 anotadas frente a 2.61 permitidas)."
+        "texto": "La brecha aparece al medir cuántas carreras fabrica una vez que enciende la amenaza. Frente a una expectativa teórica de 140.3 carreras según los estados iniciales de bases y outs, La Guaira sumó 150 anotaciones reales. Ese superávit de +9.7 carreras equivale a +0.07 por episodio, el diferencial más bajo de los ocho equipos de la LVBP y muy por debajo del promedio de la liga (+0.18) o del ritmo de Leones del Caracas (+0.40, con 153 reales frente a 110.5 esperadas en 106 episodios)."
       },
       {
         "tipo": "cita",
-        "texto": "«La Guaira domina los innings 1 al 6 (+1.05 carreras por juego) y cede toda la ventaja desde el séptimo (-1.16), combinando una caída de 266 puntos de OPS con un bullpen sobrecargado.»"
+        "texto": "«Tiburones es el equipo de la LVBP que más entradas abre con corredores y cero outs (137), pero ocupa el último puesto en rendimiento sobre expectativa (+0.07 carreras por episodio).»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "3. La mitad invisible del problema: una ofensiva que se apaga al cierre"
+        "texto": "2. El culpable silencioso: contacto rápido que termina en doble play"
       },
       {
         "tipo": "parrafo",
-        "texto": "Cuando un equipo pierde ventajas tardías, el foco casi siempre recae exclusivamente sobre el relevo. Los números de 2026 revelan que la alineación de La Guaira tiene un peso equivalente en la ecuación. El OPS colectivo de Tiburones arranca en .982 en el primer inning (198 PA, frente a .824 del resto de la liga) y se mantiene en .889 en los innings 2 y 3 (347 PA). A partir de la mitad del encuentro la curva desciende sin pausa: .781 entre el 4.º y el 6.º (521 PA, frente a .833 de la liga) hasta desplomarse a .716 del 7.º en adelante (475 PA, 102 puntos por debajo del .818 del resto del circuito)."
+        "texto": "Al abrir los 209 turnos al bate tomados por La Guaira con corredores en base y cero outs, los números tradicionales no muestran un desplome. El equipo batea .295/.360/.457 (.817 de OPS) y exhibe la tasa de ponches más baja de toda la liga con apenas un 9.6%. La alineación pone la pelota en juego con frecuencia, pero la dirección de ese contacto está saboteando sus propios rallies."
       },
       {
         "tipo": "parrafo",
-        "texto": "El contraste dentro de los 21 juegos donde La Guaira anotó en el primero es contundente. En las 12 victorias, la ofensiva produjo 2.67 carreras en el 1.º y sumó 7.00 carreras adicionales en el resto del compromiso (con 4.42 permitidas). En las 9 derrotas, en cambio, anotó 1.33 en el 1.º y apenas 3.11 en los ocho innings posteriores, mientras el pitcheo permitió 8.22 por juego. Además, el bajón no responde simplemente a enfrentar relevistas: contra el bullpen rival en los innings 2 y 3, La Guaira batea .845 (73 PA), pero cae a .716 desde el 7.º (475 PA)."
+        "texto": "Tiburones lidera toda la LVBP en rodados para doble matanza bajo este escenario con 20 GIDP en 209 apariciones al plato, por delante de Caribes y Bravos (18 cada uno). En términos de expectativa de carreras, un ponche con cero outs conserva al corredor en circulación con un out; un doble play, en cambio, borra de un golpe dos outs y vacía las bases. Pasar de corredor en primera sin outs (0.960 carreras esperadas) a bases limpias con dos outs (0.110) destruye 0.85 carreras en un solo lanzamiento."
       },
       {
         "tipo": "subtitulo",
-        "texto": "4. El matiz del bullpen: mismo ritmo que la liga, pero mayor carga de trabajo"
+        "texto": "3. Bases llenas sin outs: el sesgo de memoria tras el juego ante Caracas"
       },
       {
         "tipo": "parrafo",
-        "texto": "Al separar el pitcheo de La Guaira por rol (carreras permitidas durante la permanencia del lanzador), aparece el segundo hallazgo clave. Los relevistas escualos permiten 16.4 carreras por cada 100 turnos enfrentados, una tasa incluso ligeramente inferior al promedio de la liga (16.8). El excedente de carreras permitidas por el bullpen (4.32 por juego frente a 4.10 de la liga) no nace de un peor rendimiento por bateador, sino del volumen de trabajo."
+        "texto": "El desglose específico con casa llena y cero outs —un estado cuya expectativa histórica en la LVBP es de 2.651 carreras por episodio— revela cuánto pesa el sesgo de recencia en la percepción del aficionado. El episodio del 29 de noviembre ante Leones fue la primera y única vez en toda la campaña 2026-27 que La Guaira se fue en blanco con bases llenas sin outs."
       },
       {
         "tipo": "parrafo",
-        "texto": "La sobrecarga se origina en la rotación abridora. Los iniciadores de La Guaira permiten 15.6 carreras por cada 100 turnos (liga: 13.1) y salen más temprano del montículo, cubriendo apenas 13.8 turnos por juego frente a los 16.3 del promedio del circuito. Esa brecha obliga al relevo a absorber 26.3 turnos por encuentro (liga: 24.4), exponiendo a un cuerpo de relevistas de rendimiento estándar a más entradas de alta exigencia justo cuando su propia ofensiva deja de producir."
+        "texto": "En sus siete apariciones previas bajo ese mismo escenario, Tiburones había anotado en el 100% de las oportunidades (7 de 7), fabricando además rallies de dos o más carreras en seis de ellas para un total de 18 anotaciones frente a 21.2 esperadas (-3.2). Incluso Daniel Montaño, protagonista del turno clave ante Alzolay, venía de producir rallies de cuatro carreras ante Magallanes (13 de octubre) y tres ante Cardenales (31 de octubre) en sus dos turnos anteriores con casa llena y cero outs. El verdadero rezago con bases llenas en 2026 pertenece a Caribes de Anzoátegui, que apenas anotó en 5 de 12 episodios (41.7%, -9.8 bajo expectativa)."
       },
       {
         "tipo": "cita",
-        "texto": "«El relevo de La Guaira permite 16.4 carreras por cada 100 turnos, al mismo ritmo que la liga (16.8); su desgaste nace de unos abridores que apenas cubren 13.8 turnos por juego.»"
+        "texto": "«El cero ante Alzolay fue la primera vez en todo 2026 que La Guaira falló con bases llenas y cero outs; antes había anotado en 7 de 7 oportunidades.»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "5. Qué vigilar en los últimos 18 juegos de la ronda regular"
+        "texto": "4. Qué vigilar en el cierre de la ronda regular"
       },
       {
         "tipo": "parrafo",
-        "texto": "Con 18 encuentros por disputar en la temporada regular de 56 juegos, los datos dejan dos indicadores claros para seguir de cerca sin caer en explicaciones simplistas. Sostener ventajas en la LVBP exige atacar ambos frentes al mismo tiempo: extender la duración de los abridores para aliviar el volumen del bullpen y recuperar la producción ofensiva en el último tercio del juego, donde el equipo acumula hoy su mayor déficit competitivo."
+        "texto": "Los datos confirman que el problema de La Guaira con corredores en circulación sin outs no es pasividad en el plato ni incapacidad crónica con las bases llenas, sino el exceso de rodados que derivan en doble matanza (20 GIDP) y cortan el flujo de entradas largas. A diferencia del período 2015–2025, donde el club rindió exactamente al nivel esperado (+0.01 por episodio en 1,916 oportunidades), reducir la tasa de doble play en las próximas semanas será determinante para que el volumen de tráfico temprano se traduzca en ventajas más holgadas."
       }
     ]
   },
   "destacados": [
+    {
+      "id": "espejismo-primer-inning-tiburones-la-guaira-lvbp-2026",
+      "slug": "espejismo-primer-inning-tiburones-la-guaira-lvbp-2026",
+      "categoria": "INVESTIGACION · LVBP 2026-27",
+      "fecha": "30 Noviembre 2026",
+      "fechaISO": "2026-11-30",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "5 min de lectura",
+      "titulo": "El espejismo del primer inning: por qué La Guaira domina el arranque y cede al cierre",
+      "seoDescription": "Datos al 29-nov (juego 38): La Guaira batea .982 OPS en el 1.º y .716 desde el 7.º, mientras sus abridores sobrecargan a un relevo que rinde al ritmo de la liga.",
+      "keywords": "Tiburones de La Guaira 2026, primer inning LVBP, bullpen Tiburones de La Guaira, ofensiva ultimos innings LVBP, sabermetria beisbol venezolano, cerrar el cuadro primer inning, Tibumetrico",
+      "bajada": "Tiburones anota en el 1.er inning en el 55.3% de sus juegos, pero su diferencial pasa de +1.05 en los primeros seis episodios a -1.16 desde el séptimo.",
+      "datoDestacado": {
+        "cifra": "-1.16 R/J",
+        "etiqueta": "Diferencial de carreras de La Guaira desde el 7.º inning en 2026 (al juego 38), frente a +1.05 en los innings 1 al 6"
+      },
+      "metricaArte": {
+        "valor": "-1.16 R/J",
+        "sub": "Diferencial de carreras de La Guaira desde el 7.º inning en 2026 (al juego 38), frente a +1.05 en los innings 1 al 6",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el béisbol venezolano existe una obsesión recurrente con el primer episodio. Hace unas semanas, el debate giraba en torno a la decisión de cerrar el cuadro en el arranque para evitar una carrera temprana; hoy, la conversación entre la fanaticada de los Tiburones de La Guaira se centra en la frustración de ver escapar ventajas construidas desde el inicio. Al cruzar nuestras dos investigaciones sobre el primer inning —el costo histórico de permitir carreras (2006–2026, 4,766 juegos) y el comportamiento de La Guaira en 2026 (datos al 29 de noviembre, juego 38, fuente: API de estadísticas de MLB)— emerge una misma conclusión: en la LVBP, el primer inning no gana juegos por sí solo, ni defendiéndolo ni ganándolo."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Lo que dice la historia: una carrera temprana no sentencia el partido"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En nuestro análisis histórico de 21 temporadas (4,766 juegos de ronda regular), medimos el costo real de permitir anotaciones en la primera entrada. Para un equipo local defendiendo la alta del 1.º con la pizarra 0-0, conceder la primera carrera cuesta 9.4 puntos porcentuales de probabilidad de victoria, mientras que abrir la puerta a la segunda (10.4 puntos) y a la tercera o más (15.3 puntos) resulta todavía más costoso. Por esa razón, sacrificar outs o arriesgar un rally grande para evitar una sola carrera en el primer episodio no encuentra respaldo empírico."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La contracara ofensiva confirma el mismo principio. En la era 2015–2026 (2,505 juegos, con un promedio de 10.13 carreras por partido), terminar el primer inning arriba por una carrera apenas se traduce en un 62.3% de victorias (n=624). En una liga de alto volumen ofensivo, la ventaja inicial es un buen punto de partida, pero deja ocho episodios completos por resolver."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. La paradoja de La Guaira 2026: ataque histórico al inicio, conversión discreta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tiburones de La Guaira es el caso de estudio perfecto de esta dinámica en la temporada 2026-27. Al corte del juego 38 (29 de noviembre), los escualos han anotado al menos una carrera en el primer inning en 21 de 38 encuentros (55.3%), muy por encima del promedio de la liga (34.1%, 101 de 296) y de su propio registro histórico previo (31.7% entre 2006 y 2025). Es la segunda marca más alta en 161 campañas de equipo a la altura del juego 38, solo detrás de los 22 de Leones en 2024."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sin embargo, su récord en esos 21 partidos es de 12-9 (57.1%), por debajo del 66.2% (53-27) que registra el resto de la LVBP cuando anota en la apertura. Aunque en una muestra de 21 juegos esa brecha sigue siendo estadísticamente compatible con el azar (p=0.2530), el desglose por tramos muestra con precisión dónde se evapora el trabajo temprano: La Guaira domina los primeros seis episodios con un diferencial de +1.05 carreras por juego, pero entrega el saldo completo del séptimo inning en adelante con un -1.16 por partido (1.45 anotadas frente a 2.61 permitidas)."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«La Guaira domina los innings 1 al 6 (+1.05 carreras por juego) y cede toda la ventaja desde el séptimo (-1.16), combinando una caída de 266 puntos de OPS con un bullpen sobrecargado.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. La mitad invisible del problema: una ofensiva que se apaga al cierre"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un equipo pierde ventajas tardías, el foco casi siempre recae exclusivamente sobre el relevo. Los números de 2026 revelan que la alineación de La Guaira tiene un peso equivalente en la ecuación. El OPS colectivo de Tiburones arranca en .982 en el primer inning (198 PA, frente a .824 del resto de la liga) y se mantiene en .889 en los innings 2 y 3 (347 PA). A partir de la mitad del encuentro la curva desciende sin pausa: .781 entre el 4.º y el 6.º (521 PA, frente a .833 de la liga) hasta desplomarse a .716 del 7.º en adelante (475 PA, 102 puntos por debajo del .818 del resto del circuito)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El contraste dentro de los 21 juegos donde La Guaira anotó en el primero es contundente. En las 12 victorias, la ofensiva produjo 2.67 carreras en el 1.º y sumó 7.00 carreras adicionales en el resto del compromiso (con 4.42 permitidas). En las 9 derrotas, en cambio, anotó 1.33 en el 1.º y apenas 3.11 en los ocho innings posteriores, mientras el pitcheo permitió 8.22 por juego. Además, el bajón no responde simplemente a enfrentar relevistas: contra el bullpen rival en los innings 2 y 3, La Guaira batea .845 (73 PA), pero cae a .716 desde el 7.º (475 PA)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. El matiz del bullpen: mismo ritmo que la liga, pero mayor carga de trabajo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al separar el pitcheo de La Guaira por rol (carreras permitidas durante la permanencia del lanzador), aparece el segundo hallazgo clave. Los relevistas escualos permiten 16.4 carreras por cada 100 turnos enfrentados, una tasa incluso ligeramente inferior al promedio de la liga (16.8). El excedente de carreras permitidas por el bullpen (4.32 por juego frente a 4.10 de la liga) no nace de un peor rendimiento por bateador, sino del volumen de trabajo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La sobrecarga se origina en la rotación abridora. Los iniciadores de La Guaira permiten 15.6 carreras por cada 100 turnos (liga: 13.1) y salen más temprano del montículo, cubriendo apenas 13.8 turnos por juego frente a los 16.3 del promedio del circuito. Esa brecha obliga al relevo a absorber 26.3 turnos por encuentro (liga: 24.4), exponiendo a un cuerpo de relevistas de rendimiento estándar a más entradas de alta exigencia justo cuando su propia ofensiva deja de producir."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«El relevo de La Guaira permite 16.4 carreras por cada 100 turnos, al mismo ritmo que la liga (16.8); su desgaste nace de unos abridores que apenas cubren 13.8 turnos por juego.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "5. Qué vigilar en los últimos 18 juegos de la ronda regular"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con 18 encuentros por disputar en la temporada regular de 56 juegos, los datos dejan dos indicadores claros para seguir de cerca sin caer en explicaciones simplistas. Sostener ventajas en la LVBP exige atacar ambos frentes al mismo tiempo: extender la duración de los abridores para aliviar el volumen del bullpen y recuperar la producción ofensiva en el último tercio del juego, donde el equipo acumula hoy su mayor déficit competitivo."
+        }
+      ]
+    },
     {
       "id": "como-calculamos-owar-fwar-lvbp-metodologia",
       "slug": "como-calculamos-owar-fwar-lvbp-metodologia",
