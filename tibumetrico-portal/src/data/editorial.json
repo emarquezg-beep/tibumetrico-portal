@@ -331,6 +331,78 @@
   },
   "destacados": [
     {
+      "id": "importacion-historica-pitcheo-lvbp-8-equipos-2006-2026",
+      "slug": "importacion-historica-pitcheo-lvbp-8-equipos-2006-2026",
+      "categoria": "INVESTIGACION · HISTORIA LVBP",
+      "fecha": "01 Diciembre 2026",
+      "fechaISO": "2026-12-01",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "3 min de lectura",
+      "titulo": "Importacion en la LVBP (2006-2026): que franquicia aprovecha mejor sus cupos",
+      "seoDescription": "Auditoria sabermetrica de 21 temporadas (2006-2026) sobre el pitcheo importado de los 8 equipos de la LVBP: ERA, FIP y Probabilidad de Victoria Anadida (WPA).",
+      "keywords": "importacion LVBP, pitcheo importado LVBP, Cardenales de Lara importados, Tiburones de La Guaira importados, sabermetria LVBP, WPA LVBP, historia LVBP 2006 2026, Tibumetrico",
+      "bajada": "Un recorrido por 21 temporadas y 4,790 juegos revela cuales organizaciones convierten sus cupos extranjeros en victorias y cuales cargan con lastres estructurales en la lomita.",
+      "datoDestacado": {
+        "cifra": "+37.02 WPA",
+        "etiqueta": "Valor acumulado por el pitcheo importado de Cardenales de Lara entre 2006 y 2026"
+      },
+      "metricaArte": {
+        "valor": "+37.02 WPA",
+        "sub": "Valor acumulado por el pitcheo importado de Cardenales de Lara entre 2006 y 2026",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "En la Liga Venezolana de Beisbol Profesional (LVBP), la contratacion de jugadores importados suele analizarse temporada por temporada bajo el calor de los resultados inmediatos. Sin embargo, al ampliar la lente a 21 campanas consecutivas de ronda regular (2006-2026, 4,790 juegos oficiales procesados), emergen patrones organizacionales profundos sobre que franquicias realmente saben seleccionar, sostener y capitalizar brazos extranjeros."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Cardenales de Lara: el estandar de eficiencia en ambos roles"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ninguna organizacion de la liga exhibe tanta consistencia como Cardenales de Lara. En el relevo importado, los crepusculares ocupan el primer puesto absoluto en efectividad (3.66 ERA en 1,553.1 innings con 120 lanzadores) y liderazgo en probabilidad de victoria anadida (+16.95 WPA). A esto suman el segundo mejor cuerpo de abridores extranjeros de la era (4.15 ERA y +20.07 WPA en 2,117.0 entradas), acumulando +37.02 WPA combinados desde la lomita importada."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Aguilas del Zulia y Tigres de Aragua: especializacion por rol"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Otras dos franquicias destacan por dominar una fase especifica del juego. Aguilas del Zulia lidera toda la LVBP en abridores importados con 4.00 de efectividad y +27.55 WPA en 3,094.2 innings (92 lanzadores), compensando un bullpen extranjero mas discreto (4.25 ERA, +4.48 WPA). Tigres de Aragua presenta el perfil inverso: segundo mejor relevo importado del circuito (4.08 ERA, +12.50 WPA en 1,240.2 entradas) respaldado por una rotacion foranea solida (4.35 ERA, +19.34 WPA)."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«Mientras Cardenales de Lara acumula +37.02 WPA combinados con su pitcheo importado en 21 campanas, otras franquicias ceden terreno temporada tras temporada sin importar quien ocupe la gerencia.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. La zona media: Bravos, Caribes, Magallanes y Leones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el peloton intermedio aparecen matices claros entre resultados tradicionales y valor situacional. Bravos de Margarita registra la segunda mejor efectividad en relevo extranjero (3.84 ERA en 1,107.1 IP), aunque su impacto en momentos de presion fue moderado (+2.44 WPA). Caribes de Anzoategui (+19.53 WPA en abridores y +3.48 WPA en relevistas) y Navegantes del Magallanes (+11.42 WPA en abridores y +3.03 WPA en relevistas) lograron balances positivos en ambos departamentos. Leones del Caracas, en cambio, muestra el menor aporte acumulado de abridores importados en la liga (+5.90 WPA, 4.59 ERA) y un relevo extranjero practicamente neutro (+0.01 WPA, 4.30 ERA)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Tiburones de La Guaira: un lastre estructural en la lomita"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el extremo opuesto de la tabla se ubica Tiburones de La Guaira, que ocupa el octavo y ultimo lugar de la LVBP tanto en efectividad de abridores importados (4.85 ERA en 2,641.1 IP, +11.44 WPA) como en efectividad y valor neto de relevistas extranjeros (4.68 ERA y -3.82 WPA en 1,355.0 IP a traves de 162 brazos). El fenomeno atraviesa siete administraciones deportivas distintas desde 2006, senalando un desafio estructural de seleccion y adaptacion al entorno ofensivo."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "5. Que vigilar en el cierre de la temporada 2026-27"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con la recta final de la ronda regular en marcha, la diferencia entre clasificar directo o disputar el Comodin vuelve a recaer en la calidad de los brazos importados de cierre y en la capacidad de las gerencias para ajustar a tiempo antes de enero. Si deseas explorar tambien el impacto historico de los toleteros extranjeros en esta misma serie 2006-2026, comenta o escribenos para la segunda entrega de esta auditoria."
+        }
+      ]
+    },
+    {
       "id": "espejismo-primer-inning-tiburones-la-guaira-lvbp-2026",
       "slug": "espejismo-primer-inning-tiburones-la-guaira-lvbp-2026",
       "categoria": "INVESTIGACION · LVBP 2026-27",
