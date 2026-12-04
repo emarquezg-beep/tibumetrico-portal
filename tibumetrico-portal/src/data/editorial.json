@@ -319,6 +319,58 @@
   },
   "destacados": [
     {
+      "id": "impacto-movimientos-roster-tiburones-2026",
+      "slug": "impacto-movimientos-roster-tiburones-2026",
+      "categoria": "INVESTIGACION · LVBP 2026-27",
+      "fecha": "03 Diciembre 2026",
+      "fechaISO": "2026-12-03",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "2 min de lectura",
+      "titulo": "Balance Sabermétrico: El Impacto de los Movimientos en el Roster de Tiburones",
+      "seoDescription": "Analizamos el impacto sabermétrico de los cambios en el roster de Tiburones de La Guaira para la temporada 2026 con fWAR, FIP y WPA.",
+      "keywords": "Tiburones de La Guaira, LVBP 2026, Elieser Hernández, Henderson Álvarez, sabermetría béisbol",
+      "bajada": "Evaluamos con métricas avanzadas la salida de piezas clave como Elieser Hernández y la apuesta por la experiencia en las nuevas incorporaciones del conjunto litoralense.",
+      "datoDestacado": {
+        "cifra": "0.53",
+        "etiqueta": "fWAR aportado por Elieser Hernández antes de su salida"
+      },
+      "metricaArte": {
+        "valor": "0.53",
+        "sub": "fWAR aportado por Elieser Hernández antes de su salida",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Pérdidas en la Rotación y el Bullpen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los Tiburones de La Guaira han reestructurado su cuerpo monticular, prescindiendo de piezas que acumulaban volumen e impacto en la estructura de lanzadores. La baja más sensible es la de Elieser Hernández, quien dejó 0.53 fWAR en 28.2 entradas, con 30 ponches y un FIP de 5.40, restando estabilidad a la rotación. A esto se suma la salida de Johan Moreno, que aportó 0.17 fWAR en 13.0 episodios y un WPA positivo de +0.431, debilitando la profundidad del bullpen. Por último, Jared Wetherbee aportó destellos marginales en 4.1 innings (0.08 fWAR), cerrando el apartado de salidas."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Las Nuevas Caras y el Margen de Mejora"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para contrarrestar estas bajas, la gerencia incorporó a Alberto Mota, Emilker Guzmán y Henderson Álvarez. Mota registra -0.29 fWAR en 2.1 entradas este año, pero la franquicia busca recuperar su versión de 2024 (0.34 fWAR). Por su parte, Emilker Guzmán presenta -0.04 fWAR en 5.0 episodios con un FIP de 8.52, buscando redescubrir su efectividad pasada. Finalmente, el experimentado Henderson Álvarez suma 1.1 innings con 0.01 fWAR, aportando veteranía y versatilidad."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«La gerencia apuesta por una reestructuración interna del bullpen y la experiencia veterana para enderezar el rumbo monticular.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Conclusión y Perspectiva Sabermétrica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El club cede un neto positivo en fWAR inmediato al prescindir del volumen de Elieser Hernández y Johan Moreno, mientras que las incorporaciones muestran métricas iniciales adversas o muestras reducidas. El éxito de este movimiento dependerá de la capacidad de ajuste técnico que logren los nuevos brazos en el sistema de La Guaira."
+        }
+      ]
+    },
+    {
       "id": "tiburones-corredores-cero-outs-re24-gidp-lvbp-2026",
       "slug": "tiburones-corredores-cero-outs-re24-gidp-lvbp-2026",
       "categoria": "INVESTIGACION · LVBP 2026-27",
