@@ -250,74 +250,150 @@
     }
   ],
   "principal": {
-    "id": "auditoria-jugador-mes-noviembre-simon-muzziotti-lvbp-2026",
-    "slug": "auditoria-jugador-mes-noviembre-simon-muzziotti-lvbp-2026",
+    "id": "blanqueadas-historicas-rachas-tiburones-la-guaira-lvbp-2026",
+    "slug": "blanqueadas-historicas-rachas-tiburones-la-guaira-lvbp-2026",
     "categoria": "INVESTIGACION · LVBP 2026-27",
-    "fecha": "01 Diciembre 2026",
-    "fechaISO": "2026-12-01",
+    "fecha": "04 Diciembre 2026",
+    "fechaISO": "2026-12-04",
     "autor": "Ernesto Marquez · Tibumetrico Research",
     "lectura": "3 min de lectura",
-    "titulo": "Jugador del Mes en noviembre: los datos detras del premio a Simon Muzziotti",
-    "seoDescription": "Auditoria sabermetrica de noviembre 2026 en la LVBP: Simon Muzziotti lidero en RE24 (+12.0) y remolcadas (27), pero Carlos Rodriguez (0.97 oWAR) y Victor Bericoto (.",
-    "keywords": "Simon Muzziotti jugador del mes LVBP, Victor Bericoto LVBP 2026, Carlos Rodriguez Magallanes oWAR, sabermetria LVBP noviembre, RE24 WPA LVBP, Tibumetrico",
-    "bajada": "Auditamos los 85 juegos oficiales de noviembre con oWAR, RE24 y WPA para responder si el jardinero de Tiburones fue realmente el pelotero mas valioso del mes.",
+    "titulo": "Tiburones cae 9-0, corta 47 juegos anotando y conserva el récord histórico de 183 en la LVBP",
+    "seoDescription": "Tiburones de La Guaira cayó 9-0 ante Tigres, cortó racha de 47 juegos anotando y dejó a Magallanes líder activo (54), pero conserva el récord LVBP de 183 juegos.",
+    "keywords": "Tiburones de La Guaira, blanqueadas LVBP, racha juegos anotando LVBP, Navegantes del Magallanes racha activa, Tigres de Aragua 9-0, sabermetria LVBP 2026, Tibumetrico",
+    "bajada": "El 9-0 ante Tigres de Aragua frenó la cuarta mejor racha de La Guaira (47 juegos) y dejó a Magallanes al frente de las rachas activas (54), pero Tiburones mantiene el récord absoluto de 21 temporadas con 183 partidos seguidos pisando el plato.",
     "datoDestacado": {
-      "cifra": "+12.0 RE24",
-      "etiqueta": "Carreras esperadas anadidas por Simon Muzziotti en noviembre, lider de toda la LVBP"
+      "cifra": "183 JJ",
+      "etiqueta": "Récord absoluto LVBP (2006-2026) de juegos seguidos anotando de La Guaira"
     },
     "metricaArte": {
-      "valor": "+12.0 RE24",
-      "sub": "Carreras esperadas anadidas por Simon Muzziotti en noviembre, lider de toda la LVBP",
+      "valor": "183 JJ",
+      "sub": "Récord absoluto LVBP (2006-2026) de juegos seguidos anotando de La Guaira",
       "acento": "navy"
     },
     "contenido": [
       {
         "tipo": "parrafo",
-        "texto": "Simon Muzziotti fue elegido Jugador del Mes de noviembre en la LVBP con el 42 % de los votos tras batear .367/.430/.622 (1.052 OPS) con 33 hits, 5 jonrones y 27 carreras impulsadas en 21 compromisos. Al auditar los 85 juegos oficiales disputados entre el 1 y el 30 de noviembre con las metricas propias de Tibumetrico (oWAR, RE24, WPA y WPA/LI), los datos revelan una division clara entre produccion situacional y valor integral."
+        "texto": "La derrota 9-0 sufrida por Tiburones de La Guaira frente a Tigres de Aragua este 4 de diciembre de 2026 representa el revés ofensivo más severo del conjunto escualo en la temporada 2026-27. Sin embargo, al auditar 21 temporadas de registros oficiales play-by-play de la Liga Venezolana de Béisbol Profesional (2006-2026), el blanqueo emerge como una excepción dentro de la franquicia que posee el récord absoluto de juegos consecutivos anotando en la era moderna del circuito."
       },
       {
         "tipo": "subtitulo",
-        "texto": "1. Lo que respaldo su eleccion: dominio situacional y volumen"
+        "texto": "1. Fin a 47 juegos pisando el plato y cambio de mando en la racha activa"
       },
       {
         "tipo": "parrafo",
-        "texto": "El argumento estadistico mas solido a favor de Muzziotti no esta en las 27 remolcadas tradicionales, sino en el RE24: sumo +12.0 carreras esperadas por encima del promedio segun el estado de bases y outs en cada turno, ocupando el primer lugar de toda la liga. Ademas, lidero el circuito en apariciones legales al plato (100 PA) y registro el segundo mejor indice de produccion neutralizada por apremio (+0.78 WPA/LI), confirmando que nadie capitalizo mejor el trafico en las bases durante noviembre."
-      },
-      {
-        "tipo": "subtitulo",
-        "texto": "2. Carlos Rodriguez y Victor Bericoto: por que superaron a Muzziotti en oWAR"
+        "texto": "Hasta antes de saltar al terreno este 4 de diciembre, Tiburones de La Guaira acumulaba 47 juegos consecutivos anotando al menos una carrera (del 18 de diciembre de 2025 al 3 de diciembre de 2026), marca que se ubica como la cuarta seguidilla más extensa del club desde 2006. La última ocasión en que el pitcheo rival había dejado en cero a los litoralenses databa del 17 de diciembre de 2025, también por 9-0 frente a Bravos de Margarita."
       },
       {
         "tipo": "parrafo",
-        "texto": "Cuando se evalua la produccion ofensiva pura ajustada por posicion defensiva y entorno de parque, Muzziotti desciende al sexto puesto del circuito con 0.78 oWAR. El liderato del mes pertenece a Carlos Rodriguez (Navegantes del Magallanes), quien acumulo 0.97 oWAR tras combinar .468 de wOBA, +10.7 de RE24 y el mejor WPA/LI de la liga (+0.90) cubriendo el jardin central y bateando en el estadio de Valencia (factor ofensivo de 1.108)."
-      },
-      {
-        "tipo": "parrafo",
-        "texto": "En el segundo escalon aparece Victor Bericoto (Leones del Caracas, 0.84 oWAR), quien fue el bateador mas letal del mes por aparicion al plato. Con 17 turnos legales menos que Muzziotti (83 PA en 18 juegos), Bericoto encabezo toda la LVBP en promedio (.389), slugging (.722), OPS (1.192), wOBA (.512) y carreras sobre el promedio (+10.7 wRAA), ademas de practicar un empate virtual en RE24 (+11.9) y duplicar el impacto de Muzziotti en probabilidad de victoria (+1.15 WPA frente a +0.52 WPA)."
+        "texto": "Con el cero encajado en Maracay, el liderato de las rachas activas sin sufrir blanqueadas en toda la LVBP queda en manos de Navegantes del Magallanes con 54 juegos consecutivos (sin blanqueo desde el 16 de enero de 2026), escoltado por Leones del Caracas con 38 juegos (desde el 13 de octubre de 2026) y Cardenales de Lara con 37 juegos (desde el 15 de octubre de 2026). Más atrás aparecen Bravos de Margarita (17), Águilas del Zulia (13), Caribes de Anzoátegui (5) y Tigres de Aragua (3)."
       },
       {
         "tipo": "cita",
-        "texto": "«Muzziotti fue el bateador mas productivo con corredores en circulacion (+12.0 RE24), pero Carlos Rodriguez (0.97 oWAR) y Victor Bericoto (.512 wOBA, +1.15 WPA) generaron mayor valor integral por turno.»"
+        "texto": "«Tiburones de La Guaira detuvo su cadena en 47 juegos y cede el testigo de la racha activa más larga a Navegantes del Magallanes (54), pero mantiene el techo histórico de la liga con 183 partidos seguidos anotando.»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "3. El impacto clutch en Maracay y el analisis desde la lomita"
+        "texto": "2. El récord absoluto de 183 juegos y el podio histórico de resistencia (2006-2026)"
       },
       {
         "tipo": "parrafo",
-        "texto": "En los momentos de maxima tension, los mayores impulsores de victorias estuvieron en Tigres de Aragua: Oswaldo Cabrera lidero toda la liga con +1.56 WPA (0.70 oWAR) y Rougned Odor acumulo +1.27 WPA (0.66 oWAR). Por el lado del pitcheo, donde Stiven Cruz recibio el 9 % de los votos tras lanzar 25.0 innings con 0.92 de WHIP (0.37 fWAR, 5.84 FIP ajustado por parque), el verdadero dominador de noviembre fue Elieser Hernandez, lider entre lanzadores con 0.68 fWAR, 3.82 de FIP ajustado y +2.8 RE24 en 21.0 entradas."
+        "texto": "Al revisar el libro histórico completo de rachas consecutivas sin recibir blanqueadas entre 2006 y 2026 (incluyendo ronda regular y postemporada), Tiburones de La Guaira ocupa el primer lugar absoluto de toda la LVBP con 183 juegos seguidos pisando el plato entre el 24 de enero de 2012 y el 23 de noviembre de 2014, superando por amplio margen los 149 encuentros de Cardenales de Lara (2021-2023) y los 135 del propio conjunto crepuscular (2012-2014). Además, La Guaira también posee la cuarta mayor cadena de la era con 110 juegos entre diciembre de 2008 y octubre de 2010."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Esa capacidad de evitar el cero se refleja también en las tasas acumuladas de ronda regular (2006-2026): Tiburones es el tercer equipo menos blanqueado de toda la liga con 60 blanqueadas en 1,202 juegos (4.99%, un blanqueo cada 20.0 partidos), solo detrás de Cardenales de Lara (42 en 1,208; 3.48%) y Leones del Caracas (52 en 1,210; 4.30%), y por delante de Magallanes (5.16%), Caribes (5.22%), Tigres (6.17%), Bravos (6.60%) y Águilas (6.87%)."
       },
       {
         "tipo": "subtitulo",
-        "texto": "4. Que vigilar en diciembre"
+        "texto": "3. Tres campañas completas sin blanqueos y contexto de 2026-27"
       },
       {
         "tipo": "parrafo",
-        "texto": "Para la recta final de la ronda regular, el foco estara en si Muzziotti logra sostener su produccion cuando baje su BABIP (.389 en noviembre) y su frecuencia de apariciones con corredores en posicion anotadora, asi como en la carrera por el liderato de bateo y el MVP anual entre Victor Bericoto, Carlos Rodriguez y Carlos Perez (0.83 oWAR, 8 jonrones en noviembre)."
+        "texto": "En la campaña actual (42 encuentros disputados), el 0-9 frente a Aragua constituye apenas la primera blanqueada sufrida por La Guaira (2.38%), una cifra acorde con sus mejores años históricos. Entre 2006 y 2026, la franquicia completó tres temporadas íntegras sin recibir un solo blanqueo: 2009 (79 juegos), 2012 (62 juegos) y 2013 (79 juegos), además de registrar apenas uno en 81 compromisos durante 2014."
+      },
+      {
+        "tipo": "cita",
+        "texto": "«En 1,386 juegos oficiales disputados desde 2006 entre ronda regular y postemporada, Tiburones de La Guaira anotó al menos una carrera en el 95.17% de sus presentaciones.»"
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "4. Qué vigilar en la respuesta inmediata de la ofensiva"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las derrotas por nueve o más carreras sin anotar son eventos sumamente aislados en el historial reciente del club: apenas cuatro episodios desde finales de 2023 (hoy ante Tigres 0-9, ante Bravos 0-9 en diciembre de 2025, frente a Magallanes 0-12 en octubre de 2024 y contra Cardenales 0-9 en noviembre de 2023). El foco en los próximos compromisos estará en medir la producción temprana en el primer tercio del juego para iniciar una nueva cadena anotadora."
       }
     ]
   },
   "destacados": [
+    {
+      "id": "auditoria-jugador-mes-noviembre-simon-muzziotti-lvbp-2026",
+      "slug": "auditoria-jugador-mes-noviembre-simon-muzziotti-lvbp-2026",
+      "categoria": "INVESTIGACION · LVBP 2026-27",
+      "fecha": "01 Diciembre 2026",
+      "fechaISO": "2026-12-01",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "3 min de lectura",
+      "titulo": "Jugador del Mes en noviembre: los datos detras del premio a Simon Muzziotti",
+      "seoDescription": "Auditoria sabermetrica de noviembre 2026 en la LVBP: Simon Muzziotti lidero en RE24 (+12.0) y remolcadas (27), pero Carlos Rodriguez (0.97 oWAR) y Victor Bericoto (.",
+      "keywords": "Simon Muzziotti jugador del mes LVBP, Victor Bericoto LVBP 2026, Carlos Rodriguez Magallanes oWAR, sabermetria LVBP noviembre, RE24 WPA LVBP, Tibumetrico",
+      "bajada": "Auditamos los 85 juegos oficiales de noviembre con oWAR, RE24 y WPA para responder si el jardinero de Tiburones fue realmente el pelotero mas valioso del mes.",
+      "datoDestacado": {
+        "cifra": "+12.0 RE24",
+        "etiqueta": "Carreras esperadas anadidas por Simon Muzziotti en noviembre, lider de toda la LVBP"
+      },
+      "metricaArte": {
+        "valor": "+12.0 RE24",
+        "sub": "Carreras esperadas anadidas por Simon Muzziotti en noviembre, lider de toda la LVBP",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "Simon Muzziotti fue elegido Jugador del Mes de noviembre en la LVBP con el 42 % de los votos tras batear .367/.430/.622 (1.052 OPS) con 33 hits, 5 jonrones y 27 carreras impulsadas en 21 compromisos. Al auditar los 85 juegos oficiales disputados entre el 1 y el 30 de noviembre con las metricas propias de Tibumetrico (oWAR, RE24, WPA y WPA/LI), los datos revelan una division clara entre produccion situacional y valor integral."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Lo que respaldo su eleccion: dominio situacional y volumen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El argumento estadistico mas solido a favor de Muzziotti no esta en las 27 remolcadas tradicionales, sino en el RE24: sumo +12.0 carreras esperadas por encima del promedio segun el estado de bases y outs en cada turno, ocupando el primer lugar de toda la liga. Ademas, lidero el circuito en apariciones legales al plato (100 PA) y registro el segundo mejor indice de produccion neutralizada por apremio (+0.78 WPA/LI), confirmando que nadie capitalizo mejor el trafico en las bases durante noviembre."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Carlos Rodriguez y Victor Bericoto: por que superaron a Muzziotti en oWAR"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando se evalua la produccion ofensiva pura ajustada por posicion defensiva y entorno de parque, Muzziotti desciende al sexto puesto del circuito con 0.78 oWAR. El liderato del mes pertenece a Carlos Rodriguez (Navegantes del Magallanes), quien acumulo 0.97 oWAR tras combinar .468 de wOBA, +10.7 de RE24 y el mejor WPA/LI de la liga (+0.90) cubriendo el jardin central y bateando en el estadio de Valencia (factor ofensivo de 1.108)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el segundo escalon aparece Victor Bericoto (Leones del Caracas, 0.84 oWAR), quien fue el bateador mas letal del mes por aparicion al plato. Con 17 turnos legales menos que Muzziotti (83 PA en 18 juegos), Bericoto encabezo toda la LVBP en promedio (.389), slugging (.722), OPS (1.192), wOBA (.512) y carreras sobre el promedio (+10.7 wRAA), ademas de practicar un empate virtual en RE24 (+11.9) y duplicar el impacto de Muzziotti en probabilidad de victoria (+1.15 WPA frente a +0.52 WPA)."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«Muzziotti fue el bateador mas productivo con corredores en circulacion (+12.0 RE24), pero Carlos Rodriguez (0.97 oWAR) y Victor Bericoto (.512 wOBA, +1.15 WPA) generaron mayor valor integral por turno.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. El impacto clutch en Maracay y el analisis desde la lomita"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los momentos de maxima tension, los mayores impulsores de victorias estuvieron en Tigres de Aragua: Oswaldo Cabrera lidero toda la liga con +1.56 WPA (0.70 oWAR) y Rougned Odor acumulo +1.27 WPA (0.66 oWAR). Por el lado del pitcheo, donde Stiven Cruz recibio el 9 % de los votos tras lanzar 25.0 innings con 0.92 de WHIP (0.37 fWAR, 5.84 FIP ajustado por parque), el verdadero dominador de noviembre fue Elieser Hernandez, lider entre lanzadores con 0.68 fWAR, 3.82 de FIP ajustado y +2.8 RE24 en 21.0 entradas."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Que vigilar en diciembre"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para la recta final de la ronda regular, el foco estara en si Muzziotti logra sostener su produccion cuando baje su BABIP (.389 en noviembre) y su frecuencia de apariciones con corredores en posicion anotadora, asi como en la carrera por el liderato de bateo y el MVP anual entre Victor Bericoto, Carlos Rodriguez y Carlos Perez (0.83 oWAR, 8 jonrones en noviembre)."
+        }
+      ]
+    },
     {
       "id": "impacto-movimientos-roster-tiburones-2026",
       "slug": "impacto-movimientos-roster-tiburones-2026",
