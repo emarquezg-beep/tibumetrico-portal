@@ -327,6 +327,74 @@
   },
   "destacados": [
     {
+      "id": "rafael-cova-apagafuegos-bullpen-tiburones-lvbp-2026",
+      "slug": "rafael-cova-apagafuegos-bullpen-tiburones-lvbp-2026",
+      "categoria": "INVESTIGACION · LVBP 2026-27",
+      "fecha": "05 Diciembre 2026",
+      "fechaISO": "2026-12-05",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "2 min de lectura",
+      "titulo": "Rafael Cova: el apagafuegos invisible del bullpen de Tiburones",
+      "seoDescription": "Auditoria sabermetrica de Rafael Cova en la LVBP 2026-27: lider en WPA del bullpen de Tiburones (+44.54 pp) y 86.7% de corredores heredados varados.",
+      "keywords": "Rafael Cova Tiburones de La Guaira, bullpen Tiburones LVBP 2026, WPA LVBP, corredores heredados relevistas, sabermetria beisbol venezolano, Tibumetrico",
+      "bajada": "Sin liderar la liga en ponches ni acumular grandes volumenes de innings, el veterano derecho encabeza el impacto real en victorias del relevo escualo.",
+      "datoDestacado": {
+        "cifra": "+44.54 pp",
+        "etiqueta": "Probabilidad de Victoria Anadida (WPA) en 2026-27, lider del bullpen de La Guaira"
+      },
+      "metricaArte": {
+        "valor": "+44.54 pp",
+        "sub": "Probabilidad de Victoria Anadida (WPA) en 2026-27, lider del bullpen de La Guaira",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el analisis convencional del pitcheo de relevo, los reflectores suelen apuntar hacia los cerradores de rectas cercanas a las cien millas o hacia quienes acumulan mayores totales de ponches. Sin embargo, al auditar jugada a jugada cada situacion de apremio en la ronda regular 2026-27 de la LVBP (con corte al 5 de diciembre de 2026), el brazo mas determinante del bullpen de Tiburones de La Guaira es Rafael Cova, con +44.54 puntos porcentuales de Probabilidad de Victoria Anadida (WPA) en apenas 17 apariciones y 12.2 innings lanzados."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Eficiencia maxima por entrada lanzada en momentos criticos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mientras otros relevistas necesitan superar los veinte episodios para construir valor acumulado, Cova concentra su impacto en entradas intermedias de alta tension entre el cuarto y el septimo inning. Su saldo de +44.54 pp supera a todo el cuerpo de relevistas escualos —por delante de Luis Arejula (+43.32 pp en 24.0 innings) y Johan Moreno (+37.73 pp en 13.0 innings)—, convirtiendolo en el lanzador con mayor retorno de probabilidad de victoria por episodio trabajado dentro del equipo."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«Rafael Cova no entra a buscar ponches en entradas limpias: recibe el juego cuando quema y neutraliza el peligro con comando.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. Dominio quirurgico con corredores heredados en circulacion"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El rasgo distintivo de su temporada 2026-27 es su capacidad para apagar incendios generados por lanzadores previos. De los 15 corredores heredados que encontro en las almohadillas al momento de ingresar al monticulo, Cova dejo varados a 13 (86.7% de efectividad), permitiendo que apenas 2 pisaran el plato en toda la campana."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Esa cifra lo coloca al frente de todos los relevistas regulares de La Guaira en control de trafico, superando ampliamente el promedio del bullpen y contrastando con brazos de cierre como Ramon Santos, quien registra 37.5% de corredores heredados varados (3 de 8) y rinde notablemente mejor cuando inicia el noveno episodio con las bases limpias."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Crecimiento sostenido en la recta final de diciembre"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lejos de mostrar desgaste con el avance del calendario, el veterano derecho atraviesa su mejor tramo en el cierre de la ronda regular. En los ultimos 14 dias (del 21 de noviembre al 5 de diciembre), Cova acumula +24.36 pp de WPA en 5 salidas y 3.1 entradas, aportando mas de la mitad de su impacto anual justo cuando otros brazos del relevo escualo han sufrido caidas pronunciadas."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Que vigilar en su uso durante el cierre de ronda regular"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con 12.2 innings lanzados en 17 presentaciones, el cuerpo tecnico ha administrado con precision sus cargas de trabajo en relevos situacionales cortos. De cara a las ultimas semanas de diciembre y la postemporada, mantenerlo reservado exclusivamente para escenarios de alta tension con corredores en posicion anotadora —sin sobreexponerlo en entradas largas— sera clave para preservar su impacto como el principal apagafuegos de Tiburones."
+        }
+      ]
+    },
+    {
       "id": "blanqueadas-historicas-rachas-tiburones-la-guaira-lvbp-2026",
       "slug": "blanqueadas-historicas-rachas-tiburones-la-guaira-lvbp-2026",
       "categoria": "INVESTIGACION · LVBP 2026-27",
