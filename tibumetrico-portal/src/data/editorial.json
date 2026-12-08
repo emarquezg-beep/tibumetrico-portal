@@ -327,6 +327,74 @@
   },
   "destacados": [
     {
+      "id": "mvp-semanal-lvbp-lenyn-sosa-vs-thairo-estrada",
+      "slug": "mvp-semanal-lvbp-lenyn-sosa-vs-thairo-estrada",
+      "categoria": "INVESTIGACION · LVBP 2026-27",
+      "fecha": "07 Diciembre 2026",
+      "fechaISO": "2026-12-07",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "3 min de lectura",
+      "titulo": "MVP semanal LVBP: por qué Lenyn Sosa aportó más valor real que Thairo Estrada",
+      "seoDescription": "Auditoría sabermétrica del MVP semanal de la LVBP (30 nov - 6 dic 2026): Lenyn Sosa (+0.47 oWAR, +54.21 pp WPA) frente a Thairo Estrada (+0.45 oWAR, +8.71 pp WPA).",
+      "keywords": "MVP semanal LVBP 2026, Lenyn Sosa Leones, Thairo Estrada Magallanes, oWAR LVBP, WPA beisbol venezolano, sabermetria LVBP, Tibumetrico",
+      "bajada": "En la octava semana de la temporada 2026-27 (30 de noviembre al 6 de diciembre), Thairo Estrada obtuvo el reconocimiento oficial, pero el análisis por valor ofensivo y probabilidad de victoria favorece a Lenyn Sosa.",
+      "datoDestacado": {
+        "cifra": "+54.21 pp",
+        "etiqueta": "WPA acumulado por Lenyn Sosa en la semana (líder de la LVBP) frente a +8.71 pp de Thairo Estrada"
+      },
+      "metricaArte": {
+        "valor": "+54.21 pp",
+        "sub": "WPA acumulado por Lenyn Sosa en la semana (líder de la LVBP) frente a +8.71 pp de Thairo Estrada",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "La elección oficial del Jugador de la Semana en la LVBP correspondiente al tramo del 30 de noviembre al 6 de diciembre de 2026 recayó en Thairo Estrada, respaldada por una línea tradicional llamativa: .478 de promedio al bate (11 hits en 23 turnos), 4 dobles, 1 triple, 1 jonrón y 7 carreras impulsadas en 5 encuentros. Sin embargo, cuando se audita la producción ofensiva completa y el momento de juego en que ocurrió cada batazo, el líder real de la semana fue Lenyn Sosa."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Empate técnico en producción pura, ventaja para Sosa en oWAR"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el mismo lapso de 5 compromisos y exactamente 24 apariciones al plato cada uno, Lenyn Sosa superó a Estrada tanto en calidad global de contacto como en creación de carreras ajustada por posición y parque. Sosa cerró la semana con .476/.542/.905 (1.446 OPS), .611 de wOBA y +0.47 oWAR (primero de toda la liga), superando por 0.02 victorias sobre el reemplazo a Estrada (.478/.500/.870, 1.370 OPS, .586 wOBA y +0.45 oWAR). La diferencia inicial nace en la disciplina en el plato: Sosa negoció 2 boletos y alcanzó un OBP de .542, 42 puntos por encima del campocorto de Navegantes del Magallanes."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. El abismo situacional: +54.21 pp de WPA frente a +8.71 pp"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mientras el oWAR mide el valor ofensivo en un entorno neutro, el Win Probability Added (WPA) evalúa cuánto movió cada turno la probabilidad real de victoria de su equipo según el inning, los outs, los corredores en base y el marcador. Allí se abre una brecha de +45.50 puntos porcentuales: Lenyn Sosa encabezó toda la LVBP con +54.21 pp (+72.43 pp ajustado por apremio en WPA/LI), mientras que Thairo Estrada quedó fuera del Top 5 semanal con apenas +8.71 pp (+28.46 pp en WPA/LI)."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«Ambos produjeron prácticamente lo mismo en volumen neutro (+0.47 vs. +0.45 oWAR), pero Sosa capitalizó sus turnos cerrados con +33.50 pp de WPA mientras Estrada cedió -7.41 pp bajo alta presión.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Turnos cerrados vs. marcadores abiertos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al segmentar las 24 apariciones al plato de cada bateador según el Leverage Index (LI), queda expuesta la razón de la diferencia. En 18 turnos de bajo apremio (LI menor a 1.0), Sosa sumó +20.71 pp; en sus 6 turnos cerrados de alta presión (LI igual o mayor a 1.0), disparó su aporte hasta +33.50 pp. Sus tres golpes de mayor impacto fueron el sencillo con dos outs y dos en base en el 3.er inning ante Williander Moreno el 2 de diciembre (+14.75 pp, LI 1.47), el doble impulsor en el 1.er inning ante Jesús Tinoco ese mismo día (+9.45 pp) y el doble remolcador en el 5.º inning frente a Alan Perdomo el 4 de diciembre (+8.71 pp, LI 1.15)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Thairo Estrada siguió el patrón opuesto: concentró todo su saldo positivo en 19 turnos de bajo apremio (+16.12 pp), incluyendo un triple en la alta del 6.º episodio del 5 de diciembre cuando Magallanes caía 2-7 ante Tiburones (+7.53 pp, LI 0.92). En cambio, en sus 5 turnos de alta presión (LI igual o mayor a 1.0) acumuló -7.41 pp, lastrado por el ponche tirándole en el 9.º inning frente a Ramón Santos el 5 de diciembre con el juego 6-7 en contra (-6.05 pp, LI 2.13), que neutralizó buena parte de su doble ante Junior Guerra el 3 de diciembre (+11.75 pp, LI 1.80)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Cautela metodológica y cierre de temporada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El WPA describe con precisión el impacto real en el resultado de los juegos ya disputados, pero depende del contexto situacional que enfrenta cada bateador en una muestra corta de 24 apariciones al plato y no constituye por sí solo una proyección futura. Sin embargo, para un premio semanal que busca premiar al pelotero más determinante en el terreno durante siete días, la combinación de liderazgo en oWAR (+0.47) y dominio absoluto en WPA (+54.21 pp) respalda a Lenyn Sosa como el jugador más valioso de la semana."
+        }
+      ]
+    },
+    {
       "id": "rafael-cova-apagafuegos-bullpen-tiburones-lvbp-2026",
       "slug": "rafael-cova-apagafuegos-bullpen-tiburones-lvbp-2026",
       "categoria": "INVESTIGACION · LVBP 2026-27",
