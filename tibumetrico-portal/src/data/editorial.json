@@ -250,82 +250,166 @@
     }
   ],
   "principal": {
-    "id": "juegos-sin-boletos-paciencia-tiburones-la-guaira-cafecito-lvbp-2026",
-    "slug": "juegos-sin-boletos-paciencia-tiburones-la-guaira-cafecito-lvbp-2026",
-    "categoria": "INVESTIGACION · LVBP 2026-27",
-    "fecha": "05 Diciembre 2026",
-    "fechaISO": "2026-12-05",
+    "id": "que-necesita-tiburones-la-guaira-defender-cuarto-puesto-lvbp-2026",
+    "slug": "que-necesita-tiburones-la-guaira-defender-cuarto-puesto-lvbp-2026",
+    "categoria": "PROYECCIONES · LVBP 2026-27",
+    "fecha": "08 Diciembre 2026",
+    "fechaISO": "2026-12-08",
     "autor": "Ernesto Marquez · Tibumetrico Research",
     "lectura": "4 min de lectura",
-    "titulo": "Tiburones suma 3 juegos sin boletos en 2026-27 y rompe su molde histórico en la LVBP",
-    "seoDescription": "Tiburones de La Guaira suma 3 juegos sin boletos en 40 partidos de la LVBP 2026-27, duplicando su tasa histórica (3.66%), pese al perfil paciente de José Cafecito Ma",
-    "keywords": "Tiburones de La Guaira, boletos LVBP 2026, Jose Cafecito Martinez, pitcheos por turno LVBP, paciencia en el plato LVBP, sabermetria LVBP, Tibumetrico",
-    "bajada": "La Guaira lidera la historia de la LVBP como el club con menos juegos de 0 boletos (3.66%), pero en 2026-27 ya acumula tres encuentros sin pasaportes —tantos como el resto de la liga junta— mientras sus turnos se acortan desde el 23 de noviembre.",
+    "titulo": "¿Qué necesita Tiburones de La Guaira para defender el 4.º puesto en la LVBP?",
+    "seoDescription": "Tiburones de La Guaira ocupa el 4.º lugar de la LVBP (22-21), pero su boleto directo corre peligro. Simulamos 10,000 escenarios para calcular qué necesita para evita",
+    "keywords": "Tiburones de La Guaira, LVBP 2026, clasificacion directa LVBP, numero magico Hector Cordido, simulacion Monte Carlo beisbol, Play-In LVBP, Round Robin LVBP, Tibumetrico",
+    "bajada": "Tiburones hoy ocupa el cuarto lugar de la tabla (22-21), pero el margen es mínimo. Simulamos 10,000 cierres de calendario para medir qué necesita La Guaira para evitar el Play-In.",
     "datoDestacado": {
-      "cifra": "3 JJ (7.5%)",
-      "etiqueta": "Juegos de La Guaira con 0 boletos en 2026-27 (igual que toda la liga junta)"
+      "cifra": "37.0%",
+      "etiqueta": "Probabilidad de Tiburones de sostener el Top 4 y evitar el Play-In"
     },
     "metricaArte": {
-      "valor": "3 JJ (7.5%)",
-      "sub": "Juegos de La Guaira con 0 boletos en 2026-27 (igual que toda la liga junta)",
+      "valor": "37.0%",
+      "sub": "Probabilidad de Tiburones de sostener el Top 4 y evitar el Play-In",
       "acento": "navy"
     },
     "contenido": [
       {
         "tipo": "parrafo",
-        "texto": "La derrota 9-0 de Tiburones de La Guaira ante Tigres de Aragua este 4 de diciembre de 2026 dejó un síntoma ofensivo tan llamativo como la blanqueada: el conjunto escualo completó las nueve entradas sin recibir un solo boleto y vio apenas 3.219 pitcheos por aparición al plato. Al cruzar este registro contra 21 campañas oficiales de la LVBP (2006-2026) y los datos de rastreo lanzamiento por lanzamiento disponibles desde la temporada 2015, emerge una marcada contradicción entre la identidad histórica del club y su comportamiento actual en la caja de bateo."
+        "texto": "Llegó diciembre y con él la tradición más puntual de la pelota venezolana: sacar la calculadora. Desde las gradas hasta las mesas de análisis, todos revisan combinaciones y tablas de eliminación, un terreno donde Héctor Cordido ha convertido el seguimiento del número mágico en una referencia obligada cada cierre de temporada."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Hoy Tiburones de La Guaira ocupa el cuarto lugar de la tabla con marca de 22-21 (.512), en plena zona de clasificación directa al Round Robin. Sin embargo, el número mágico tradicional asume que todos los partidos valen lo mismo y que todos los rivales tienen la misma fuerza. Con 56 juegos pendientes en el calendario oficial hasta el 28 de diciembre, en Tibumétrico construimos un simulador probabilístico para responder una pregunta concreta: ¿qué necesita realmente La Guaira para defender ese cuarto puesto y no caer al Play-In?"
       },
       {
         "tipo": "subtitulo",
-        "texto": "1. Tres juegos sin boletos en 2026-27: el doble de su frecuencia histórica"
+        "texto": "1. Cómo calculamos la proyección: Power Ranking, Log5 y 10,000 temporadas"
       },
       {
         "tipo": "parrafo",
-        "texto": "En toda la era 2006-2026 de ronda regular, Tiburones de La Guaira es el equipo que menos veces ha concluido un encuentro sin recibir boletos en toda la LVBP: apenas 44 ocasiones en 1,202 compromisos (3.66%, o una vez cada 27.3 partidos), superando a Caribes de Anzoátegui (47 en 1,206; 3.90%), Leones del Caracas (51 en 1,210; 4.21%), Navegantes del Magallanes (60 en 1,201; 5.00%), Cardenales de Lara (62 en 1,208; 5.13%), Tigres de Aragua (63 en 1,200; 5.25%), Águilas del Zulia (69 en 1,208; 5.71%) y Bravos de Margarita (75 en 1,197; 6.27%)."
+        "texto": "En lugar de proyectar porcentajes lineales sobre el récord acumulado, partimos de la calidad subyacente de los rosters activos. Tomamos el Power Score de cada franquicia —calculado a partir de sus nueve mejores bateadores y ocho mejores lanzadores en 2026— y lo transformamos mediante una curva logística centrada en el promedio de la liga (.500) para obtener la fuerza esperada de cada club."
       },
       {
         "tipo": "parrafo",
-        "texto": "Sin embargo, en apenas 40 juegos de la campaña 2026-27, La Guaira ya acumula 3 encuentros sin negociar pasaportes (7.50%): el 28 de octubre ante Leones del Caracas (derrota 9-2), el 10 de noviembre frente a Tigres de Aragua (revés 6-3) y anoche 4 de diciembre nuevamente ante Tigres (0-9). Esa cifra iguala por sí sola los juegos de cero boletos que suman los otros siete equipos de la LVBP combinados este año (Cardenales, Leones y Bravos con 1 cada uno; mientras Águilas, Caribes, Magallanes y Tigres registran 0)."
+        "texto": "Con esa fuerza base aplicamos la fórmula Log5 partido a partido sobre los 56 encuentros reales que restan en el calendario oficial de MLB, sumando un ajuste de ventaja de localía de +3.5 puntos porcentuales. Luego ejecutamos 10,000 simulaciones completas del cierre de ronda regular para registrar cuántas veces cada equipo termina entre los cuatro primeros, en zona de Play-In (5.º y 6.º) o eliminado (7.º y 8.º)."
       },
       {
         "tipo": "cita",
-        "texto": "«En toda la temporada 2026-27, Tiburones de La Guaira acumula tantos juegos sin recibir boletos (3) como los otros siete equipos de la LVBP juntos, cayendo en los tres compromisos por marcador combinado de 23-5.»"
+        "texto": "«Hoy La Guaira tiene el cuarto boleto en sus manos, pero la simulación Monte Carlo advierte que jugar para .500 no alcanzará para sostenerlo.»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "2. El espejo de José Cafecito Martínez desde 2015: 3.952 pitcheos por turno"
+        "texto": "2. El panorama de los ocho equipos: presión desde abajo sobre el cuarto lugar"
       },
       {
         "tipo": "parrafo",
-        "texto": "La tendencia resulta aún más llamativa al revisar la trayectoria en el plato de su actual coach de bateo, José A. Martínez. Desde la temporada 2015 —cuando el sistema oficial de la liga comenzó a registrar de forma íntegra los lanzamientos por turno— hasta 2025, Martínez acumuló 1,717 apariciones en ronda regular con un promedio de 3.952 pitcheos por turno (6,786 envíos), cifra que lo sitúa en el puesto 23 entre 126 bateadores con al menos 500 apariciones y muy por encima de la media del circuito en ese lapso (3.707 pitcheos por turno)."
+        "texto": "Al promediar los 10,000 escenarios, la tabla proyectada muestra por qué el puesto actual de Tiburones está bajo amenaza. En la cima, Leones del Caracas (25-16, proyección 32.6-23.4 y 97.3% de Top 4) y Tigres de Aragua (24-17, proyección 30.8-25.2 y 87.0%) marchan firmes. Detrás aparece el principal factor de presión: Navegantes del Magallanes, hoy quinto con marca de 21-21, posee el mejor Power Score del circuito (72.2) y el calendario más accesible (SoS de 0.481), proyectando un cierre de 30.0-26.0 que lo catapulta al Top 4 en el 78.9% de los escenarios."
       },
       {
         "tipo": "parrafo",
-        "texto": "Durante esas once campañas de rastreo completo, Cafecito llevó el 7.16% de sus turnos a conteo máximo de 3-2 (frente al 5.81% promedio de la liga), negoció boletos en el 11.24% de sus visitas al plato (contra 9.20% del circuito) y apenas resolvió el 10.66% de sus apariciones en el primer lanzamiento (por debajo del 13.02% de la LVBP)."
+        "texto": "En el sótano, Águilas del Zulia (18-26, 90.1% de eliminación) y Bravos de Margarita (16-27, 95.2% de eliminación) quedan prácticamente fuera de carrera. Así, el último boleto directo se disputa en apenas 1.8 juegos proyectados entre Cardenales de Lara (hoy 3.º con 23-19, proyección 29.4-26.6 y 67.8% Top 4), Tiburones de La Guaira (hoy 4.º con 22-21, proyección 28.0-28.0 y 37.0% Top 4) y Caribes de Anzoátegui (hoy 6.º con 19-21, proyección 27.6-28.4 y 31.5% Top 4)."
       },
       {
         "tipo": "subtitulo",
-        "texto": "3. Qué cambió en el enfoque de La Guaira desde el 23 de noviembre"
+        "texto": "3. La ruta de Tiburones: avanzar es casi seguro, defender el Top 4 exige ritmo de .615"
       },
       {
         "tipo": "parrafo",
-        "texto": "Al dividir la temporada 2026-27 de Tiburones antes y después del 23 de noviembre —fecha en que Martínez asumió la conducción ofensiva—, los datos muestran una aceleración en los turnos. En los primeros 32 juegos (1,289 apariciones), La Guaira promedió 3.826 pitcheos por turno y terminó el 10.78% de sus visitas al plato en el primer envío. En los 8 encuentros disputados desde el 23 de noviembre (322 apariciones), el equipo bajó a 3.599 pitcheos por turno y elevó al 15.84% sus turnos concluidos al primer pitcheo, aunque logró sostener su tasa de boletos en 9.94% hasta el colapso de anoche en Maracay."
+        "texto": "Para La Guaira el diagnóstico tiene dos caras. Si sumamos clasificación directa (37.0%) y serie de comodín (58.2%), Tiburones avanza a la siguiente fase en el 95.2% de las simulaciones. Quedar eliminado ocurre en menos de cinco de cada cien escenarios (4.8%)."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El reto real es evitar que Magallanes lo desplace y esquivar la trampa de dos juegos del Play-In. A Tiburones le restan 13 compromisos con una dificultad de calendario neutra (SoS de 0.505). Si juega para .500 (6-7 o 7-6) y cierra alrededor de 28 o 29 victorias, en el 58.2% de los casos cede el cuarto lugar ante el empuje de Navegantes y Cardenales (29.4 victorias proyectadas), quedando además bajo el acoso de unos Caribes que tienen 16 juegos pendientes —tres más que La Guaira— y un calendario más benigno (SoS de 0.481). Para cruzar las 30 victorias y blindar su clasificación directa sin depender de combinaciones, Tiburones necesita ganar al menos 8 de sus últimos 13 juegos (ritmo de .615)."
       },
       {
         "tipo": "cita",
-        "texto": "«Desde el 23 de noviembre, los bateadores de Tiburones subieron de 10.78% a 15.84% la proporción de turnos terminados en el primer lanzamiento y bajaron de 3.826 a 3.599 pitcheos vistos por aparición.»"
+        "texto": "«Tiburones tiene un 95.2% de probabilidad de seguir jugando en enero, pero jugar para .500 en diciembre lo saca del Top 4 casi seis de cada diez veces.»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "4. Qué vigilar en la disciplina de zona en las próximas series"
+        "texto": "4. Qué vigilar en las próximas dos semanas"
       },
       {
         "tipo": "parrafo",
-        "texto": "En el balance global de la temporada 2026-27, La Guaira marcha séptima de ocho clubes en pitcheos por turno (3.781) y octava en tasa de boletos (9.00%), pese a ser el equipo que mayor porcentaje de turnos lleva a cuenta de 3-2 (6.70%). El reto inmediato para el cuerpo técnico será traducir esos conteos profundos en boletos reales y frenar la ansiedad temprana ante lanzadores que atacan la zona desde el primer envío."
+        "texto": "Con menos de tres semanas en el calendario regular, cada serie directa frente a Cardenales, Magallanes y Caribes vale doble en la tabla de probabilidades. Si La Guaira logra sostener su racha reciente y cierra diciembre con marca de 8-5 o mejor, defenderá con éxito su cuarta casilla; de lo contrario, el Estadio Universitario volverá a vivir la tensión del comodín antes del Round Robin."
       }
     ]
   },
   "destacados": [
+    {
+      "id": "juegos-sin-boletos-paciencia-tiburones-la-guaira-cafecito-lvbp-2026",
+      "slug": "juegos-sin-boletos-paciencia-tiburones-la-guaira-cafecito-lvbp-2026",
+      "categoria": "INVESTIGACION · LVBP 2026-27",
+      "fecha": "05 Diciembre 2026",
+      "fechaISO": "2026-12-05",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "4 min de lectura",
+      "titulo": "Tiburones suma 3 juegos sin boletos en 2026-27 y rompe su molde histórico en la LVBP",
+      "seoDescription": "Tiburones de La Guaira suma 3 juegos sin boletos en 40 partidos de la LVBP 2026-27, duplicando su tasa histórica (3.66%), pese al perfil paciente de José Cafecito Ma",
+      "keywords": "Tiburones de La Guaira, boletos LVBP 2026, Jose Cafecito Martinez, pitcheos por turno LVBP, paciencia en el plato LVBP, sabermetria LVBP, Tibumetrico",
+      "bajada": "La Guaira lidera la historia de la LVBP como el club con menos juegos de 0 boletos (3.66%), pero en 2026-27 ya acumula tres encuentros sin pasaportes —tantos como el resto de la liga junta— mientras sus turnos se acortan desde el 23 de noviembre.",
+      "datoDestacado": {
+        "cifra": "3 JJ (7.5%)",
+        "etiqueta": "Juegos de La Guaira con 0 boletos en 2026-27 (igual que toda la liga junta)"
+      },
+      "metricaArte": {
+        "valor": "3 JJ (7.5%)",
+        "sub": "Juegos de La Guaira con 0 boletos en 2026-27 (igual que toda la liga junta)",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "La derrota 9-0 de Tiburones de La Guaira ante Tigres de Aragua este 4 de diciembre de 2026 dejó un síntoma ofensivo tan llamativo como la blanqueada: el conjunto escualo completó las nueve entradas sin recibir un solo boleto y vio apenas 3.219 pitcheos por aparición al plato. Al cruzar este registro contra 21 campañas oficiales de la LVBP (2006-2026) y los datos de rastreo lanzamiento por lanzamiento disponibles desde la temporada 2015, emerge una marcada contradicción entre la identidad histórica del club y su comportamiento actual en la caja de bateo."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Tres juegos sin boletos en 2026-27: el doble de su frecuencia histórica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En toda la era 2006-2026 de ronda regular, Tiburones de La Guaira es el equipo que menos veces ha concluido un encuentro sin recibir boletos en toda la LVBP: apenas 44 ocasiones en 1,202 compromisos (3.66%, o una vez cada 27.3 partidos), superando a Caribes de Anzoátegui (47 en 1,206; 3.90%), Leones del Caracas (51 en 1,210; 4.21%), Navegantes del Magallanes (60 en 1,201; 5.00%), Cardenales de Lara (62 en 1,208; 5.13%), Tigres de Aragua (63 en 1,200; 5.25%), Águilas del Zulia (69 en 1,208; 5.71%) y Bravos de Margarita (75 en 1,197; 6.27%)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sin embargo, en apenas 40 juegos de la campaña 2026-27, La Guaira ya acumula 3 encuentros sin negociar pasaportes (7.50%): el 28 de octubre ante Leones del Caracas (derrota 9-2), el 10 de noviembre frente a Tigres de Aragua (revés 6-3) y anoche 4 de diciembre nuevamente ante Tigres (0-9). Esa cifra iguala por sí sola los juegos de cero boletos que suman los otros siete equipos de la LVBP combinados este año (Cardenales, Leones y Bravos con 1 cada uno; mientras Águilas, Caribes, Magallanes y Tigres registran 0)."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«En toda la temporada 2026-27, Tiburones de La Guaira acumula tantos juegos sin recibir boletos (3) como los otros siete equipos de la LVBP juntos, cayendo en los tres compromisos por marcador combinado de 23-5.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. El espejo de José Cafecito Martínez desde 2015: 3.952 pitcheos por turno"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La tendencia resulta aún más llamativa al revisar la trayectoria en el plato de su actual coach de bateo, José A. Martínez. Desde la temporada 2015 —cuando el sistema oficial de la liga comenzó a registrar de forma íntegra los lanzamientos por turno— hasta 2025, Martínez acumuló 1,717 apariciones en ronda regular con un promedio de 3.952 pitcheos por turno (6,786 envíos), cifra que lo sitúa en el puesto 23 entre 126 bateadores con al menos 500 apariciones y muy por encima de la media del circuito en ese lapso (3.707 pitcheos por turno)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante esas once campañas de rastreo completo, Cafecito llevó el 7.16% de sus turnos a conteo máximo de 3-2 (frente al 5.81% promedio de la liga), negoció boletos en el 11.24% de sus visitas al plato (contra 9.20% del circuito) y apenas resolvió el 10.66% de sus apariciones en el primer lanzamiento (por debajo del 13.02% de la LVBP)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. Qué cambió en el enfoque de La Guaira desde el 23 de noviembre"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al dividir la temporada 2026-27 de Tiburones antes y después del 23 de noviembre —fecha en que Martínez asumió la conducción ofensiva—, los datos muestran una aceleración en los turnos. En los primeros 32 juegos (1,289 apariciones), La Guaira promedió 3.826 pitcheos por turno y terminó el 10.78% de sus visitas al plato en el primer envío. En los 8 encuentros disputados desde el 23 de noviembre (322 apariciones), el equipo bajó a 3.599 pitcheos por turno y elevó al 15.84% sus turnos concluidos al primer pitcheo, aunque logró sostener su tasa de boletos en 9.94% hasta el colapso de anoche en Maracay."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«Desde el 23 de noviembre, los bateadores de Tiburones subieron de 10.78% a 15.84% la proporción de turnos terminados en el primer lanzamiento y bajaron de 3.826 a 3.599 pitcheos vistos por aparición.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Qué vigilar en la disciplina de zona en las próximas series"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el balance global de la temporada 2026-27, La Guaira marcha séptima de ocho clubes en pitcheos por turno (3.781) y octava en tasa de boletos (9.00%), pese a ser el equipo que mayor porcentaje de turnos lleva a cuenta de 3-2 (6.70%). El reto inmediato para el cuerpo técnico será traducir esos conteos profundos en boletos reales y frenar la ansiedad temprana ante lanzadores que atacan la zona desde el primer envío."
+        }
+      ]
+    },
     {
       "id": "mvp-semanal-lvbp-lenyn-sosa-vs-thairo-estrada",
       "slug": "mvp-semanal-lvbp-lenyn-sosa-vs-thairo-estrada",
