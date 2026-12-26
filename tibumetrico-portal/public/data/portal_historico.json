@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-25T09:01:27Z",
+  "generado_utc": "2026-12-26T09:01:57Z",
   "desde": 2015,
   "hasta": 2026,
   "total_jugadores": 2055,
@@ -246,7 +246,7 @@
       "player_id": 542419,
       "nombre": "Ali Castillo",
       "rol": "Bateador",
-      "pos": "1B",
+      "pos": "3B",
       "equipos": [
         "Zulia"
       ],
@@ -259,9 +259,9 @@
       "ip": "0.0",
       "outs": 0,
       "k": 0,
-      "owar": 11.14,
+      "owar": 11.55,
       "fwar": 0.0,
-      "war": 11.14,
+      "war": 11.55,
       "re24": 40.7,
       "mejor_temp": {
         "season": 2018,
@@ -275,7 +275,7 @@
           "vol": "237 PA",
           "woba_fip": "0.331 wOBA",
           "re24": -2.6,
-          "war": -0.15
+          "war": 0.26
         },
         {
           "season": 2025,
@@ -762,9 +762,9 @@
       "ip": "0.0",
       "outs": 0,
       "k": 0,
-      "owar": 8.92,
+      "owar": 9.05,
       "fwar": 0.0,
-      "war": 8.92,
+      "war": 9.05,
       "re24": 32.0,
       "mejor_temp": {
         "season": 2016,
@@ -841,7 +841,7 @@
           "vol": "93 PA",
           "woba_fip": "0.359 wOBA",
           "re24": -0.4,
-          "war": 0.16
+          "war": 0.29
         },
         {
           "season": 2016,
@@ -1662,144 +1662,6 @@
       ]
     },
     {
-      "player_id": 607439,
-      "nombre": "Herlis Rodriguez",
-      "rol": "Bateador",
-      "pos": "CF",
-      "equipos": [
-        "Caribes",
-        "Tigres",
-        "Zulia"
-      ],
-      "temporadas": 12,
-      "desde": 2015,
-      "hasta": 2026,
-      "pa": 1890,
-      "hr": 38,
-      "sb": 74,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 7.55,
-      "fwar": 0.0,
-      "war": 7.55,
-      "re24": 17.6,
-      "mejor_temp": {
-        "season": 2025,
-        "war": 1.95
-      },
-      "detalle": [
-        {
-          "season": 2026,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "232 PA",
-          "woba_fip": "0.392 wOBA",
-          "re24": 14.2,
-          "war": 1.13
-        },
-        {
-          "season": 2025,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "245 PA",
-          "woba_fip": "0.416 wOBA",
-          "re24": 12.3,
-          "war": 1.95
-        },
-        {
-          "season": 2024,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "153 PA",
-          "woba_fip": "0.400 wOBA",
-          "re24": 5.0,
-          "war": 1.0
-        },
-        {
-          "season": 2023,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "227 PA",
-          "woba_fip": "0.349 wOBA",
-          "re24": 2.9,
-          "war": 0.6
-        },
-        {
-          "season": 2022,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "209 PA",
-          "woba_fip": "0.309 wOBA",
-          "re24": -6.7,
-          "war": 0.19
-        },
-        {
-          "season": 2021,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "221 PA",
-          "woba_fip": "0.329 wOBA",
-          "re24": -4.6,
-          "war": 0.27
-        },
-        {
-          "season": 2020,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "48 PA",
-          "woba_fip": "0.465 wOBA",
-          "re24": 5.6,
-          "war": 0.42
-        },
-        {
-          "season": 2019,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "49 PA",
-          "woba_fip": "0.357 wOBA",
-          "re24": -2.9,
-          "war": 0.16
-        },
-        {
-          "season": 2018,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "132 PA",
-          "woba_fip": "0.416 wOBA",
-          "re24": 3.8,
-          "war": 1.49
-        },
-        {
-          "season": 2017,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "183 PA",
-          "woba_fip": "0.381 wOBA",
-          "re24": -2.1,
-          "war": 1.25
-        },
-        {
-          "season": 2016,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "103 PA",
-          "woba_fip": "0.235 wOBA",
-          "re24": -2.8,
-          "war": -0.36
-        },
-        {
-          "season": 2015,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "88 PA",
-          "woba_fip": "0.247 wOBA",
-          "re24": -7.0,
-          "war": -0.55
-        }
-      ]
-    },
-    {
       "player_id": 602922,
       "nombre": "José Rondon",
       "rol": "Bateador",
@@ -1916,6 +1778,144 @@
           "woba_fip": "0.328 wOBA",
           "re24": -1.9,
           "war": 0.65
+        }
+      ]
+    },
+    {
+      "player_id": 607439,
+      "nombre": "Herlis Rodriguez",
+      "rol": "Bateador",
+      "pos": "CF",
+      "equipos": [
+        "Caribes",
+        "Tigres",
+        "Zulia"
+      ],
+      "temporadas": 12,
+      "desde": 2015,
+      "hasta": 2026,
+      "pa": 1890,
+      "hr": 38,
+      "sb": 74,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 7.49,
+      "fwar": 0.0,
+      "war": 7.49,
+      "re24": 17.6,
+      "mejor_temp": {
+        "season": 2025,
+        "war": 1.95
+      },
+      "detalle": [
+        {
+          "season": 2026,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "232 PA",
+          "woba_fip": "0.392 wOBA",
+          "re24": 14.2,
+          "war": 1.13
+        },
+        {
+          "season": 2025,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "245 PA",
+          "woba_fip": "0.416 wOBA",
+          "re24": 12.3,
+          "war": 1.95
+        },
+        {
+          "season": 2024,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "153 PA",
+          "woba_fip": "0.400 wOBA",
+          "re24": 5.0,
+          "war": 1.0
+        },
+        {
+          "season": 2023,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "227 PA",
+          "woba_fip": "0.349 wOBA",
+          "re24": 2.9,
+          "war": 0.6
+        },
+        {
+          "season": 2022,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "209 PA",
+          "woba_fip": "0.309 wOBA",
+          "re24": -6.7,
+          "war": 0.19
+        },
+        {
+          "season": 2021,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "221 PA",
+          "woba_fip": "0.329 wOBA",
+          "re24": -4.6,
+          "war": 0.27
+        },
+        {
+          "season": 2020,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "48 PA",
+          "woba_fip": "0.465 wOBA",
+          "re24": 5.6,
+          "war": 0.36
+        },
+        {
+          "season": 2019,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "49 PA",
+          "woba_fip": "0.357 wOBA",
+          "re24": -2.9,
+          "war": 0.16
+        },
+        {
+          "season": 2018,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "132 PA",
+          "woba_fip": "0.416 wOBA",
+          "re24": 3.8,
+          "war": 1.49
+        },
+        {
+          "season": 2017,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "183 PA",
+          "woba_fip": "0.381 wOBA",
+          "re24": -2.1,
+          "war": 1.25
+        },
+        {
+          "season": 2016,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "103 PA",
+          "woba_fip": "0.235 wOBA",
+          "re24": -2.8,
+          "war": -0.36
+        },
+        {
+          "season": 2015,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "88 PA",
+          "woba_fip": "0.247 wOBA",
+          "re24": -7.0,
+          "war": -0.55
         }
       ]
     },
@@ -3031,6 +3031,108 @@
       ]
     },
     {
+      "player_id": 551750,
+      "nombre": "Cesar Valera",
+      "rol": "Bateador",
+      "pos": "2B",
+      "equipos": [
+        "Caribes",
+        "Leones",
+        "Zulia"
+      ],
+      "temporadas": 8,
+      "desde": 2015,
+      "hasta": 2022,
+      "pa": 1132,
+      "hr": 8,
+      "sb": 10,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 5.73,
+      "fwar": 0.0,
+      "war": 5.73,
+      "re24": 31.8,
+      "mejor_temp": {
+        "season": 2018,
+        "war": 2.56
+      },
+      "detalle": [
+        {
+          "season": 2022,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "33 PA",
+          "woba_fip": "0.121 wOBA",
+          "re24": -8.3,
+          "war": -0.44
+        },
+        {
+          "season": 2021,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "223 PA",
+          "woba_fip": "0.350 wOBA",
+          "re24": 4.2,
+          "war": 0.51
+        },
+        {
+          "season": 2020,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "149 PA",
+          "woba_fip": "0.307 wOBA",
+          "re24": 1.0,
+          "war": -0.15
+        },
+        {
+          "season": 2019,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "177 PA",
+          "woba_fip": "0.431 wOBA",
+          "re24": 13.7,
+          "war": 1.37
+        },
+        {
+          "season": 2018,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "228 PA",
+          "woba_fip": "0.415 wOBA",
+          "re24": 16.4,
+          "war": 2.56
+        },
+        {
+          "season": 2017,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "190 PA",
+          "woba_fip": "0.374 wOBA",
+          "re24": 4.6,
+          "war": 1.24
+        },
+        {
+          "season": 2016,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "60 PA",
+          "woba_fip": "0.291 wOBA",
+          "re24": -0.2,
+          "war": 0.09
+        },
+        {
+          "season": 2015,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "72 PA",
+          "woba_fip": "0.383 wOBA",
+          "re24": 0.3,
+          "war": 0.55
+        }
+      ]
+    },
+    {
       "player_id": 605612,
       "nombre": "Harold Castro",
       "rol": "Bateador",
@@ -3221,108 +3323,6 @@
           "woba_fip": "0.355 wOBA",
           "re24": -4.9,
           "war": 0.58
-        }
-      ]
-    },
-    {
-      "player_id": 551750,
-      "nombre": "Cesar Valera",
-      "rol": "Bateador",
-      "pos": "2B",
-      "equipos": [
-        "Caribes",
-        "Leones",
-        "Zulia"
-      ],
-      "temporadas": 8,
-      "desde": 2015,
-      "hasta": 2022,
-      "pa": 1132,
-      "hr": 8,
-      "sb": 10,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 5.22,
-      "fwar": 0.0,
-      "war": 5.22,
-      "re24": 31.8,
-      "mejor_temp": {
-        "season": 2018,
-        "war": 2.05
-      },
-      "detalle": [
-        {
-          "season": 2022,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "33 PA",
-          "woba_fip": "0.121 wOBA",
-          "re24": -8.3,
-          "war": -0.44
-        },
-        {
-          "season": 2021,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "223 PA",
-          "woba_fip": "0.350 wOBA",
-          "re24": 4.2,
-          "war": 0.51
-        },
-        {
-          "season": 2020,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "149 PA",
-          "woba_fip": "0.307 wOBA",
-          "re24": 1.0,
-          "war": -0.15
-        },
-        {
-          "season": 2019,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "177 PA",
-          "woba_fip": "0.431 wOBA",
-          "re24": 13.7,
-          "war": 1.37
-        },
-        {
-          "season": 2018,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "228 PA",
-          "woba_fip": "0.415 wOBA",
-          "re24": 16.4,
-          "war": 2.05
-        },
-        {
-          "season": 2017,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "190 PA",
-          "woba_fip": "0.374 wOBA",
-          "re24": 4.6,
-          "war": 1.24
-        },
-        {
-          "season": 2016,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "60 PA",
-          "woba_fip": "0.291 wOBA",
-          "re24": -0.2,
-          "war": 0.09
-        },
-        {
-          "season": 2015,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "72 PA",
-          "woba_fip": "0.383 wOBA",
-          "re24": 0.3,
-          "war": 0.55
         }
       ]
     },
@@ -7387,70 +7387,6 @@
       ]
     },
     {
-      "player_id": 677578,
-      "nombre": "Carlos Rodríguez",
-      "rol": "Bateador",
-      "pos": "CF",
-      "equipos": [
-        "Magallanes"
-      ],
-      "temporadas": 4,
-      "desde": 2023,
-      "hasta": 2026,
-      "pa": 717,
-      "hr": 7,
-      "sb": 22,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 3.4,
-      "fwar": 0.0,
-      "war": 3.4,
-      "re24": 19.7,
-      "mejor_temp": {
-        "season": 2023,
-        "war": 1.37
-      },
-      "detalle": [
-        {
-          "season": 2026,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "179 PA",
-          "woba_fip": "0.390 wOBA",
-          "re24": 10.7,
-          "war": 0.94
-        },
-        {
-          "season": 2025,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "180 PA",
-          "woba_fip": "0.384 wOBA",
-          "re24": 3.6,
-          "war": 0.71
-        },
-        {
-          "season": 2024,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "186 PA",
-          "woba_fip": "0.364 wOBA",
-          "re24": 1.2,
-          "war": 0.38
-        },
-        {
-          "season": 2023,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "172 PA",
-          "woba_fip": "0.422 wOBA",
-          "re24": 4.1,
-          "war": 1.37
-        }
-      ]
-    },
-    {
       "player_id": 515052,
       "nombre": "Mayckol Guaipe",
       "rol": "Lanzador",
@@ -7727,6 +7663,117 @@
       ]
     },
     {
+      "player_id": 514719,
+      "nombre": "Henry Alejandro Rodriguez",
+      "rol": "Bateador",
+      "pos": "1B",
+      "equipos": [
+        "Bravos",
+        "Leones",
+        "Tigres"
+      ],
+      "temporadas": 9,
+      "desde": 2015,
+      "hasta": 2025,
+      "pa": 1642,
+      "hr": 20,
+      "sb": 8,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 3.37,
+      "fwar": 0.0,
+      "war": 3.37,
+      "re24": 8.1,
+      "mejor_temp": {
+        "season": 2016,
+        "war": 1.91
+      },
+      "detalle": [
+        {
+          "season": 2025,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "12 PA",
+          "woba_fip": "0.249 wOBA",
+          "re24": -1.2,
+          "war": -0.11
+        },
+        {
+          "season": 2022,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "211 PA",
+          "woba_fip": "0.341 wOBA",
+          "re24": -2.1,
+          "war": -0.14
+        },
+        {
+          "season": 2021,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "215 PA",
+          "woba_fip": "0.338 wOBA",
+          "re24": 2.2,
+          "war": -0.03
+        },
+        {
+          "season": 2020,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "137 PA",
+          "woba_fip": "0.356 wOBA",
+          "re24": 0.4,
+          "war": -0.11
+        },
+        {
+          "season": 2019,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "185 PA",
+          "woba_fip": "0.380 wOBA",
+          "re24": -5.8,
+          "war": 0.25
+        },
+        {
+          "season": 2018,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "217 PA",
+          "woba_fip": "0.382 wOBA",
+          "re24": 0.8,
+          "war": 1.53
+        },
+        {
+          "season": 2017,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "240 PA",
+          "woba_fip": "0.327 wOBA",
+          "re24": -1.0,
+          "war": -0.28
+        },
+        {
+          "season": 2016,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "264 PA",
+          "woba_fip": "0.381 wOBA",
+          "re24": 18.6,
+          "war": 1.91
+        },
+        {
+          "season": 2015,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "161 PA",
+          "woba_fip": "0.317 wOBA",
+          "re24": -3.8,
+          "war": 0.35
+        }
+      ]
+    },
+    {
       "player_id": 570502,
       "nombre": "Loiger Padron",
       "rol": "Lanzador",
@@ -7851,117 +7898,6 @@
           "woba_fip": "3.43 FIP",
           "re24": 10.4,
           "war": 0.82
-        }
-      ]
-    },
-    {
-      "player_id": 514719,
-      "nombre": "Henry Alejandro Rodriguez",
-      "rol": "Bateador",
-      "pos": "1B",
-      "equipos": [
-        "Bravos",
-        "Leones",
-        "Tigres"
-      ],
-      "temporadas": 9,
-      "desde": 2015,
-      "hasta": 2025,
-      "pa": 1642,
-      "hr": 20,
-      "sb": 8,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 3.36,
-      "fwar": 0.0,
-      "war": 3.36,
-      "re24": 8.1,
-      "mejor_temp": {
-        "season": 2016,
-        "war": 1.91
-      },
-      "detalle": [
-        {
-          "season": 2025,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "12 PA",
-          "woba_fip": "0.249 wOBA",
-          "re24": -1.2,
-          "war": -0.12
-        },
-        {
-          "season": 2022,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "211 PA",
-          "woba_fip": "0.341 wOBA",
-          "re24": -2.1,
-          "war": -0.14
-        },
-        {
-          "season": 2021,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "215 PA",
-          "woba_fip": "0.338 wOBA",
-          "re24": 2.2,
-          "war": -0.03
-        },
-        {
-          "season": 2020,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "137 PA",
-          "woba_fip": "0.356 wOBA",
-          "re24": 0.4,
-          "war": -0.11
-        },
-        {
-          "season": 2019,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "185 PA",
-          "woba_fip": "0.380 wOBA",
-          "re24": -5.8,
-          "war": 0.25
-        },
-        {
-          "season": 2018,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "217 PA",
-          "woba_fip": "0.382 wOBA",
-          "re24": 0.8,
-          "war": 1.53
-        },
-        {
-          "season": 2017,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "240 PA",
-          "woba_fip": "0.327 wOBA",
-          "re24": -1.0,
-          "war": -0.28
-        },
-        {
-          "season": 2016,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "264 PA",
-          "woba_fip": "0.381 wOBA",
-          "re24": 18.6,
-          "war": 1.91
-        },
-        {
-          "season": 2015,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "161 PA",
-          "woba_fip": "0.317 wOBA",
-          "re24": -3.8,
-          "war": 0.35
         }
       ]
     },
@@ -8644,6 +8580,143 @@
       ]
     },
     {
+      "player_id": 665953,
+      "nombre": "Andrés Chaparro",
+      "rol": "Bateador",
+      "pos": "1B",
+      "equipos": [
+        "Zulia"
+      ],
+      "temporadas": 5,
+      "desde": 2021,
+      "hasta": 2026,
+      "pa": 472,
+      "hr": 20,
+      "sb": 4,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 3.2,
+      "fwar": 0.0,
+      "war": 3.2,
+      "re24": 31.8,
+      "mejor_temp": {
+        "season": 2023,
+        "war": 1.48
+      },
+      "detalle": [
+        {
+          "season": 2026,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "114 PA",
+          "woba_fip": "0.380 wOBA",
+          "re24": 4.4,
+          "war": 0.24
+        },
+        {
+          "season": 2025,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "92 PA",
+          "woba_fip": "0.392 wOBA",
+          "re24": 4.6,
+          "war": 0.43
+        },
+        {
+          "season": 2024,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "74 PA",
+          "woba_fip": "0.424 wOBA",
+          "re24": 4.0,
+          "war": 0.6
+        },
+        {
+          "season": 2023,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "148 PA",
+          "woba_fip": "0.441 wOBA",
+          "re24": 15.8,
+          "war": 1.48
+        },
+        {
+          "season": 2021,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "44 PA",
+          "woba_fip": "0.463 wOBA",
+          "re24": 3.1,
+          "war": 0.45
+        }
+      ]
+    },
+    {
+      "player_id": 677578,
+      "nombre": "Carlos Rodríguez",
+      "rol": "Bateador",
+      "pos": "CF",
+      "equipos": [
+        "Magallanes"
+      ],
+      "temporadas": 4,
+      "desde": 2023,
+      "hasta": 2026,
+      "pa": 717,
+      "hr": 7,
+      "sb": 22,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 3.2,
+      "fwar": 0.0,
+      "war": 3.2,
+      "re24": 19.7,
+      "mejor_temp": {
+        "season": 2023,
+        "war": 1.37
+      },
+      "detalle": [
+        {
+          "season": 2026,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "179 PA",
+          "woba_fip": "0.390 wOBA",
+          "re24": 10.7,
+          "war": 0.74
+        },
+        {
+          "season": 2025,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "180 PA",
+          "woba_fip": "0.384 wOBA",
+          "re24": 3.6,
+          "war": 0.71
+        },
+        {
+          "season": 2024,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "186 PA",
+          "woba_fip": "0.364 wOBA",
+          "re24": 1.2,
+          "war": 0.38
+        },
+        {
+          "season": 2023,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "172 PA",
+          "woba_fip": "0.422 wOBA",
+          "re24": 4.1,
+          "war": 1.37
+        }
+      ]
+    },
+    {
       "player_id": 626843,
       "nombre": "Yosmany Guerra",
       "rol": "Bateador",
@@ -8697,79 +8770,6 @@
           "woba_fip": "0.444 wOBA",
           "re24": 19.3,
           "war": 2.05
-        }
-      ]
-    },
-    {
-      "player_id": 665953,
-      "nombre": "Andrés Chaparro",
-      "rol": "Bateador",
-      "pos": "3B",
-      "equipos": [
-        "Zulia"
-      ],
-      "temporadas": 5,
-      "desde": 2021,
-      "hasta": 2026,
-      "pa": 472,
-      "hr": 20,
-      "sb": 4,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 3.14,
-      "fwar": 0.0,
-      "war": 3.14,
-      "re24": 31.8,
-      "mejor_temp": {
-        "season": 2023,
-        "war": 1.48
-      },
-      "detalle": [
-        {
-          "season": 2026,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "114 PA",
-          "woba_fip": "0.380 wOBA",
-          "re24": 4.4,
-          "war": 0.24
-        },
-        {
-          "season": 2025,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "92 PA",
-          "woba_fip": "0.392 wOBA",
-          "re24": 4.6,
-          "war": 0.37
-        },
-        {
-          "season": 2024,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "74 PA",
-          "woba_fip": "0.424 wOBA",
-          "re24": 4.0,
-          "war": 0.6
-        },
-        {
-          "season": 2023,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "148 PA",
-          "woba_fip": "0.441 wOBA",
-          "re24": 15.8,
-          "war": 1.48
-        },
-        {
-          "season": 2021,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "44 PA",
-          "woba_fip": "0.463 wOBA",
-          "re24": 3.1,
-          "war": 0.45
         }
       ]
     },
@@ -11274,6 +11274,108 @@
       ]
     },
     {
+      "player_id": 542344,
+      "nombre": "Heiker Meneses",
+      "rol": "Bateador",
+      "pos": "SS",
+      "equipos": [
+        "Bravos",
+        "Caribes",
+        "Tiburones"
+      ],
+      "temporadas": 8,
+      "desde": 2015,
+      "hasta": 2022,
+      "pa": 1274,
+      "hr": 6,
+      "sb": 23,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 2.55,
+      "fwar": 0.0,
+      "war": 2.55,
+      "re24": -22.7,
+      "mejor_temp": {
+        "season": 2016,
+        "war": 1.24
+      },
+      "detalle": [
+        {
+          "season": 2022,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "88 PA",
+          "woba_fip": "0.319 wOBA",
+          "re24": -8.4,
+          "war": 0.01
+        },
+        {
+          "season": 2021,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "127 PA",
+          "woba_fip": "0.298 wOBA",
+          "re24": -7.2,
+          "war": -0.19
+        },
+        {
+          "season": 2020,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "120 PA",
+          "woba_fip": "0.371 wOBA",
+          "re24": 9.8,
+          "war": 0.55
+        },
+        {
+          "season": 2019,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "166 PA",
+          "woba_fip": "0.298 wOBA",
+          "re24": -4.7,
+          "war": -0.19
+        },
+        {
+          "season": 2018,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "186 PA",
+          "woba_fip": "0.287 wOBA",
+          "re24": -10.8,
+          "war": 0.06
+        },
+        {
+          "season": 2017,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "210 PA",
+          "woba_fip": "0.351 wOBA",
+          "re24": -2.0,
+          "war": 0.7
+        },
+        {
+          "season": 2016,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "242 PA",
+          "woba_fip": "0.352 wOBA",
+          "re24": 8.6,
+          "war": 1.24
+        },
+        {
+          "season": 2015,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "135 PA",
+          "woba_fip": "0.318 wOBA",
+          "re24": -8.0,
+          "war": 0.37
+        }
+      ]
+    },
+    {
       "player_id": 547921,
       "nombre": "Tiago Da Silva",
       "rol": "Lanzador",
@@ -11942,108 +12044,6 @@
           "woba_fip": "4.68 FIP",
           "re24": 10.2,
           "war": 0.52
-        }
-      ]
-    },
-    {
-      "player_id": 542344,
-      "nombre": "Heiker Meneses",
-      "rol": "Bateador",
-      "pos": "SS",
-      "equipos": [
-        "Bravos",
-        "Caribes",
-        "Tiburones"
-      ],
-      "temporadas": 8,
-      "desde": 2015,
-      "hasta": 2022,
-      "pa": 1274,
-      "hr": 6,
-      "sb": 23,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 2.42,
-      "fwar": 0.0,
-      "war": 2.42,
-      "re24": -22.7,
-      "mejor_temp": {
-        "season": 2016,
-        "war": 1.24
-      },
-      "detalle": [
-        {
-          "season": 2022,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "88 PA",
-          "woba_fip": "0.319 wOBA",
-          "re24": -8.4,
-          "war": 0.01
-        },
-        {
-          "season": 2021,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "127 PA",
-          "woba_fip": "0.298 wOBA",
-          "re24": -7.2,
-          "war": -0.19
-        },
-        {
-          "season": 2020,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "120 PA",
-          "woba_fip": "0.371 wOBA",
-          "re24": 9.8,
-          "war": 0.55
-        },
-        {
-          "season": 2019,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "166 PA",
-          "woba_fip": "0.298 wOBA",
-          "re24": -4.7,
-          "war": -0.19
-        },
-        {
-          "season": 2018,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "186 PA",
-          "woba_fip": "0.287 wOBA",
-          "re24": -10.8,
-          "war": -0.07
-        },
-        {
-          "season": 2017,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "210 PA",
-          "woba_fip": "0.351 wOBA",
-          "re24": -2.0,
-          "war": 0.7
-        },
-        {
-          "season": 2016,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "242 PA",
-          "woba_fip": "0.352 wOBA",
-          "re24": 8.6,
-          "war": 1.24
-        },
-        {
-          "season": 2015,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "135 PA",
-          "woba_fip": "0.318 wOBA",
-          "re24": -8.0,
-          "war": 0.37
         }
       ]
     },
@@ -13354,134 +13354,6 @@
       ]
     },
     {
-      "player_id": 553902,
-      "nombre": "Willians Astudillo",
-      "rol": "Bateador",
-      "pos": "LF",
-      "equipos": [
-        "Caribes",
-        "Lara"
-      ],
-      "temporadas": 11,
-      "desde": 2015,
-      "hasta": 2026,
-      "pa": 1448,
-      "hr": 34,
-      "sb": 12,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 2.24,
-      "fwar": 0.0,
-      "war": 2.24,
-      "re24": -33.1,
-      "mejor_temp": {
-        "season": 2018,
-        "war": 1.78
-      },
-      "detalle": [
-        {
-          "season": 2026,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "6 PA",
-          "woba_fip": "0.281 wOBA",
-          "re24": -1.1,
-          "war": -0.05
-        },
-        {
-          "season": 2025,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "20 PA",
-          "woba_fip": "0.335 wOBA",
-          "re24": -0.6,
-          "war": -0.0
-        },
-        {
-          "season": 2024,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "185 PA",
-          "woba_fip": "0.339 wOBA",
-          "re24": -8.0,
-          "war": -0.06
-        },
-        {
-          "season": 2023,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "198 PA",
-          "woba_fip": "0.339 wOBA",
-          "re24": -6.9,
-          "war": -0.04
-        },
-        {
-          "season": 2022,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "93 PA",
-          "woba_fip": "0.336 wOBA",
-          "re24": 3.2,
-          "war": -0.03
-        },
-        {
-          "season": 2021,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "124 PA",
-          "woba_fip": "0.340 wOBA",
-          "re24": -4.4,
-          "war": 0.05
-        },
-        {
-          "season": 2020,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "157 PA",
-          "woba_fip": "0.442 wOBA",
-          "re24": -0.2,
-          "war": 1.05
-        },
-        {
-          "season": 2018,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "262 PA",
-          "woba_fip": "0.388 wOBA",
-          "re24": 8.5,
-          "war": 1.78
-        },
-        {
-          "season": 2017,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "223 PA",
-          "woba_fip": "0.378 wOBA",
-          "re24": 7.1,
-          "war": 0.97
-        },
-        {
-          "season": 2016,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "80 PA",
-          "woba_fip": "0.285 wOBA",
-          "re24": -16.5,
-          "war": -0.42
-        },
-        {
-          "season": 2015,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "100 PA",
-          "woba_fip": "0.231 wOBA",
-          "re24": -14.2,
-          "war": -1.01
-        }
-      ]
-    },
-    {
       "player_id": 595798,
       "nombre": "R.J. Alaniz",
       "rol": "Lanzador",
@@ -13900,6 +13772,134 @@
           "woba_fip": "5.10 FIP",
           "re24": 0.6,
           "war": 0.08
+        }
+      ]
+    },
+    {
+      "player_id": 553902,
+      "nombre": "Willians Astudillo",
+      "rol": "Bateador",
+      "pos": "LF",
+      "equipos": [
+        "Caribes",
+        "Lara"
+      ],
+      "temporadas": 11,
+      "desde": 2015,
+      "hasta": 2026,
+      "pa": 1448,
+      "hr": 34,
+      "sb": 12,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 2.22,
+      "fwar": 0.0,
+      "war": 2.22,
+      "re24": -33.1,
+      "mejor_temp": {
+        "season": 2018,
+        "war": 1.78
+      },
+      "detalle": [
+        {
+          "season": 2026,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "6 PA",
+          "woba_fip": "0.281 wOBA",
+          "re24": -1.1,
+          "war": -0.07
+        },
+        {
+          "season": 2025,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "20 PA",
+          "woba_fip": "0.335 wOBA",
+          "re24": -0.6,
+          "war": -0.0
+        },
+        {
+          "season": 2024,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "185 PA",
+          "woba_fip": "0.339 wOBA",
+          "re24": -8.0,
+          "war": -0.06
+        },
+        {
+          "season": 2023,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "198 PA",
+          "woba_fip": "0.339 wOBA",
+          "re24": -6.9,
+          "war": -0.04
+        },
+        {
+          "season": 2022,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "93 PA",
+          "woba_fip": "0.336 wOBA",
+          "re24": 3.2,
+          "war": -0.03
+        },
+        {
+          "season": 2021,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "124 PA",
+          "woba_fip": "0.340 wOBA",
+          "re24": -4.4,
+          "war": 0.05
+        },
+        {
+          "season": 2020,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "157 PA",
+          "woba_fip": "0.442 wOBA",
+          "re24": -0.2,
+          "war": 1.05
+        },
+        {
+          "season": 2018,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "262 PA",
+          "woba_fip": "0.388 wOBA",
+          "re24": 8.5,
+          "war": 1.78
+        },
+        {
+          "season": 2017,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "223 PA",
+          "woba_fip": "0.378 wOBA",
+          "re24": 7.1,
+          "war": 0.97
+        },
+        {
+          "season": 2016,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "80 PA",
+          "woba_fip": "0.285 wOBA",
+          "re24": -16.5,
+          "war": -0.42
+        },
+        {
+          "season": 2015,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "100 PA",
+          "woba_fip": "0.231 wOBA",
+          "re24": -14.2,
+          "war": -1.01
         }
       ]
     },
@@ -15140,6 +15140,109 @@
       ]
     },
     {
+      "player_id": 622713,
+      "nombre": "Engelb Vielma",
+      "rol": "Bateador",
+      "pos": "SS",
+      "equipos": [
+        "Caribes",
+        "Magallanes",
+        "Tigres",
+        "Zulia"
+      ],
+      "temporadas": 8,
+      "desde": 2015,
+      "hasta": 2023,
+      "pa": 623,
+      "hr": 5,
+      "sb": 11,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 2.04,
+      "fwar": 0.0,
+      "war": 2.04,
+      "re24": -14.0,
+      "mejor_temp": {
+        "season": 2020,
+        "war": 0.92
+      },
+      "detalle": [
+        {
+          "season": 2023,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "28 PA",
+          "woba_fip": "0.377 wOBA",
+          "re24": -2.6,
+          "war": 0.13
+        },
+        {
+          "season": 2022,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "38 PA",
+          "woba_fip": "0.407 wOBA",
+          "re24": -1.7,
+          "war": 0.27
+        },
+        {
+          "season": 2021,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "90 PA",
+          "woba_fip": "0.347 wOBA",
+          "re24": -2.3,
+          "war": 0.2
+        },
+        {
+          "season": 2020,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "107 PA",
+          "woba_fip": "0.433 wOBA",
+          "re24": 4.1,
+          "war": 0.92
+        },
+        {
+          "season": 2019,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "169 PA",
+          "woba_fip": "0.324 wOBA",
+          "re24": -0.4,
+          "war": 0.54
+        },
+        {
+          "season": 2018,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "31 PA",
+          "woba_fip": "0.213 wOBA",
+          "re24": -0.2,
+          "war": -0.17
+        },
+        {
+          "season": 2017,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "107 PA",
+          "woba_fip": "0.304 wOBA",
+          "re24": -5.6,
+          "war": 0.21
+        },
+        {
+          "season": 2015,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "53 PA",
+          "woba_fip": "0.258 wOBA",
+          "re24": -5.3,
+          "war": -0.06
+        }
+      ]
+    },
+    {
       "player_id": 606115,
       "nombre": "Orlando Arcia",
       "rol": "Bateador",
@@ -15228,109 +15331,6 @@
           "woba_fip": "0.388 wOBA",
           "re24": 9.6,
           "war": 1.14
-        }
-      ]
-    },
-    {
-      "player_id": 622713,
-      "nombre": "Engelb Vielma",
-      "rol": "Bateador",
-      "pos": "SS",
-      "equipos": [
-        "Caribes",
-        "Magallanes",
-        "Tigres",
-        "Zulia"
-      ],
-      "temporadas": 8,
-      "desde": 2015,
-      "hasta": 2023,
-      "pa": 623,
-      "hr": 5,
-      "sb": 11,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 2.02,
-      "fwar": 0.0,
-      "war": 2.02,
-      "re24": -14.0,
-      "mejor_temp": {
-        "season": 2020,
-        "war": 0.92
-      },
-      "detalle": [
-        {
-          "season": 2023,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "28 PA",
-          "woba_fip": "0.377 wOBA",
-          "re24": -2.6,
-          "war": 0.11
-        },
-        {
-          "season": 2022,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "38 PA",
-          "woba_fip": "0.407 wOBA",
-          "re24": -1.7,
-          "war": 0.27
-        },
-        {
-          "season": 2021,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "90 PA",
-          "woba_fip": "0.347 wOBA",
-          "re24": -2.3,
-          "war": 0.2
-        },
-        {
-          "season": 2020,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "107 PA",
-          "woba_fip": "0.433 wOBA",
-          "re24": 4.1,
-          "war": 0.92
-        },
-        {
-          "season": 2019,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "169 PA",
-          "woba_fip": "0.324 wOBA",
-          "re24": -0.4,
-          "war": 0.54
-        },
-        {
-          "season": 2018,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "31 PA",
-          "woba_fip": "0.213 wOBA",
-          "re24": -0.2,
-          "war": -0.17
-        },
-        {
-          "season": 2017,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "107 PA",
-          "woba_fip": "0.304 wOBA",
-          "re24": -5.6,
-          "war": 0.21
-        },
-        {
-          "season": 2015,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "53 PA",
-          "woba_fip": "0.258 wOBA",
-          "re24": -5.3,
-          "war": -0.06
         }
       ]
     },
@@ -19964,133 +19964,6 @@
       ]
     },
     {
-      "player_id": 600898,
-      "nombre": "Jecksson Flores",
-      "rol": "Bateador",
-      "pos": "LF",
-      "equipos": [
-        "Lara"
-      ],
-      "temporadas": 11,
-      "desde": 2015,
-      "hasta": 2026,
-      "pa": 1104,
-      "hr": 14,
-      "sb": 31,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 1.45,
-      "fwar": 0.0,
-      "war": 1.45,
-      "re24": -14.9,
-      "mejor_temp": {
-        "season": 2021,
-        "war": 0.64
-      },
-      "detalle": [
-        {
-          "season": 2026,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "25 PA",
-          "woba_fip": "0.294 wOBA",
-          "re24": -1.2,
-          "war": -0.12
-        },
-        {
-          "season": 2025,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "88 PA",
-          "woba_fip": "0.305 wOBA",
-          "re24": -5.0,
-          "war": -0.01
-        },
-        {
-          "season": 2024,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "131 PA",
-          "woba_fip": "0.281 wOBA",
-          "re24": -4.6,
-          "war": -0.4
-        },
-        {
-          "season": 2023,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "203 PA",
-          "woba_fip": "0.363 wOBA",
-          "re24": 5.4,
-          "war": 0.5
-        },
-        {
-          "season": 2022,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "164 PA",
-          "woba_fip": "0.328 wOBA",
-          "re24": 0.8,
-          "war": 0.14
-        },
-        {
-          "season": 2021,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "130 PA",
-          "woba_fip": "0.412 wOBA",
-          "re24": 2.8,
-          "war": 0.64
-        },
-        {
-          "season": 2020,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "119 PA",
-          "woba_fip": "0.351 wOBA",
-          "re24": -4.0,
-          "war": 0.27
-        },
-        {
-          "season": 2018,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "147 PA",
-          "woba_fip": "0.328 wOBA",
-          "re24": -8.3,
-          "war": 0.18
-        },
-        {
-          "season": 2017,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "94 PA",
-          "woba_fip": "0.339 wOBA",
-          "re24": -0.7,
-          "war": 0.34
-        },
-        {
-          "season": 2016,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "1 PA",
-          "woba_fip": "0.768 wOBA",
-          "re24": 0.1,
-          "war": -0.0
-        },
-        {
-          "season": 2015,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "2 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -0.3,
-          "war": -0.09
-        }
-      ]
-    },
-    {
       "player_id": 546318,
       "nombre": "Odúbel Herrera",
       "rol": "Bateador",
@@ -20232,6 +20105,61 @@
       ]
     },
     {
+      "player_id": 136460,
+      "nombre": "Álex González",
+      "rol": "Bateador",
+      "pos": "3B",
+      "equipos": [
+        "Leones"
+      ],
+      "temporadas": 3,
+      "desde": 2015,
+      "hasta": 2018,
+      "pa": 160,
+      "hr": 7,
+      "sb": 1,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 1.42,
+      "fwar": 0.0,
+      "war": 1.42,
+      "re24": 8.1,
+      "mejor_temp": {
+        "season": 2015,
+        "war": 1.53
+      },
+      "detalle": [
+        {
+          "season": 2018,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "6 PA",
+          "woba_fip": "0.291 wOBA",
+          "re24": -0.2,
+          "war": 0.01
+        },
+        {
+          "season": 2016,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "26 PA",
+          "woba_fip": "0.261 wOBA",
+          "re24": -0.3,
+          "war": -0.12
+        },
+        {
+          "season": 2015,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "128 PA",
+          "woba_fip": "0.431 wOBA",
+          "re24": 8.6,
+          "war": 1.53
+        }
+      ]
+    },
+    {
       "player_id": 346795,
       "nombre": "Endy Chavez",
       "rol": "Bateador",
@@ -20348,61 +20276,6 @@
           "woba_fip": "4.87 FIP",
           "re24": 7.7,
           "war": 0.35
-        }
-      ]
-    },
-    {
-      "player_id": 136460,
-      "nombre": "Álex González",
-      "rol": "Bateador",
-      "pos": "3B",
-      "equipos": [
-        "Leones"
-      ],
-      "temporadas": 3,
-      "desde": 2015,
-      "hasta": 2018,
-      "pa": 160,
-      "hr": 7,
-      "sb": 1,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 1.4,
-      "fwar": 0.0,
-      "war": 1.4,
-      "re24": 8.1,
-      "mejor_temp": {
-        "season": 2015,
-        "war": 1.53
-      },
-      "detalle": [
-        {
-          "season": 2018,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "6 PA",
-          "woba_fip": "0.291 wOBA",
-          "re24": -0.2,
-          "war": -0.01
-        },
-        {
-          "season": 2016,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "26 PA",
-          "woba_fip": "0.261 wOBA",
-          "re24": -0.3,
-          "war": -0.12
-        },
-        {
-          "season": 2015,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "128 PA",
-          "woba_fip": "0.431 wOBA",
-          "re24": 8.6,
-          "war": 1.53
         }
       ]
     },
@@ -20906,6 +20779,135 @@
       ]
     },
     {
+      "player_id": 606216,
+      "nombre": "Yonathan Mendoza",
+      "rol": "Bateador",
+      "pos": "RF",
+      "equipos": [
+        "Caribes",
+        "Lara",
+        "Tigres"
+      ],
+      "temporadas": 11,
+      "desde": 2015,
+      "hasta": 2025,
+      "pa": 939,
+      "hr": 5,
+      "sb": 10,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 1.36,
+      "fwar": 0.0,
+      "war": 1.36,
+      "re24": -16.2,
+      "mejor_temp": {
+        "season": 2019,
+        "war": 0.71
+      },
+      "detalle": [
+        {
+          "season": 2025,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "30 PA",
+          "woba_fip": "0.296 wOBA",
+          "re24": 3.0,
+          "war": -0.03
+        },
+        {
+          "season": 2024,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "148 PA",
+          "woba_fip": "0.328 wOBA",
+          "re24": -2.6,
+          "war": -0.0
+        },
+        {
+          "season": 2023,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "144 PA",
+          "woba_fip": "0.374 wOBA",
+          "re24": 2.8,
+          "war": 0.54
+        },
+        {
+          "season": 2022,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "158 PA",
+          "woba_fip": "0.366 wOBA",
+          "re24": -11.1,
+          "war": 0.58
+        },
+        {
+          "season": 2021,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "23 PA",
+          "woba_fip": "0.225 wOBA",
+          "re24": -1.6,
+          "war": -0.15
+        },
+        {
+          "season": 2020,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "115 PA",
+          "woba_fip": "0.382 wOBA",
+          "re24": 3.3,
+          "war": 0.32
+        },
+        {
+          "season": 2019,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "147 PA",
+          "woba_fip": "0.361 wOBA",
+          "re24": 3.6,
+          "war": 0.71
+        },
+        {
+          "season": 2018,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "131 PA",
+          "woba_fip": "0.280 wOBA",
+          "re24": -8.8,
+          "war": -0.37
+        },
+        {
+          "season": 2017,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "27 PA",
+          "woba_fip": "0.161 wOBA",
+          "re24": -3.9,
+          "war": -0.26
+        },
+        {
+          "season": 2016,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "13 PA",
+          "woba_fip": "0.363 wOBA",
+          "re24": -0.2,
+          "war": 0.09
+        },
+        {
+          "season": 2015,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "3 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -0.9,
+          "war": -0.07
+        }
+      ]
+    },
+    {
       "player_id": 571825,
       "nombre": "James Jones",
       "rol": "Bateador",
@@ -21025,135 +21027,6 @@
       ]
     },
     {
-      "player_id": 606216,
-      "nombre": "Yonathan Mendoza",
-      "rol": "Bateador",
-      "pos": "RF",
-      "equipos": [
-        "Caribes",
-        "Lara",
-        "Tigres"
-      ],
-      "temporadas": 11,
-      "desde": 2015,
-      "hasta": 2025,
-      "pa": 939,
-      "hr": 5,
-      "sb": 10,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 1.35,
-      "fwar": 0.0,
-      "war": 1.35,
-      "re24": -16.2,
-      "mejor_temp": {
-        "season": 2019,
-        "war": 0.71
-      },
-      "detalle": [
-        {
-          "season": 2025,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "30 PA",
-          "woba_fip": "0.296 wOBA",
-          "re24": 3.0,
-          "war": -0.03
-        },
-        {
-          "season": 2024,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "148 PA",
-          "woba_fip": "0.328 wOBA",
-          "re24": -2.6,
-          "war": -0.0
-        },
-        {
-          "season": 2023,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "144 PA",
-          "woba_fip": "0.374 wOBA",
-          "re24": 2.8,
-          "war": 0.54
-        },
-        {
-          "season": 2022,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "158 PA",
-          "woba_fip": "0.366 wOBA",
-          "re24": -11.1,
-          "war": 0.58
-        },
-        {
-          "season": 2021,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "23 PA",
-          "woba_fip": "0.225 wOBA",
-          "re24": -1.6,
-          "war": -0.16
-        },
-        {
-          "season": 2020,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "115 PA",
-          "woba_fip": "0.382 wOBA",
-          "re24": 3.3,
-          "war": 0.32
-        },
-        {
-          "season": 2019,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "147 PA",
-          "woba_fip": "0.361 wOBA",
-          "re24": 3.6,
-          "war": 0.71
-        },
-        {
-          "season": 2018,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "131 PA",
-          "woba_fip": "0.280 wOBA",
-          "re24": -8.8,
-          "war": -0.37
-        },
-        {
-          "season": 2017,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "27 PA",
-          "woba_fip": "0.161 wOBA",
-          "re24": -3.9,
-          "war": -0.26
-        },
-        {
-          "season": 2016,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "13 PA",
-          "woba_fip": "0.363 wOBA",
-          "re24": -0.2,
-          "war": 0.09
-        },
-        {
-          "season": 2015,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "3 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -0.9,
-          "war": -0.07
-        }
-      ]
-    },
-    {
       "player_id": 677644,
       "nombre": "Brayan Perez",
       "rol": "Lanzador",
@@ -21232,6 +21105,133 @@
           "woba_fip": "5.11 FIP",
           "re24": 1.1,
           "war": 0.02
+        }
+      ]
+    },
+    {
+      "player_id": 600898,
+      "nombre": "Jecksson Flores",
+      "rol": "Bateador",
+      "pos": "LF",
+      "equipos": [
+        "Lara"
+      ],
+      "temporadas": 11,
+      "desde": 2015,
+      "hasta": 2026,
+      "pa": 1104,
+      "hr": 14,
+      "sb": 31,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 1.34,
+      "fwar": 0.0,
+      "war": 1.34,
+      "re24": -14.9,
+      "mejor_temp": {
+        "season": 2021,
+        "war": 0.64
+      },
+      "detalle": [
+        {
+          "season": 2026,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "25 PA",
+          "woba_fip": "0.294 wOBA",
+          "re24": -1.2,
+          "war": -0.12
+        },
+        {
+          "season": 2025,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "88 PA",
+          "woba_fip": "0.305 wOBA",
+          "re24": -5.0,
+          "war": -0.12
+        },
+        {
+          "season": 2024,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "131 PA",
+          "woba_fip": "0.281 wOBA",
+          "re24": -4.6,
+          "war": -0.4
+        },
+        {
+          "season": 2023,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "203 PA",
+          "woba_fip": "0.363 wOBA",
+          "re24": 5.4,
+          "war": 0.5
+        },
+        {
+          "season": 2022,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "164 PA",
+          "woba_fip": "0.328 wOBA",
+          "re24": 0.8,
+          "war": 0.14
+        },
+        {
+          "season": 2021,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "130 PA",
+          "woba_fip": "0.412 wOBA",
+          "re24": 2.8,
+          "war": 0.64
+        },
+        {
+          "season": 2020,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "119 PA",
+          "woba_fip": "0.351 wOBA",
+          "re24": -4.0,
+          "war": 0.27
+        },
+        {
+          "season": 2018,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "147 PA",
+          "woba_fip": "0.328 wOBA",
+          "re24": -8.3,
+          "war": 0.18
+        },
+        {
+          "season": 2017,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "94 PA",
+          "woba_fip": "0.339 wOBA",
+          "re24": -0.7,
+          "war": 0.34
+        },
+        {
+          "season": 2016,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "1 PA",
+          "woba_fip": "0.768 wOBA",
+          "re24": 0.1,
+          "war": -0.0
+        },
+        {
+          "season": 2015,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "2 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -0.3,
+          "war": -0.09
         }
       ]
     },
@@ -27376,6 +27376,61 @@
       ]
     },
     {
+      "player_id": 672515,
+      "nombre": "Gabriel Moreno",
+      "rol": "Bateador",
+      "pos": "C",
+      "equipos": [
+        "Lara"
+      ],
+      "temporadas": 3,
+      "desde": 2020,
+      "hasta": 2025,
+      "pa": 152,
+      "hr": 2,
+      "sb": 3,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.98,
+      "fwar": 0.0,
+      "war": 0.98,
+      "re24": 8.3,
+      "mejor_temp": {
+        "season": 2020,
+        "war": 0.87
+      },
+      "detalle": [
+        {
+          "season": 2025,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "9 PA",
+          "woba_fip": "0.206 wOBA",
+          "re24": -0.0,
+          "war": -0.06
+        },
+        {
+          "season": 2021,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "73 PA",
+          "woba_fip": "0.369 wOBA",
+          "re24": 2.2,
+          "war": 0.17
+        },
+        {
+          "season": 2020,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "70 PA",
+          "woba_fip": "0.460 wOBA",
+          "re24": 6.2,
+          "war": 0.87
+        }
+      ]
+    },
+    {
       "player_id": 456061,
       "nombre": "Kelvin De La Cruz",
       "rol": "Lanzador",
@@ -28213,61 +28268,6 @@
           "woba_fip": "8.06 FIP",
           "re24": -0.3,
           "war": -0.07
-        }
-      ]
-    },
-    {
-      "player_id": 672515,
-      "nombre": "Gabriel Moreno",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Lara"
-      ],
-      "temporadas": 3,
-      "desde": 2020,
-      "hasta": 2025,
-      "pa": 152,
-      "hr": 2,
-      "sb": 3,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.96,
-      "fwar": 0.0,
-      "war": 0.96,
-      "re24": 8.3,
-      "mejor_temp": {
-        "season": 2020,
-        "war": 0.87
-      },
-      "detalle": [
-        {
-          "season": 2025,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "9 PA",
-          "woba_fip": "0.206 wOBA",
-          "re24": -0.0,
-          "war": -0.08
-        },
-        {
-          "season": 2021,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "73 PA",
-          "woba_fip": "0.369 wOBA",
-          "re24": 2.2,
-          "war": 0.17
-        },
-        {
-          "season": 2020,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "70 PA",
-          "woba_fip": "0.460 wOBA",
-          "re24": 6.2,
-          "war": 0.87
         }
       ]
     },
@@ -30052,6 +30052,52 @@
       ]
     },
     {
+      "player_id": 660838,
+      "nombre": "Imeldo Diaz",
+      "rol": "Bateador",
+      "pos": "SS",
+      "equipos": [
+        "Bravos"
+      ],
+      "temporadas": 2,
+      "desde": 2017,
+      "hasta": 2018,
+      "pa": 237,
+      "hr": 1,
+      "sb": 1,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.84,
+      "fwar": 0.0,
+      "war": 0.84,
+      "re24": -4.3,
+      "mejor_temp": {
+        "season": 2017,
+        "war": 0.44
+      },
+      "detalle": [
+        {
+          "season": 2018,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "152 PA",
+          "woba_fip": "0.310 wOBA",
+          "re24": -4.3,
+          "war": 0.4
+        },
+        {
+          "season": 2017,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "85 PA",
+          "woba_fip": "0.363 wOBA",
+          "re24": 0.0,
+          "war": 0.44
+        }
+      ]
+    },
+    {
       "player_id": 468408,
       "nombre": "Jesus Yepez",
       "rol": "Lanzador",
@@ -31512,52 +31558,6 @@
       ]
     },
     {
-      "player_id": 660838,
-      "nombre": "Imeldo Diaz",
-      "rol": "Bateador",
-      "pos": "SS",
-      "equipos": [
-        "Bravos"
-      ],
-      "temporadas": 2,
-      "desde": 2017,
-      "hasta": 2018,
-      "pa": 237,
-      "hr": 1,
-      "sb": 1,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.78,
-      "fwar": 0.0,
-      "war": 0.78,
-      "re24": -4.3,
-      "mejor_temp": {
-        "season": 2018,
-        "war": 0.4
-      },
-      "detalle": [
-        {
-          "season": 2018,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "152 PA",
-          "woba_fip": "0.310 wOBA",
-          "re24": -4.3,
-          "war": 0.4
-        },
-        {
-          "season": 2017,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "85 PA",
-          "woba_fip": "0.363 wOBA",
-          "re24": 0.0,
-          "war": 0.38
-        }
-      ]
-    },
-    {
       "player_id": 642508,
       "nombre": "Jesus Zambrano",
       "rol": "Lanzador",
@@ -32872,70 +32872,6 @@
       ]
     },
     {
-      "player_id": 570720,
-      "nombre": "Jackson Valera",
-      "rol": "Bateador",
-      "pos": "1B",
-      "equipos": [
-        "Magallanes"
-      ],
-      "temporadas": 4,
-      "desde": 2015,
-      "hasta": 2021,
-      "pa": 131,
-      "hr": 3,
-      "sb": 1,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.73,
-      "fwar": 0.0,
-      "war": 0.73,
-      "re24": 8.0,
-      "mejor_temp": {
-        "season": 2019,
-        "war": 0.28
-      },
-      "detalle": [
-        {
-          "season": 2021,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "11 PA",
-          "woba_fip": "0.468 wOBA",
-          "re24": 1.8,
-          "war": 0.11
-        },
-        {
-          "season": 2020,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "50 PA",
-          "woba_fip": "0.419 wOBA",
-          "re24": 3.2,
-          "war": 0.28
-        },
-        {
-          "season": 2019,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "63 PA",
-          "woba_fip": "0.402 wOBA",
-          "re24": 2.6,
-          "war": 0.28
-        },
-        {
-          "season": 2015,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "7 PA",
-          "woba_fip": "0.380 wOBA",
-          "re24": 0.4,
-          "war": 0.06
-        }
-      ]
-    },
-    {
       "player_id": 547982,
       "nombre": "Leonys Martin",
       "rol": "Bateador",
@@ -34127,6 +34063,70 @@
           "woba_fip": "0.388 wOBA",
           "re24": 0.3,
           "war": 0.69
+        }
+      ]
+    },
+    {
+      "player_id": 570720,
+      "nombre": "Jackson Valera",
+      "rol": "Bateador",
+      "pos": "DH",
+      "equipos": [
+        "Magallanes"
+      ],
+      "temporadas": 4,
+      "desde": 2015,
+      "hasta": 2021,
+      "pa": 131,
+      "hr": 3,
+      "sb": 1,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.69,
+      "fwar": 0.0,
+      "war": 0.69,
+      "re24": 8.0,
+      "mejor_temp": {
+        "season": 2020,
+        "war": 0.28
+      },
+      "detalle": [
+        {
+          "season": 2021,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "11 PA",
+          "woba_fip": "0.468 wOBA",
+          "re24": 1.8,
+          "war": 0.11
+        },
+        {
+          "season": 2020,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "50 PA",
+          "woba_fip": "0.419 wOBA",
+          "re24": 3.2,
+          "war": 0.28
+        },
+        {
+          "season": 2019,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "63 PA",
+          "woba_fip": "0.402 wOBA",
+          "re24": 2.6,
+          "war": 0.24
+        },
+        {
+          "season": 2015,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "7 PA",
+          "woba_fip": "0.380 wOBA",
+          "re24": 0.4,
+          "war": 0.06
         }
       ]
     },
@@ -36502,6 +36502,90 @@
       ]
     },
     {
+      "player_id": 593993,
+      "nombre": "José Briceño",
+      "rol": "Bateador",
+      "pos": "C",
+      "equipos": [
+        "Magallanes",
+        "Tiburones",
+        "Zulia"
+      ],
+      "temporadas": 6,
+      "desde": 2015,
+      "hasta": 2023,
+      "pa": 504,
+      "hr": 12,
+      "sb": 4,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.61,
+      "fwar": 0.0,
+      "war": 0.61,
+      "re24": -16.7,
+      "mejor_temp": {
+        "season": 2020,
+        "war": 1.19
+      },
+      "detalle": [
+        {
+          "season": 2023,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "84 PA",
+          "woba_fip": "0.266 wOBA",
+          "re24": -7.0,
+          "war": -0.3
+        },
+        {
+          "season": 2022,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "43 PA",
+          "woba_fip": "0.242 wOBA",
+          "re24": -4.8,
+          "war": -0.22
+        },
+        {
+          "season": 2021,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "196 PA",
+          "woba_fip": "0.319 wOBA",
+          "re24": -2.4,
+          "war": 0.68
+        },
+        {
+          "season": 2020,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "134 PA",
+          "woba_fip": "0.416 wOBA",
+          "re24": 5.5,
+          "war": 1.19
+        },
+        {
+          "season": 2017,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "32 PA",
+          "woba_fip": "0.139 wOBA",
+          "re24": -5.1,
+          "war": -0.51
+        },
+        {
+          "season": 2015,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "15 PA",
+          "woba_fip": "0.178 wOBA",
+          "re24": -3.0,
+          "war": -0.23
+        }
+      ]
+    },
+    {
       "player_id": 541608,
       "nombre": "Ramón Cabrera",
       "rol": "Bateador",
@@ -36980,90 +37064,6 @@
           "woba_fip": "5.44 FIP",
           "re24": 0.0,
           "war": 0.59
-        }
-      ]
-    },
-    {
-      "player_id": 593993,
-      "nombre": "José Briceño",
-      "rol": "Bateador",
-      "pos": "C",
-      "equipos": [
-        "Magallanes",
-        "Tiburones",
-        "Zulia"
-      ],
-      "temporadas": 6,
-      "desde": 2015,
-      "hasta": 2023,
-      "pa": 504,
-      "hr": 12,
-      "sb": 4,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.59,
-      "fwar": 0.0,
-      "war": 0.59,
-      "re24": -16.7,
-      "mejor_temp": {
-        "season": 2020,
-        "war": 1.19
-      },
-      "detalle": [
-        {
-          "season": 2023,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "84 PA",
-          "woba_fip": "0.266 wOBA",
-          "re24": -7.0,
-          "war": -0.3
-        },
-        {
-          "season": 2022,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "43 PA",
-          "woba_fip": "0.242 wOBA",
-          "re24": -4.8,
-          "war": -0.24
-        },
-        {
-          "season": 2021,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "196 PA",
-          "woba_fip": "0.319 wOBA",
-          "re24": -2.4,
-          "war": 0.68
-        },
-        {
-          "season": 2020,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "134 PA",
-          "woba_fip": "0.416 wOBA",
-          "re24": 5.5,
-          "war": 1.19
-        },
-        {
-          "season": 2017,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "32 PA",
-          "woba_fip": "0.139 wOBA",
-          "re24": -5.1,
-          "war": -0.51
-        },
-        {
-          "season": 2015,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "15 PA",
-          "woba_fip": "0.178 wOBA",
-          "re24": -3.0,
-          "war": -0.23
         }
       ]
     },
@@ -41494,7 +41494,7 @@
       "player_id": 593800,
       "nombre": "Gioskar Amaya",
       "rol": "Bateador",
-      "pos": "2B",
+      "pos": "3B",
       "equipos": [
         "Magallanes",
         "Tigres"
@@ -46441,61 +46441,6 @@
       ]
     },
     {
-      "player_id": 694196,
-      "nombre": "Diego Velasquez",
-      "rol": "Bateador",
-      "pos": "SS",
-      "equipos": [
-        "Magallanes"
-      ],
-      "temporadas": 3,
-      "desde": 2023,
-      "hasta": 2026,
-      "pa": 136,
-      "hr": 0,
-      "sb": 2,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.35,
-      "fwar": 0.0,
-      "war": 0.35,
-      "re24": 1.7,
-      "mejor_temp": {
-        "season": 2025,
-        "war": 0.28
-      },
-      "detalle": [
-        {
-          "season": 2026,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "40 PA",
-          "woba_fip": "0.321 wOBA",
-          "re24": -0.7,
-          "war": 0.01
-        },
-        {
-          "season": 2025,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "48 PA",
-          "woba_fip": "0.387 wOBA",
-          "re24": 1.1,
-          "war": 0.28
-        },
-        {
-          "season": 2023,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "48 PA",
-          "woba_fip": "0.342 wOBA",
-          "re24": 1.3,
-          "war": 0.06
-        }
-      ]
-    },
-    {
       "player_id": 660825,
       "nombre": "Eduard Bazardo",
       "rol": "Lanzador",
@@ -48241,6 +48186,61 @@
       ]
     },
     {
+      "player_id": 694196,
+      "nombre": "Diego Velasquez",
+      "rol": "Bateador",
+      "pos": "2B",
+      "equipos": [
+        "Magallanes"
+      ],
+      "temporadas": 3,
+      "desde": 2023,
+      "hasta": 2026,
+      "pa": 136,
+      "hr": 0,
+      "sb": 2,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.32,
+      "fwar": 0.0,
+      "war": 0.32,
+      "re24": 1.7,
+      "mejor_temp": {
+        "season": 2025,
+        "war": 0.25
+      },
+      "detalle": [
+        {
+          "season": 2026,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "40 PA",
+          "woba_fip": "0.321 wOBA",
+          "re24": -0.7,
+          "war": 0.01
+        },
+        {
+          "season": 2025,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "48 PA",
+          "woba_fip": "0.387 wOBA",
+          "re24": 1.1,
+          "war": 0.25
+        },
+        {
+          "season": 2023,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "48 PA",
+          "woba_fip": "0.342 wOBA",
+          "re24": 1.3,
+          "war": 0.06
+        }
+      ]
+    },
+    {
       "player_id": 608650,
       "nombre": "Dietrich Enns",
       "rol": "Lanzador",
@@ -49677,6 +49677,80 @@
       ]
     },
     {
+      "player_id": 666777,
+      "nombre": "Alfredo Angarita",
+      "rol": "Bateador",
+      "pos": "2B",
+      "equipos": [
+        "Bravos",
+        "Tigres"
+      ],
+      "temporadas": 5,
+      "desde": 2017,
+      "hasta": 2021,
+      "pa": 271,
+      "hr": 0,
+      "sb": 6,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.28,
+      "fwar": 0.0,
+      "war": 0.28,
+      "re24": -8.4,
+      "mejor_temp": {
+        "season": 2017,
+        "war": 0.51
+      },
+      "detalle": [
+        {
+          "season": 2021,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "6 PA",
+          "woba_fip": "0.215 wOBA",
+          "re24": -1.5,
+          "war": -0.07
+        },
+        {
+          "season": 2020,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "16 PA",
+          "woba_fip": "0.335 wOBA",
+          "re24": -1.6,
+          "war": -0.04
+        },
+        {
+          "season": 2019,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "136 PA",
+          "woba_fip": "0.312 wOBA",
+          "re24": -2.1,
+          "war": -0.07
+        },
+        {
+          "season": 2018,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "5 PA",
+          "woba_fip": "0.160 wOBA",
+          "re24": -0.8,
+          "war": -0.05
+        },
+        {
+          "season": 2017,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "108 PA",
+          "woba_fip": "0.363 wOBA",
+          "re24": -2.4,
+          "war": 0.51
+        }
+      ]
+    },
+    {
       "player_id": 831190,
       "nombre": "Angelo Cabral",
       "rol": "Lanzador",
@@ -50665,80 +50739,6 @@
           "woba_fip": "5.23 FIP",
           "re24": 2.9,
           "war": 0.27
-        }
-      ]
-    },
-    {
-      "player_id": 666777,
-      "nombre": "Alfredo Angarita",
-      "rol": "Bateador",
-      "pos": "2B",
-      "equipos": [
-        "Bravos",
-        "Tigres"
-      ],
-      "temporadas": 5,
-      "desde": 2017,
-      "hasta": 2021,
-      "pa": 271,
-      "hr": 0,
-      "sb": 6,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.26,
-      "fwar": 0.0,
-      "war": 0.26,
-      "re24": -8.4,
-      "mejor_temp": {
-        "season": 2017,
-        "war": 0.51
-      },
-      "detalle": [
-        {
-          "season": 2021,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "6 PA",
-          "woba_fip": "0.215 wOBA",
-          "re24": -1.5,
-          "war": -0.09
-        },
-        {
-          "season": 2020,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "16 PA",
-          "woba_fip": "0.335 wOBA",
-          "re24": -1.6,
-          "war": -0.04
-        },
-        {
-          "season": 2019,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "136 PA",
-          "woba_fip": "0.312 wOBA",
-          "re24": -2.1,
-          "war": -0.07
-        },
-        {
-          "season": 2018,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "5 PA",
-          "woba_fip": "0.160 wOBA",
-          "re24": -0.8,
-          "war": -0.05
-        },
-        {
-          "season": 2017,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "108 PA",
-          "woba_fip": "0.363 wOBA",
-          "re24": -2.4,
-          "war": 0.51
         }
       ]
     },
@@ -55278,52 +55278,6 @@
       ]
     },
     {
-      "player_id": 454975,
-      "nombre": "Hernan Iribarren",
-      "rol": "Bateador",
-      "pos": "CF",
-      "equipos": [
-        "Caribes"
-      ],
-      "temporadas": 2,
-      "desde": 2015,
-      "hasta": 2016,
-      "pa": 223,
-      "hr": 1,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.19,
-      "fwar": 0.0,
-      "war": 0.19,
-      "re24": -2.6,
-      "mejor_temp": {
-        "season": 2016,
-        "war": 0.56
-      },
-      "detalle": [
-        {
-          "season": 2016,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "114 PA",
-          "woba_fip": "0.363 wOBA",
-          "re24": 8.3,
-          "war": 0.56
-        },
-        {
-          "season": 2015,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "109 PA",
-          "woba_fip": "0.260 wOBA",
-          "re24": -10.9,
-          "war": -0.37
-        }
-      ]
-    },
-    {
       "player_id": 660801,
       "nombre": "Jasier Herrera",
       "rol": "Lanzador",
@@ -57709,6 +57663,61 @@
       ]
     },
     {
+      "player_id": 650658,
+      "nombre": "Keinner Piña",
+      "rol": "Bateador",
+      "pos": "C",
+      "equipos": [
+        "Lara"
+      ],
+      "temporadas": 3,
+      "desde": 2023,
+      "hasta": 2025,
+      "pa": 6,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.16,
+      "fwar": 0.0,
+      "war": 0.16,
+      "re24": 2.0,
+      "mejor_temp": {
+        "season": 2024,
+        "war": 0.16
+      },
+      "detalle": [
+        {
+          "season": 2025,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "1 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -0.1,
+          "war": -0.03
+        },
+        {
+          "season": 2024,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "3 PA",
+          "woba_fip": "0.984 wOBA",
+          "re24": 1.8,
+          "war": 0.16
+        },
+        {
+          "season": 2023,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "2 PA",
+          "woba_fip": "0.472 wOBA",
+          "re24": 0.3,
+          "war": 0.03
+        }
+      ]
+    },
+    {
       "player_id": 578568,
       "nombre": "Lino Martinez",
       "rol": "Lanzador",
@@ -58597,6 +58606,43 @@
       ]
     },
     {
+      "player_id": 698935,
+      "nombre": "Yasmil Bucce",
+      "rol": "Bateador",
+      "pos": "C",
+      "equipos": [
+        "Zulia"
+      ],
+      "temporadas": 1,
+      "desde": 2026,
+      "hasta": 2026,
+      "pa": 39,
+      "hr": 2,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.15,
+      "fwar": 0.0,
+      "war": 0.15,
+      "re24": -3.8,
+      "mejor_temp": {
+        "season": 2026,
+        "war": 0.15
+      },
+      "detalle": [
+        {
+          "season": 2026,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "39 PA",
+          "woba_fip": "0.336 wOBA",
+          "re24": -3.8,
+          "war": 0.15
+        }
+      ]
+    },
+    {
       "player_id": 501564,
       "nombre": "Alexis Lara",
       "rol": "Lanzador",
@@ -58843,61 +58889,6 @@
           "woba_fip": "5.54 FIP",
           "re24": -1.3,
           "war": 0.14
-        }
-      ]
-    },
-    {
-      "player_id": 650658,
-      "nombre": "Keinner Piña",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Lara"
-      ],
-      "temporadas": 3,
-      "desde": 2023,
-      "hasta": 2025,
-      "pa": 6,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.14,
-      "fwar": 0.0,
-      "war": 0.14,
-      "re24": 2.0,
-      "mejor_temp": {
-        "season": 2024,
-        "war": 0.15
-      },
-      "detalle": [
-        {
-          "season": 2025,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "1 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -0.1,
-          "war": -0.03
-        },
-        {
-          "season": 2024,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "3 PA",
-          "woba_fip": "0.984 wOBA",
-          "re24": 1.8,
-          "war": 0.15
-        },
-        {
-          "season": 2023,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "2 PA",
-          "woba_fip": "0.472 wOBA",
-          "re24": 0.3,
-          "war": 0.02
         }
       ]
     },
@@ -59453,7 +59444,7 @@
       "player_id": 645259,
       "nombre": "Carlos Talavera",
       "rol": "Bateador",
-      "pos": "LF",
+      "pos": "RF",
       "equipos": [
         "Tigres"
       ],
@@ -62810,6 +62801,61 @@
       ]
     },
     {
+      "player_id": 684081,
+      "nombre": "Erick Brito",
+      "rol": "Bateador",
+      "pos": "2B",
+      "equipos": [
+        "Leones"
+      ],
+      "temporadas": 3,
+      "desde": 2023,
+      "hasta": 2025,
+      "pa": 28,
+      "hr": 0,
+      "sb": 2,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.09,
+      "fwar": 0.0,
+      "war": 0.09,
+      "re24": -1.4,
+      "mejor_temp": {
+        "season": 2023,
+        "war": 0.08
+      },
+      "detalle": [
+        {
+          "season": 2025,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "8 PA",
+          "woba_fip": "0.191 wOBA",
+          "re24": -2.0,
+          "war": -0.07
+        },
+        {
+          "season": 2024,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "11 PA",
+          "woba_fip": "0.452 wOBA",
+          "re24": 2.2,
+          "war": 0.08
+        },
+        {
+          "season": 2023,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "9 PA",
+          "woba_fip": "0.420 wOBA",
+          "re24": -1.6,
+          "war": 0.08
+        }
+      ]
+    },
+    {
       "player_id": 676600,
       "nombre": "Ethan Lindow",
       "rol": "Lanzador",
@@ -63760,61 +63806,6 @@
           "woba_fip": "7.03 FIP",
           "re24": -0.9,
           "war": 0.08
-        }
-      ]
-    },
-    {
-      "player_id": 684081,
-      "nombre": "Erick Brito",
-      "rol": "Bateador",
-      "pos": "2B",
-      "equipos": [
-        "Leones"
-      ],
-      "temporadas": 3,
-      "desde": 2023,
-      "hasta": 2025,
-      "pa": 28,
-      "hr": 0,
-      "sb": 2,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.08,
-      "fwar": 0.0,
-      "war": 0.08,
-      "re24": -1.4,
-      "mejor_temp": {
-        "season": 2024,
-        "war": 0.08
-      },
-      "detalle": [
-        {
-          "season": 2025,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "8 PA",
-          "woba_fip": "0.191 wOBA",
-          "re24": -2.0,
-          "war": -0.07
-        },
-        {
-          "season": 2024,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "11 PA",
-          "woba_fip": "0.452 wOBA",
-          "re24": 2.2,
-          "war": 0.08
-        },
-        {
-          "season": 2023,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "9 PA",
-          "woba_fip": "0.420 wOBA",
-          "re24": -1.6,
-          "war": 0.07
         }
       ]
     },
@@ -65570,7 +65561,7 @@
       "player_id": 489186,
       "nombre": "Renny Osuna",
       "rol": "Bateador",
-      "pos": "3B",
+      "pos": "2B",
       "equipos": [
         "Magallanes"
       ],
@@ -69470,6 +69461,43 @@
       ]
     },
     {
+      "player_id": 675526,
+      "nombre": "Brhayan Campos",
+      "rol": "Bateador",
+      "pos": "C",
+      "equipos": [
+        "Lara"
+      ],
+      "temporadas": 1,
+      "desde": 2020,
+      "hasta": 2020,
+      "pa": 2,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.03,
+      "fwar": 0.0,
+      "war": 0.03,
+      "re24": 0.1,
+      "mejor_temp": {
+        "season": 2020,
+        "war": 0.03
+      },
+      "detalle": [
+        {
+          "season": 2020,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "2 PA",
+          "woba_fip": "0.472 wOBA",
+          "re24": 0.1,
+          "war": 0.03
+        }
+      ]
+    },
+    {
       "player_id": 622459,
       "nombre": "Cristian Alvarado",
       "rol": "Lanzador",
@@ -69809,6 +69837,52 @@
           "woba_fip": "6.21 FIP",
           "re24": 1.1,
           "war": -0.02
+        }
+      ]
+    },
+    {
+      "player_id": 454975,
+      "nombre": "Hernan Iribarren",
+      "rol": "Bateador",
+      "pos": "CF",
+      "equipos": [
+        "Caribes"
+      ],
+      "temporadas": 2,
+      "desde": 2015,
+      "hasta": 2016,
+      "pa": 223,
+      "hr": 1,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.03,
+      "fwar": 0.0,
+      "war": 0.03,
+      "re24": -2.6,
+      "mejor_temp": {
+        "season": 2016,
+        "war": 0.56
+      },
+      "detalle": [
+        {
+          "season": 2016,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "114 PA",
+          "woba_fip": "0.363 wOBA",
+          "re24": 8.3,
+          "war": 0.56
+        },
+        {
+          "season": 2015,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "109 PA",
+          "woba_fip": "0.260 wOBA",
+          "re24": -10.9,
+          "war": -0.53
         }
       ]
     },
@@ -70644,6 +70718,92 @@
       ]
     },
     {
+      "player_id": 622758,
+      "nombre": "Angel Aguilar",
+      "rol": "Bateador",
+      "pos": "3B",
+      "equipos": [
+        "Caribes",
+        "Leones",
+        "Tiburones",
+        "Tigres",
+        "Zulia"
+      ],
+      "temporadas": 6,
+      "desde": 2016,
+      "hasta": 2025,
+      "pa": 548,
+      "hr": 10,
+      "sb": 13,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.02,
+      "fwar": 0.0,
+      "war": 0.02,
+      "re24": -19.8,
+      "mejor_temp": {
+        "season": 2018,
+        "war": 0.76
+      },
+      "detalle": [
+        {
+          "season": 2025,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "3 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -0.7,
+          "war": -0.07
+        },
+        {
+          "season": 2024,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "102 PA",
+          "woba_fip": "0.284 wOBA",
+          "re24": -3.4,
+          "war": -0.18
+        },
+        {
+          "season": 2023,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "164 PA",
+          "woba_fip": "0.275 wOBA",
+          "re24": -7.0,
+          "war": -0.43
+        },
+        {
+          "season": 2022,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "149 PA",
+          "woba_fip": "0.363 wOBA",
+          "re24": -3.1,
+          "war": 0.17
+        },
+        {
+          "season": 2018,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "104 PA",
+          "woba_fip": "0.346 wOBA",
+          "re24": 0.1,
+          "war": 0.76
+        },
+        {
+          "season": 2016,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "26 PA",
+          "woba_fip": "0.146 wOBA",
+          "re24": -5.8,
+          "war": -0.23
+        }
+      ]
+    },
+    {
       "player_id": 703871,
       "nombre": "Angel Leon",
       "rol": "Lanzador",
@@ -70676,43 +70836,6 @@
           "vol": "13.2 IP",
           "woba_fip": "6.59 FIP",
           "re24": -0.8,
-          "war": 0.02
-        }
-      ]
-    },
-    {
-      "player_id": 675526,
-      "nombre": "Brhayan Campos",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Lara"
-      ],
-      "temporadas": 1,
-      "desde": 2020,
-      "hasta": 2020,
-      "pa": 2,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.02,
-      "fwar": 0.0,
-      "war": 0.02,
-      "re24": 0.1,
-      "mejor_temp": {
-        "season": 2020,
-        "war": 0.02
-      },
-      "detalle": [
-        {
-          "season": 2020,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "2 PA",
-          "woba_fip": "0.472 wOBA",
-          "re24": 0.1,
           "war": 0.02
         }
       ]
@@ -71832,43 +71955,6 @@
           "vol": "1.0 IP",
           "woba_fip": "3.68 FIP",
           "re24": 0.6,
-          "war": 0.02
-        }
-      ]
-    },
-    {
-      "player_id": 698935,
-      "nombre": "Yasmil Bucce",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Zulia"
-      ],
-      "temporadas": 1,
-      "desde": 2026,
-      "hasta": 2026,
-      "pa": 39,
-      "hr": 2,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.02,
-      "fwar": 0.0,
-      "war": 0.02,
-      "re24": -3.8,
-      "mejor_temp": {
-        "season": 2026,
-        "war": 0.02
-      },
-      "detalle": [
-        {
-          "season": 2026,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "39 PA",
-          "woba_fip": "0.336 wOBA",
-          "re24": -3.8,
           "war": 0.02
         }
       ]
@@ -73723,52 +73809,6 @@
       ]
     },
     {
-      "player_id": 650524,
-      "nombre": "Yolberth Gideon",
-      "rol": "Bateador",
-      "pos": "2B",
-      "equipos": [
-        "Magallanes"
-      ],
-      "temporadas": 2,
-      "desde": 2015,
-      "hasta": 2017,
-      "pa": 9,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": 0.01,
-      "fwar": 0.0,
-      "war": 0.01,
-      "re24": -0.2,
-      "mejor_temp": {
-        "season": 2017,
-        "war": 0.03
-      },
-      "detalle": [
-        {
-          "season": 2017,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "8 PA",
-          "woba_fip": "0.342 wOBA",
-          "re24": -0.0,
-          "war": 0.03
-        },
-        {
-          "season": 2015,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "1 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -0.2,
-          "war": -0.02
-        }
-      ]
-    },
-    {
       "player_id": 692632,
       "nombre": "Yujanyer Herrera",
       "rol": "Lanzador",
@@ -73839,6 +73879,61 @@
           "woba_fip": "7.02 FIP",
           "re24": -0.4,
           "war": 0.0
+        }
+      ]
+    },
+    {
+      "player_id": 683665,
+      "nombre": "Alexander Suarez",
+      "rol": "Bateador",
+      "pos": "LF",
+      "equipos": [
+        "Zulia"
+      ],
+      "temporadas": 3,
+      "desde": 2020,
+      "hasta": 2024,
+      "pa": 13,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": 0.0,
+      "fwar": 0.0,
+      "war": 0.0,
+      "re24": -1.2,
+      "mejor_temp": {
+        "season": 2024,
+        "war": 0.05
+      },
+      "detalle": [
+        {
+          "season": 2024,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "6 PA",
+          "woba_fip": "0.410 wOBA",
+          "re24": 0.3,
+          "war": 0.05
+        },
+        {
+          "season": 2023,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "5 PA",
+          "woba_fip": "0.378 wOBA",
+          "re24": -0.5,
+          "war": -0.0
+        },
+        {
+          "season": 2020,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "2 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -1.0,
+          "war": -0.05
         }
       ]
     },
@@ -74529,7 +74624,7 @@
       "player_id": 553905,
       "nombre": "Ismel Antunez",
       "rol": "Bateador",
-      "pos": "RF",
+      "pos": "CF",
       "equipos": [
         "Zulia"
       ],
@@ -74558,7 +74653,7 @@
           "vol": "3 PA",
           "woba_fip": "0.266 wOBA",
           "re24": 0.2,
-          "war": -0.0
+          "war": 0.0
         }
       ]
     },
@@ -75712,57 +75807,48 @@
       ]
     },
     {
-      "player_id": 683665,
-      "nombre": "Alexander Suarez",
+      "player_id": 650524,
+      "nombre": "Yolberth Gideon",
       "rol": "Bateador",
       "pos": "LF",
       "equipos": [
-        "Zulia"
+        "Magallanes"
       ],
-      "temporadas": 3,
-      "desde": 2020,
-      "hasta": 2024,
-      "pa": 13,
+      "temporadas": 2,
+      "desde": 2015,
+      "hasta": 2017,
+      "pa": 9,
       "hr": 0,
       "sb": 0,
       "ip": "0.0",
       "outs": 0,
       "k": 0,
-      "owar": -0.01,
+      "owar": 0.0,
       "fwar": 0.0,
-      "war": -0.01,
-      "re24": -1.2,
+      "war": 0.0,
+      "re24": -0.2,
       "mejor_temp": {
-        "season": 2024,
-        "war": 0.05
+        "season": 2017,
+        "war": 0.02
       },
       "detalle": [
         {
-          "season": 2024,
-          "equipo": "Zulia",
+          "season": 2017,
+          "equipo": "Magallanes",
           "tipo": "Bateo",
-          "vol": "6 PA",
-          "woba_fip": "0.410 wOBA",
-          "re24": 0.3,
-          "war": 0.05
+          "vol": "8 PA",
+          "woba_fip": "0.342 wOBA",
+          "re24": -0.0,
+          "war": 0.02
         },
         {
-          "season": 2023,
-          "equipo": "Zulia",
+          "season": 2015,
+          "equipo": "Magallanes",
           "tipo": "Bateo",
-          "vol": "5 PA",
-          "woba_fip": "0.378 wOBA",
-          "re24": -0.5,
-          "war": -0.01
-        },
-        {
-          "season": 2020,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "2 PA",
+          "vol": "1 PA",
           "woba_fip": "0.000 wOBA",
-          "re24": -1.0,
-          "war": -0.05
+          "re24": -0.2,
+          "war": -0.02
         }
       ]
     },
@@ -77050,6 +77136,53 @@
           "woba_fip": "0.262 wOBA",
           "re24": -1.4,
           "war": -0.01
+        }
+      ]
+    },
+    {
+      "player_id": 622488,
+      "nombre": "Ricardo Marcano",
+      "rol": "Bateador",
+      "pos": "RF",
+      "equipos": [
+        "Leones",
+        "Magallanes"
+      ],
+      "temporadas": 2,
+      "desde": 2015,
+      "hasta": 2019,
+      "pa": 27,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.01,
+      "fwar": 0.0,
+      "war": -0.01,
+      "re24": -1.5,
+      "mejor_temp": {
+        "season": 2019,
+        "war": 0.02
+      },
+      "detalle": [
+        {
+          "season": 2019,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "26 PA",
+          "woba_fip": "0.331 wOBA",
+          "re24": -1.2,
+          "war": 0.02
+        },
+        {
+          "season": 2015,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "1 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -0.3,
+          "war": -0.03
         }
       ]
     },
@@ -78806,7 +78939,7 @@
       "player_id": 661552,
       "nombre": "Rougned Jose Odor",
       "rol": "Bateador",
-      "pos": "2B",
+      "pos": "SS",
       "equipos": [
         "Zulia"
       ],
@@ -82816,7 +82949,7 @@
       "player_id": 691186,
       "nombre": "Arol Vera",
       "rol": "Bateador",
-      "pos": "3B",
+      "pos": "SS",
       "equipos": [
         "Magallanes"
       ],
@@ -83166,6 +83299,43 @@
       ]
     },
     {
+      "player_id": 593332,
+      "nombre": "Felix Castillo",
+      "rol": "Bateador",
+      "pos": "C",
+      "equipos": [
+        "Zulia"
+      ],
+      "temporadas": 1,
+      "desde": 2015,
+      "hasta": 2015,
+      "pa": 6,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.05,
+      "fwar": 0.0,
+      "war": -0.05,
+      "re24": -0.7,
+      "mejor_temp": {
+        "season": 2015,
+        "war": -0.05
+      },
+      "detalle": [
+        {
+          "season": 2015,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "6 PA",
+          "woba_fip": "0.157 wOBA",
+          "re24": -0.7,
+          "war": -0.05
+        }
+      ]
+    },
+    {
       "player_id": 460648,
       "nombre": "Harvey Garcia",
       "rol": "Lanzador",
@@ -83410,7 +83580,7 @@
       "player_id": 692908,
       "nombre": "Joannes Ochoa",
       "rol": "Bateador",
-      "pos": "LF",
+      "pos": "RF",
       "equipos": [
         "Zulia"
       ],
@@ -84064,53 +84234,6 @@
       ]
     },
     {
-      "player_id": 622488,
-      "nombre": "Ricardo Marcano",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Leones",
-        "Magallanes"
-      ],
-      "temporadas": 2,
-      "desde": 2015,
-      "hasta": 2019,
-      "pa": 27,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.05,
-      "fwar": 0.0,
-      "war": -0.05,
-      "re24": -1.5,
-      "mejor_temp": {
-        "season": 2019,
-        "war": -0.02
-      },
-      "detalle": [
-        {
-          "season": 2019,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "26 PA",
-          "woba_fip": "0.331 wOBA",
-          "re24": -1.2,
-          "war": -0.02
-        },
-        {
-          "season": 2015,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "1 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -0.3,
-          "war": -0.03
-        }
-      ]
-    },
-    {
       "player_id": 805408,
       "nombre": "Rintaro Hirama",
       "rol": "Lanzador",
@@ -84520,7 +84643,7 @@
       "player_id": 542462,
       "nombre": "Gerson Montilla",
       "rol": "Bateador",
-      "pos": "3B",
+      "pos": "2B",
       "equipos": [
         "Bravos"
       ],
@@ -85589,43 +85712,6 @@
       ]
     },
     {
-      "player_id": 593332,
-      "nombre": "Felix Castillo",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Zulia"
-      ],
-      "temporadas": 1,
-      "desde": 2015,
-      "hasta": 2015,
-      "pa": 6,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.07,
-      "fwar": 0.0,
-      "war": -0.07,
-      "re24": -0.7,
-      "mejor_temp": {
-        "season": 2015,
-        "war": -0.07
-      },
-      "detalle": [
-        {
-          "season": 2015,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "6 PA",
-          "woba_fip": "0.157 wOBA",
-          "re24": -0.7,
-          "war": -0.07
-        }
-      ]
-    },
-    {
       "player_id": 543803,
       "nombre": "Giovanni Soto",
       "rol": "Lanzador",
@@ -86176,52 +86262,6 @@
           "woba_fip": "0.205 wOBA",
           "re24": -5.2,
           "war": -0.47
-        }
-      ]
-    },
-    {
-      "player_id": 683481,
-      "nombre": "Nerwilian Cedeño",
-      "rol": "Bateador",
-      "pos": "2B",
-      "equipos": [
-        "Zulia"
-      ],
-      "temporadas": 2,
-      "desde": 2023,
-      "hasta": 2024,
-      "pa": 8,
-      "hr": 0,
-      "sb": 1,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.07,
-      "fwar": 0.0,
-      "war": -0.07,
-      "re24": -1.8,
-      "mejor_temp": {
-        "season": 2023,
-        "war": -0.03
-      },
-      "detalle": [
-        {
-          "season": 2024,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "5 PA",
-          "woba_fip": "0.151 wOBA",
-          "re24": -1.0,
-          "war": -0.04
-        },
-        {
-          "season": 2023,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "3 PA",
-          "woba_fip": "0.315 wOBA",
-          "re24": -0.8,
-          "war": -0.03
         }
       ]
     },
@@ -87202,6 +87242,52 @@
           "woba_fip": "0.305 wOBA",
           "re24": -6.3,
           "war": -0.08
+        }
+      ]
+    },
+    {
+      "player_id": 683481,
+      "nombre": "Nerwilian Cedeño",
+      "rol": "Bateador",
+      "pos": "2B",
+      "equipos": [
+        "Zulia"
+      ],
+      "temporadas": 2,
+      "desde": 2023,
+      "hasta": 2024,
+      "pa": 8,
+      "hr": 0,
+      "sb": 1,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.08,
+      "fwar": 0.0,
+      "war": -0.08,
+      "re24": -1.8,
+      "mejor_temp": {
+        "season": 2023,
+        "war": -0.04
+      },
+      "detalle": [
+        {
+          "season": 2024,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "5 PA",
+          "woba_fip": "0.151 wOBA",
+          "re24": -1.0,
+          "war": -0.04
+        },
+        {
+          "season": 2023,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "3 PA",
+          "woba_fip": "0.315 wOBA",
+          "re24": -0.8,
+          "war": -0.04
         }
       ]
     },
@@ -90714,43 +90800,6 @@
       ]
     },
     {
-      "player_id": 649810,
-      "nombre": "Dariel Gomez",
-      "rol": "Bateador",
-      "pos": "1B",
-      "equipos": [
-        "Tigres"
-      ],
-      "temporadas": 1,
-      "desde": 2023,
-      "hasta": 2023,
-      "pa": 5,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.12,
-      "fwar": 0.0,
-      "war": -0.12,
-      "re24": -2.0,
-      "mejor_temp": {
-        "season": 2023,
-        "war": -0.12
-      },
-      "detalle": [
-        {
-          "season": 2023,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "5 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -2.0,
-          "war": -0.12
-        }
-      ]
-    },
-    {
       "player_id": 658742,
       "nombre": "Diogenes Almengo",
       "rol": "Lanzador",
@@ -91685,6 +91734,43 @@
       ]
     },
     {
+      "player_id": 649810,
+      "nombre": "Dariel Gomez",
+      "rol": "Bateador",
+      "pos": "DH",
+      "equipos": [
+        "Tigres"
+      ],
+      "temporadas": 1,
+      "desde": 2023,
+      "hasta": 2023,
+      "pa": 5,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.13,
+      "fwar": 0.0,
+      "war": -0.13,
+      "re24": -2.0,
+      "mejor_temp": {
+        "season": 2023,
+        "war": -0.13
+      },
+      "detalle": [
+        {
+          "season": 2023,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "5 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -2.0,
+          "war": -0.13
+        }
+      ]
+    },
+    {
       "player_id": 593639,
       "nombre": "Diego Cedeno",
       "rol": "Bateador",
@@ -92155,6 +92241,61 @@
           "woba_fip": "9.99 FIP",
           "re24": -1.3,
           "war": -0.06
+        }
+      ]
+    },
+    {
+      "player_id": 658652,
+      "nombre": "Oscar Campos",
+      "rol": "Bateador",
+      "pos": "C",
+      "equipos": [
+        "Zulia"
+      ],
+      "temporadas": 3,
+      "desde": 2020,
+      "hasta": 2022,
+      "pa": 49,
+      "hr": 2,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.13,
+      "fwar": 0.0,
+      "war": -0.13,
+      "re24": -4.7,
+      "mejor_temp": {
+        "season": 2020,
+        "war": 0.07
+      },
+      "detalle": [
+        {
+          "season": 2022,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "4 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -1.4,
+          "war": -0.08
+        },
+        {
+          "season": 2021,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "25 PA",
+          "woba_fip": "0.211 wOBA",
+          "re24": -2.5,
+          "war": -0.12
+        },
+        {
+          "season": 2020,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "20 PA",
+          "woba_fip": "0.342 wOBA",
+          "re24": -0.8,
+          "war": 0.07
         }
       ]
     },
@@ -94629,61 +94770,6 @@
       ]
     },
     {
-      "player_id": 434682,
-      "nombre": "Luis Hernandez",
-      "rol": "Bateador",
-      "pos": "2B",
-      "equipos": [
-        "Caribes"
-      ],
-      "temporadas": 3,
-      "desde": 2015,
-      "hasta": 2017,
-      "pa": 328,
-      "hr": 2,
-      "sb": 2,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.17,
-      "fwar": 0.0,
-      "war": -0.17,
-      "re24": -28.0,
-      "mejor_temp": {
-        "season": 2016,
-        "war": 0.2
-      },
-      "detalle": [
-        {
-          "season": 2017,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "142 PA",
-          "woba_fip": "0.313 wOBA",
-          "re24": -14.6,
-          "war": 0.06
-        },
-        {
-          "season": 2016,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "134 PA",
-          "woba_fip": "0.302 wOBA",
-          "re24": -6.4,
-          "war": 0.2
-        },
-        {
-          "season": 2015,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "52 PA",
-          "woba_fip": "0.203 wOBA",
-          "re24": -6.9,
-          "war": -0.43
-        }
-      ]
-    },
-    {
       "player_id": 650859,
       "nombre": "Luis Rengifo",
       "rol": "Bateador",
@@ -95988,43 +96074,6 @@
       ]
     },
     {
-      "player_id": 596144,
-      "nombre": "Cheslor Cuthbert",
-      "rol": "Bateador",
-      "pos": "3B",
-      "equipos": [
-        "Tigres"
-      ],
-      "temporadas": 1,
-      "desde": 2023,
-      "hasta": 2023,
-      "pa": 26,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.2,
-      "fwar": 0.0,
-      "war": -0.2,
-      "re24": -4.2,
-      "mejor_temp": {
-        "season": 2023,
-        "war": -0.2
-      },
-      "detalle": [
-        {
-          "season": 2023,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "26 PA",
-          "woba_fip": "0.235 wOBA",
-          "re24": -4.2,
-          "war": -0.2
-        }
-      ]
-    },
-    {
       "player_id": 553981,
       "nombre": "Dail Villanueva",
       "rol": "Lanzador",
@@ -96151,6 +96200,52 @@
           "woba_fip": "8.46 FIP",
           "re24": -1.5,
           "war": -0.01
+        }
+      ]
+    },
+    {
+      "player_id": 673330,
+      "nombre": "Henry Blanco",
+      "rol": "Bateador",
+      "pos": "DH",
+      "equipos": [
+        "Bravos"
+      ],
+      "temporadas": 2,
+      "desde": 2017,
+      "hasta": 2019,
+      "pa": 51,
+      "hr": 1,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.2,
+      "fwar": 0.0,
+      "war": -0.2,
+      "re24": -3.1,
+      "mejor_temp": {
+        "season": 2019,
+        "war": -0.09
+      },
+      "detalle": [
+        {
+          "season": 2019,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "38 PA",
+          "woba_fip": "0.332 wOBA",
+          "re24": -0.6,
+          "war": -0.09
+        },
+        {
+          "season": 2017,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "13 PA",
+          "woba_fip": "0.292 wOBA",
+          "re24": -2.4,
+          "war": -0.11
         }
       ]
     },
@@ -96635,92 +96730,6 @@
       ]
     },
     {
-      "player_id": 622758,
-      "nombre": "Angel Aguilar",
-      "rol": "Bateador",
-      "pos": "3B",
-      "equipos": [
-        "Caribes",
-        "Leones",
-        "Tiburones",
-        "Tigres",
-        "Zulia"
-      ],
-      "temporadas": 6,
-      "desde": 2016,
-      "hasta": 2025,
-      "pa": 548,
-      "hr": 10,
-      "sb": 13,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.21,
-      "fwar": 0.0,
-      "war": -0.21,
-      "re24": -19.8,
-      "mejor_temp": {
-        "season": 2018,
-        "war": 0.53
-      },
-      "detalle": [
-        {
-          "season": 2025,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "3 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -0.7,
-          "war": -0.07
-        },
-        {
-          "season": 2024,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "102 PA",
-          "woba_fip": "0.284 wOBA",
-          "re24": -3.4,
-          "war": -0.18
-        },
-        {
-          "season": 2023,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "164 PA",
-          "woba_fip": "0.275 wOBA",
-          "re24": -7.0,
-          "war": -0.43
-        },
-        {
-          "season": 2022,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "149 PA",
-          "woba_fip": "0.363 wOBA",
-          "re24": -3.1,
-          "war": 0.17
-        },
-        {
-          "season": 2018,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "104 PA",
-          "woba_fip": "0.346 wOBA",
-          "re24": 0.1,
-          "war": 0.53
-        },
-        {
-          "season": 2016,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "26 PA",
-          "woba_fip": "0.146 wOBA",
-          "re24": -5.8,
-          "war": -0.23
-        }
-      ]
-    },
-    {
       "player_id": 656252,
       "nombre": "Bobby Bradley",
       "rol": "Bateador",
@@ -96828,52 +96837,6 @@
           "woba_fip": "18.92 FIP",
           "re24": -6.5,
           "war": -0.21
-        }
-      ]
-    },
-    {
-      "player_id": 673330,
-      "nombre": "Henry Blanco",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Bravos"
-      ],
-      "temporadas": 2,
-      "desde": 2017,
-      "hasta": 2019,
-      "pa": 51,
-      "hr": 1,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.21,
-      "fwar": 0.0,
-      "war": -0.21,
-      "re24": -3.1,
-      "mejor_temp": {
-        "season": 2019,
-        "war": -0.09
-      },
-      "detalle": [
-        {
-          "season": 2019,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "38 PA",
-          "woba_fip": "0.332 wOBA",
-          "re24": -0.6,
-          "war": -0.09
-        },
-        {
-          "season": 2017,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "13 PA",
-          "woba_fip": "0.292 wOBA",
-          "re24": -2.4,
-          "war": -0.12
         }
       ]
     },
@@ -97609,6 +97572,61 @@
       ]
     },
     {
+      "player_id": 434682,
+      "nombre": "Luis Hernandez",
+      "rol": "Bateador",
+      "pos": "2B",
+      "equipos": [
+        "Caribes"
+      ],
+      "temporadas": 3,
+      "desde": 2015,
+      "hasta": 2017,
+      "pa": 328,
+      "hr": 2,
+      "sb": 2,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.22,
+      "fwar": 0.0,
+      "war": -0.22,
+      "re24": -28.0,
+      "mejor_temp": {
+        "season": 2016,
+        "war": 0.11
+      },
+      "detalle": [
+        {
+          "season": 2017,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "142 PA",
+          "woba_fip": "0.313 wOBA",
+          "re24": -14.6,
+          "war": 0.06
+        },
+        {
+          "season": 2016,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "134 PA",
+          "woba_fip": "0.302 wOBA",
+          "re24": -6.4,
+          "war": 0.11
+        },
+        {
+          "season": 2015,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "52 PA",
+          "woba_fip": "0.203 wOBA",
+          "re24": -6.9,
+          "war": -0.39
+        }
+      ]
+    },
+    {
       "player_id": 676733,
       "nombre": "Mason Martin",
       "rol": "Bateador",
@@ -97753,61 +97771,6 @@
           "woba_fip": "10.39 FIP",
           "re24": -2.2,
           "war": -0.22
-        }
-      ]
-    },
-    {
-      "player_id": 658652,
-      "nombre": "Oscar Campos",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Zulia"
-      ],
-      "temporadas": 3,
-      "desde": 2020,
-      "hasta": 2022,
-      "pa": 49,
-      "hr": 2,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.22,
-      "fwar": 0.0,
-      "war": -0.22,
-      "re24": -4.7,
-      "mejor_temp": {
-        "season": 2020,
-        "war": 0.07
-      },
-      "detalle": [
-        {
-          "season": 2022,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "4 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -1.4,
-          "war": -0.08
-        },
-        {
-          "season": 2021,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "25 PA",
-          "woba_fip": "0.211 wOBA",
-          "re24": -2.5,
-          "war": -0.21
-        },
-        {
-          "season": 2020,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "20 PA",
-          "woba_fip": "0.342 wOBA",
-          "re24": -0.8,
-          "war": 0.07
         }
       ]
     },
@@ -98221,52 +98184,6 @@
       ]
     },
     {
-      "player_id": 642696,
-      "nombre": "Carlos Diaz",
-      "rol": "Bateador",
-      "pos": "2B",
-      "equipos": [
-        "Bravos"
-      ],
-      "temporadas": 2,
-      "desde": 2016,
-      "hasta": 2017,
-      "pa": 31,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.24,
-      "fwar": 0.0,
-      "war": -0.24,
-      "re24": -1.5,
-      "mejor_temp": {
-        "season": 2017,
-        "war": -0.07
-      },
-      "detalle": [
-        {
-          "season": 2017,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "25 PA",
-          "woba_fip": "0.251 wOBA",
-          "re24": 0.2,
-          "war": -0.07
-        },
-        {
-          "season": 2016,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "6 PA",
-          "woba_fip": "0.000 wOBA",
-          "re24": -1.6,
-          "war": -0.17
-        }
-      ]
-    },
-    {
       "player_id": 620993,
       "nombre": "Carlos Duran",
       "rol": "Bateador",
@@ -98319,43 +98236,6 @@
           "woba_fip": "0.273 wOBA",
           "re24": -2.3,
           "war": -0.17
-        }
-      ]
-    },
-    {
-      "player_id": 666519,
-      "nombre": "Eddie Hernandez",
-      "rol": "Bateador",
-      "pos": "SS",
-      "equipos": [
-        "Leones"
-      ],
-      "temporadas": 1,
-      "desde": 2018,
-      "hasta": 2018,
-      "pa": 10,
-      "hr": 0,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.24,
-      "fwar": 0.0,
-      "war": -0.24,
-      "re24": -0.5,
-      "mejor_temp": {
-        "season": 2018,
-        "war": -0.24
-      },
-      "detalle": [
-        {
-          "season": 2018,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "10 PA",
-          "woba_fip": "0.080 wOBA",
-          "re24": -0.5,
-          "war": -0.24
         }
       ]
     },
@@ -98677,6 +98557,43 @@
           "vol": "7.0 IP",
           "woba_fip": "11.60 FIP",
           "re24": -7.2,
+          "war": -0.25
+        }
+      ]
+    },
+    {
+      "player_id": 596144,
+      "nombre": "Cheslor Cuthbert",
+      "rol": "Bateador",
+      "pos": "1B",
+      "equipos": [
+        "Tigres"
+      ],
+      "temporadas": 1,
+      "desde": 2023,
+      "hasta": 2023,
+      "pa": 26,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.25,
+      "fwar": 0.0,
+      "war": -0.25,
+      "re24": -4.2,
+      "mejor_temp": {
+        "season": 2023,
+        "war": -0.25
+      },
+      "detalle": [
+        {
+          "season": 2023,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "26 PA",
+          "woba_fip": "0.235 wOBA",
+          "re24": -4.2,
           "war": -0.25
         }
       ]
@@ -99229,6 +99146,52 @@
       ]
     },
     {
+      "player_id": 642696,
+      "nombre": "Carlos Diaz",
+      "rol": "Bateador",
+      "pos": "2B",
+      "equipos": [
+        "Bravos"
+      ],
+      "temporadas": 2,
+      "desde": 2016,
+      "hasta": 2017,
+      "pa": 31,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.26,
+      "fwar": 0.0,
+      "war": -0.26,
+      "re24": -1.5,
+      "mejor_temp": {
+        "season": 2017,
+        "war": -0.07
+      },
+      "detalle": [
+        {
+          "season": 2017,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "25 PA",
+          "woba_fip": "0.251 wOBA",
+          "re24": 0.2,
+          "war": -0.07
+        },
+        {
+          "season": 2016,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "6 PA",
+          "woba_fip": "0.000 wOBA",
+          "re24": -1.6,
+          "war": -0.19
+        }
+      ]
+    },
+    {
       "player_id": 642732,
       "nombre": "Rony Cabrera",
       "rol": "Bateador",
@@ -99723,6 +99686,43 @@
           "vol": "5.2 IP",
           "woba_fip": "9.34 FIP",
           "re24": -1.7,
+          "war": -0.28
+        }
+      ]
+    },
+    {
+      "player_id": 666519,
+      "nombre": "Eddie Hernandez",
+      "rol": "Bateador",
+      "pos": "DH",
+      "equipos": [
+        "Leones"
+      ],
+      "temporadas": 1,
+      "desde": 2018,
+      "hasta": 2018,
+      "pa": 10,
+      "hr": 0,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.28,
+      "fwar": 0.0,
+      "war": -0.28,
+      "re24": -0.5,
+      "mejor_temp": {
+        "season": 2018,
+        "war": -0.28
+      },
+      "detalle": [
+        {
+          "season": 2018,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "10 PA",
+          "woba_fip": "0.080 wOBA",
+          "re24": -0.5,
           "war": -0.28
         }
       ]
@@ -100637,43 +100637,6 @@
       ]
     },
     {
-      "player_id": 516736,
-      "nombre": "Leandro Castro",
-      "rol": "Bateador",
-      "pos": "CF",
-      "equipos": [
-        "Tigres"
-      ],
-      "temporadas": 1,
-      "desde": 2017,
-      "hasta": 2017,
-      "pa": 52,
-      "hr": 0,
-      "sb": 2,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.3,
-      "fwar": 0.0,
-      "war": -0.3,
-      "re24": -5.1,
-      "mejor_temp": {
-        "season": 2017,
-        "war": -0.3
-      },
-      "detalle": [
-        {
-          "season": 2017,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "52 PA",
-          "woba_fip": "0.213 wOBA",
-          "re24": -5.1,
-          "war": -0.3
-        }
-      ]
-    },
-    {
       "player_id": 598724,
       "nombre": "Manuel Boscan",
       "rol": "Bateador",
@@ -100716,43 +100679,6 @@
           "woba_fip": "0.312 wOBA",
           "re24": -4.1,
           "war": -0.18
-        }
-      ]
-    },
-    {
-      "player_id": 622017,
-      "nombre": "Yasiel Balaguert",
-      "rol": "Bateador",
-      "pos": "RF",
-      "equipos": [
-        "Tiburones"
-      ],
-      "temporadas": 1,
-      "desde": 2017,
-      "hasta": 2017,
-      "pa": 24,
-      "hr": 1,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.3,
-      "fwar": 0.0,
-      "war": -0.3,
-      "re24": -3.8,
-      "mejor_temp": {
-        "season": 2017,
-        "war": -0.3
-      },
-      "detalle": [
-        {
-          "season": 2017,
-          "equipo": "Tiburones",
-          "tipo": "Bateo",
-          "vol": "24 PA",
-          "woba_fip": "0.273 wOBA",
-          "re24": -3.8,
-          "war": -0.3
         }
       ]
     },
@@ -101719,6 +101645,156 @@
       ]
     },
     {
+      "player_id": 622017,
+      "nombre": "Yasiel Balaguert",
+      "rol": "Bateador",
+      "pos": "DH",
+      "equipos": [
+        "Tiburones"
+      ],
+      "temporadas": 1,
+      "desde": 2017,
+      "hasta": 2017,
+      "pa": 24,
+      "hr": 1,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.33,
+      "fwar": 0.0,
+      "war": -0.33,
+      "re24": -3.8,
+      "mejor_temp": {
+        "season": 2017,
+        "war": -0.33
+      },
+      "detalle": [
+        {
+          "season": 2017,
+          "equipo": "Tiburones",
+          "tipo": "Bateo",
+          "vol": "24 PA",
+          "woba_fip": "0.273 wOBA",
+          "re24": -3.8,
+          "war": -0.33
+        }
+      ]
+    },
+    {
+      "player_id": 650854,
+      "nombre": "Anthony Jimenez",
+      "rol": "Bateador",
+      "pos": "LF",
+      "equipos": [
+        "Bravos",
+        "Lara",
+        "Leones",
+        "Tigres",
+        "Zulia"
+      ],
+      "temporadas": 9,
+      "desde": 2015,
+      "hasta": 2025,
+      "pa": 627,
+      "hr": 8,
+      "sb": 13,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.34,
+      "fwar": 0.0,
+      "war": -0.34,
+      "re24": -15.0,
+      "mejor_temp": {
+        "season": 2024,
+        "war": 0.4
+      },
+      "detalle": [
+        {
+          "season": 2025,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "31 PA",
+          "woba_fip": "0.203 wOBA",
+          "re24": -5.5,
+          "war": -0.34
+        },
+        {
+          "season": 2024,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "80 PA",
+          "woba_fip": "0.393 wOBA",
+          "re24": 4.0,
+          "war": 0.4
+        },
+        {
+          "season": 2022,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "36 PA",
+          "woba_fip": "0.237 wOBA",
+          "re24": -2.0,
+          "war": -0.25
+        },
+        {
+          "season": 2021,
+          "equipo": "Leones",
+          "tipo": "Bateo",
+          "vol": "139 PA",
+          "woba_fip": "0.324 wOBA",
+          "re24": -6.1,
+          "war": 0.03
+        },
+        {
+          "season": 2020,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "88 PA",
+          "woba_fip": "0.391 wOBA",
+          "re24": 7.9,
+          "war": 0.35
+        },
+        {
+          "season": 2019,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "138 PA",
+          "woba_fip": "0.329 wOBA",
+          "re24": -2.7,
+          "war": -0.02
+        },
+        {
+          "season": 2018,
+          "equipo": "Lara",
+          "tipo": "Bateo",
+          "vol": "71 PA",
+          "woba_fip": "0.220 wOBA",
+          "re24": -8.6,
+          "war": -0.38
+        },
+        {
+          "season": 2016,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "22 PA",
+          "woba_fip": "0.151 wOBA",
+          "re24": -4.0,
+          "war": -0.32
+        },
+        {
+          "season": 2015,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "22 PA",
+          "woba_fip": "0.450 wOBA",
+          "re24": 2.0,
+          "war": 0.19
+        }
+      ]
+    },
+    {
       "player_id": 518169,
       "nombre": "Armando Rodriguez",
       "rol": "Lanzador",
@@ -101752,70 +101828,6 @@
           "woba_fip": "10.29 FIP",
           "re24": -2.2,
           "war": -0.34
-        }
-      ]
-    },
-    {
-      "player_id": 650892,
-      "nombre": "Eleardo Cabrera",
-      "rol": "Bateador",
-      "pos": "RP",
-      "equipos": [
-        "Zulia"
-      ],
-      "temporadas": 4,
-      "desde": 2016,
-      "hasta": 2021,
-      "pa": 162,
-      "hr": 0,
-      "sb": 1,
-      "ip": "32.2",
-      "outs": 98,
-      "k": 24,
-      "owar": 0.07,
-      "fwar": -0.41,
-      "war": -0.34,
-      "re24": -12.3,
-      "mejor_temp": {
-        "season": 2017,
-        "war": 0.11
-      },
-      "detalle": [
-        {
-          "season": 2021,
-          "equipo": "Zulia",
-          "tipo": "Pitcheo (RP)",
-          "vol": "12.1 IP",
-          "woba_fip": "8.90 FIP",
-          "re24": -6.7,
-          "war": -0.24
-        },
-        {
-          "season": 2020,
-          "equipo": "Zulia",
-          "tipo": "Pitcheo (RP)",
-          "vol": "20.1 IP",
-          "woba_fip": "7.55 FIP",
-          "re24": -1.3,
-          "war": -0.17
-        },
-        {
-          "season": 2017,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "78 PA",
-          "woba_fip": "0.313 wOBA",
-          "re24": -3.0,
-          "war": 0.11
-        },
-        {
-          "season": 2016,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "84 PA",
-          "woba_fip": "0.305 wOBA",
-          "re24": -1.3,
-          "war": -0.04
         }
       ]
     },
@@ -102245,6 +102257,43 @@
       ]
     },
     {
+      "player_id": 516736,
+      "nombre": "Leandro Castro",
+      "rol": "Bateador",
+      "pos": "LF",
+      "equipos": [
+        "Tigres"
+      ],
+      "temporadas": 1,
+      "desde": 2017,
+      "hasta": 2017,
+      "pa": 52,
+      "hr": 0,
+      "sb": 2,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.37,
+      "fwar": 0.0,
+      "war": -0.37,
+      "re24": -5.1,
+      "mejor_temp": {
+        "season": 2017,
+        "war": -0.37
+      },
+      "detalle": [
+        {
+          "season": 2017,
+          "equipo": "Tigres",
+          "tipo": "Bateo",
+          "vol": "52 PA",
+          "woba_fip": "0.213 wOBA",
+          "re24": -5.1,
+          "war": -0.37
+        }
+      ]
+    },
+    {
       "player_id": 828353,
       "nombre": "Nate Garkow",
       "rol": "Lanzador",
@@ -102325,119 +102374,6 @@
           "woba_fip": "12.53 FIP",
           "re24": -4.1,
           "war": -0.3
-        }
-      ]
-    },
-    {
-      "player_id": 650854,
-      "nombre": "Anthony Jimenez",
-      "rol": "Bateador",
-      "pos": "LF",
-      "equipos": [
-        "Bravos",
-        "Lara",
-        "Leones",
-        "Tigres",
-        "Zulia"
-      ],
-      "temporadas": 9,
-      "desde": 2015,
-      "hasta": 2025,
-      "pa": 627,
-      "hr": 8,
-      "sb": 13,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.38,
-      "fwar": 0.0,
-      "war": -0.38,
-      "re24": -15.0,
-      "mejor_temp": {
-        "season": 2024,
-        "war": 0.4
-      },
-      "detalle": [
-        {
-          "season": 2025,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "31 PA",
-          "woba_fip": "0.203 wOBA",
-          "re24": -5.5,
-          "war": -0.38
-        },
-        {
-          "season": 2024,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "80 PA",
-          "woba_fip": "0.393 wOBA",
-          "re24": 4.0,
-          "war": 0.4
-        },
-        {
-          "season": 2022,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "36 PA",
-          "woba_fip": "0.237 wOBA",
-          "re24": -2.0,
-          "war": -0.25
-        },
-        {
-          "season": 2021,
-          "equipo": "Leones",
-          "tipo": "Bateo",
-          "vol": "139 PA",
-          "woba_fip": "0.324 wOBA",
-          "re24": -6.1,
-          "war": 0.03
-        },
-        {
-          "season": 2020,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "88 PA",
-          "woba_fip": "0.391 wOBA",
-          "re24": 7.9,
-          "war": 0.35
-        },
-        {
-          "season": 2019,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "138 PA",
-          "woba_fip": "0.329 wOBA",
-          "re24": -2.7,
-          "war": -0.02
-        },
-        {
-          "season": 2018,
-          "equipo": "Lara",
-          "tipo": "Bateo",
-          "vol": "71 PA",
-          "woba_fip": "0.220 wOBA",
-          "re24": -8.6,
-          "war": -0.38
-        },
-        {
-          "season": 2016,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "22 PA",
-          "woba_fip": "0.151 wOBA",
-          "re24": -4.0,
-          "war": -0.32
-        },
-        {
-          "season": 2015,
-          "equipo": "Tigres",
-          "tipo": "Bateo",
-          "vol": "22 PA",
-          "woba_fip": "0.450 wOBA",
-          "re24": 2.0,
-          "war": 0.19
         }
       ]
     },
@@ -102915,6 +102851,70 @@
       ]
     },
     {
+      "player_id": 650892,
+      "nombre": "Eleardo Cabrera",
+      "rol": "Bateador",
+      "pos": "RF",
+      "equipos": [
+        "Zulia"
+      ],
+      "temporadas": 4,
+      "desde": 2016,
+      "hasta": 2021,
+      "pa": 162,
+      "hr": 0,
+      "sb": 1,
+      "ip": "32.2",
+      "outs": 98,
+      "k": 24,
+      "owar": -0.04,
+      "fwar": -0.41,
+      "war": -0.45,
+      "re24": -12.3,
+      "mejor_temp": {
+        "season": 2017,
+        "war": 0.0
+      },
+      "detalle": [
+        {
+          "season": 2021,
+          "equipo": "Zulia",
+          "tipo": "Pitcheo (RP)",
+          "vol": "12.1 IP",
+          "woba_fip": "8.90 FIP",
+          "re24": -6.7,
+          "war": -0.24
+        },
+        {
+          "season": 2020,
+          "equipo": "Zulia",
+          "tipo": "Pitcheo (RP)",
+          "vol": "20.1 IP",
+          "woba_fip": "7.55 FIP",
+          "re24": -1.3,
+          "war": -0.17
+        },
+        {
+          "season": 2017,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "78 PA",
+          "woba_fip": "0.313 wOBA",
+          "re24": -3.0,
+          "war": -0.0
+        },
+        {
+          "season": 2016,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "84 PA",
+          "woba_fip": "0.305 wOBA",
+          "re24": -1.3,
+          "war": -0.04
+        }
+      ]
+    },
+    {
       "player_id": 446001,
       "nombre": "Jonel Pacheco",
       "rol": "Bateador",
@@ -103277,6 +103277,43 @@
       ]
     },
     {
+      "player_id": 430946,
+      "nombre": "Jose Lopez",
+      "rol": "Bateador",
+      "pos": "1B",
+      "equipos": [
+        "Caribes"
+      ],
+      "temporadas": 1,
+      "desde": 2021,
+      "hasta": 2021,
+      "pa": 102,
+      "hr": 2,
+      "sb": 0,
+      "ip": "0.0",
+      "outs": 0,
+      "k": 0,
+      "owar": -0.52,
+      "fwar": 0.0,
+      "war": -0.52,
+      "re24": -1.6,
+      "mejor_temp": {
+        "season": 2021,
+        "war": -0.52
+      },
+      "detalle": [
+        {
+          "season": 2021,
+          "equipo": "Caribes",
+          "tipo": "Bateo",
+          "vol": "102 PA",
+          "woba_fip": "0.271 wOBA",
+          "re24": -1.6,
+          "war": -0.52
+        }
+      ]
+    },
+    {
       "player_id": 674287,
       "nombre": "Frainger Aranguren",
       "rol": "Lanzador",
@@ -103628,43 +103665,6 @@
       ]
     },
     {
-      "player_id": 430946,
-      "nombre": "Jose Lopez",
-      "rol": "Bateador",
-      "pos": "DH",
-      "equipos": [
-        "Caribes"
-      ],
-      "temporadas": 1,
-      "desde": 2021,
-      "hasta": 2021,
-      "pa": 102,
-      "hr": 2,
-      "sb": 0,
-      "ip": "0.0",
-      "outs": 0,
-      "k": 0,
-      "owar": -0.58,
-      "fwar": 0.0,
-      "war": -0.58,
-      "re24": -1.6,
-      "mejor_temp": {
-        "season": 2021,
-        "war": -0.58
-      },
-      "detalle": [
-        {
-          "season": 2021,
-          "equipo": "Caribes",
-          "tipo": "Bateo",
-          "vol": "102 PA",
-          "woba_fip": "0.271 wOBA",
-          "re24": -1.6,
-          "war": -0.58
-        }
-      ]
-    },
-    {
       "player_id": 622482,
       "nombre": "Alberti Chavez",
       "rol": "Bateador",
@@ -103925,6 +103925,117 @@
       ]
     },
     {
+      "player_id": 613546,
+      "nombre": "Angelo Castellano",
+      "rol": "Bateador",
+      "pos": "SS",
+      "equipos": [
+        "Bravos",
+        "Magallanes",
+        "Zulia"
+      ],
+      "temporadas": 8,
+      "desde": 2015,
+      "hasta": 2026,
+      "pa": 693,
+      "hr": 5,
+      "sb": 12,
+      "ip": "1.0",
+      "outs": 3,
+      "k": 0,
+      "owar": -0.6,
+      "fwar": -0.01,
+      "war": -0.61,
+      "re24": -13.2,
+      "mejor_temp": {
+        "season": 2023,
+        "war": 0.61
+      },
+      "detalle": [
+        {
+          "season": 2026,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "32 PA",
+          "woba_fip": "0.140 wOBA",
+          "re24": -4.7,
+          "war": -0.36
+        },
+        {
+          "season": 2025,
+          "equipo": "Zulia",
+          "tipo": "Bateo",
+          "vol": "222 PA",
+          "woba_fip": "0.324 wOBA",
+          "re24": 2.9,
+          "war": 0.13
+        },
+        {
+          "season": 2024,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "41 PA",
+          "woba_fip": "0.370 wOBA",
+          "re24": 3.8,
+          "war": 0.12
+        },
+        {
+          "season": 2024,
+          "equipo": "Magallanes",
+          "tipo": "Pitcheo (RP)",
+          "vol": "1.0 IP",
+          "woba_fip": "9.28 FIP",
+          "re24": -0.4,
+          "war": -0.01
+        },
+        {
+          "season": 2023,
+          "equipo": "Magallanes",
+          "tipo": "Bateo",
+          "vol": "242 PA",
+          "woba_fip": "0.342 wOBA",
+          "re24": -3.7,
+          "war": 0.61
+        },
+        {
+          "season": 2018,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "62 PA",
+          "woba_fip": "0.170 wOBA",
+          "re24": -5.9,
+          "war": -0.73
+        },
+        {
+          "season": 2017,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "39 PA",
+          "woba_fip": "0.171 wOBA",
+          "re24": -4.7,
+          "war": -0.38
+        },
+        {
+          "season": 2016,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "27 PA",
+          "woba_fip": "0.346 wOBA",
+          "re24": 2.6,
+          "war": 0.1
+        },
+        {
+          "season": 2015,
+          "equipo": "Bravos",
+          "tipo": "Bateo",
+          "vol": "28 PA",
+          "woba_fip": "0.238 wOBA",
+          "re24": -3.0,
+          "war": -0.09
+        }
+      ]
+    },
+    {
       "player_id": 553995,
       "nombre": "Yorfrank Lopez",
       "rol": "Lanzador",
@@ -104023,117 +104134,6 @@
           "woba_fip": "0.234 wOBA",
           "re24": -4.2,
           "war": -0.62
-        }
-      ]
-    },
-    {
-      "player_id": 613546,
-      "nombre": "Angelo Castellano",
-      "rol": "Bateador",
-      "pos": "SS",
-      "equipos": [
-        "Bravos",
-        "Magallanes",
-        "Zulia"
-      ],
-      "temporadas": 8,
-      "desde": 2015,
-      "hasta": 2026,
-      "pa": 693,
-      "hr": 5,
-      "sb": 12,
-      "ip": "1.0",
-      "outs": 3,
-      "k": 0,
-      "owar": -0.62,
-      "fwar": -0.01,
-      "war": -0.63,
-      "re24": -13.2,
-      "mejor_temp": {
-        "season": 2023,
-        "war": 0.61
-      },
-      "detalle": [
-        {
-          "season": 2026,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "32 PA",
-          "woba_fip": "0.140 wOBA",
-          "re24": -4.7,
-          "war": -0.36
-        },
-        {
-          "season": 2025,
-          "equipo": "Zulia",
-          "tipo": "Bateo",
-          "vol": "222 PA",
-          "woba_fip": "0.324 wOBA",
-          "re24": 2.9,
-          "war": 0.13
-        },
-        {
-          "season": 2024,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "41 PA",
-          "woba_fip": "0.370 wOBA",
-          "re24": 3.8,
-          "war": 0.12
-        },
-        {
-          "season": 2024,
-          "equipo": "Magallanes",
-          "tipo": "Pitcheo (RP)",
-          "vol": "1.0 IP",
-          "woba_fip": "9.28 FIP",
-          "re24": -0.4,
-          "war": -0.01
-        },
-        {
-          "season": 2023,
-          "equipo": "Magallanes",
-          "tipo": "Bateo",
-          "vol": "242 PA",
-          "woba_fip": "0.342 wOBA",
-          "re24": -3.7,
-          "war": 0.61
-        },
-        {
-          "season": 2018,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "62 PA",
-          "woba_fip": "0.170 wOBA",
-          "re24": -5.9,
-          "war": -0.73
-        },
-        {
-          "season": 2017,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "39 PA",
-          "woba_fip": "0.171 wOBA",
-          "re24": -4.7,
-          "war": -0.38
-        },
-        {
-          "season": 2016,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "27 PA",
-          "woba_fip": "0.346 wOBA",
-          "re24": 2.6,
-          "war": 0.08
-        },
-        {
-          "season": 2015,
-          "equipo": "Bravos",
-          "tipo": "Bateo",
-          "vol": "28 PA",
-          "woba_fip": "0.238 wOBA",
-          "re24": -3.0,
-          "war": -0.09
         }
       ]
     },
@@ -104297,9 +104297,9 @@
       "ip": "0.0",
       "outs": 0,
       "k": 0,
-      "owar": -0.65,
+      "owar": -0.66,
       "fwar": 0.0,
-      "war": -0.65,
+      "war": -0.66,
       "re24": 23.5,
       "mejor_temp": {
         "season": 2023,
@@ -104367,7 +104367,7 @@
           "vol": "10 PA",
           "woba_fip": "0.094 wOBA",
           "re24": -1.4,
-          "war": -0.18
+          "war": -0.19
         },
         {
           "season": 2017,
