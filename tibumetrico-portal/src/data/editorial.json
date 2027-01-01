@@ -250,90 +250,170 @@
     }
   ],
   "principal": {
-    "id": "que-necesita-tiburones-la-guaira-defender-cuarto-puesto-lvbp-2026",
-    "slug": "que-necesita-tiburones-la-guaira-defender-cuarto-puesto-lvbp-2026",
-    "categoria": "PROYECCIONES · LVBP 2026-27",
-    "fecha": "08 Diciembre 2026",
-    "fechaISO": "2026-12-08",
+    "id": "proyecciones-round-robin-lvbp-2026-27",
+    "slug": "proyecciones-round-robin-lvbp-2026-27",
+    "categoria": "INVESTIGACION · LVBP 2026-27",
+    "fecha": "01 Enero 2027",
+    "fechaISO": "2027-01-01",
     "autor": "Ernesto Marquez · Tibumetrico Research",
-    "lectura": "4 min de lectura",
-    "titulo": "¿Qué necesita Tiburones de La Guaira para defender el 4.º puesto en la LVBP?",
-    "seoDescription": "Tiburones de La Guaira ocupa el 4.º lugar de la LVBP (22-21), pero su boleto directo corre peligro. Simulamos 10,000 escenarios para calcular qué necesita para evita",
-    "keywords": "Tiburones de La Guaira, LVBP 2026, clasificacion directa LVBP, numero magico Hector Cordido, simulacion Monte Carlo beisbol, Play-In LVBP, Round Robin LVBP, Tibumetrico",
-    "bajada": "Tiburones hoy ocupa el cuarto lugar de la tabla (22-21), pero el margen es mínimo. Simulamos 10,000 cierres de calendario para medir qué necesita La Guaira para evitar el Play-In.",
+    "lectura": "3 min de lectura",
+    "titulo": "Proyecciones Round Robin LVBP 2026-27: qué dicen 10,000 simulaciones",
+    "seoDescription": "Con 10,000 simulaciones Monte Carlo, así quedan las probabilidades de Final del Round Robin LVBP 2026-27 tras el Draft: CAR 47.1%, LAR 45.5% y LAG 42.6%.",
+    "keywords": "Round Robin LVBP 2026-27, probabilidades final LVBP, simulaciones Monte Carlo beisbol, sabermetria LVBP, Leones del Caracas, Cardenales de Lara, Tiburones de La Guaira, Tibumetrico",
+    "bajada": "Tres equipos separados por apenas 4.5 puntos porcentuales en la carrera por los dos boletos a la Gran Final, más la guía rápida de cómo leemos la sabermetría en Tibumétrico.",
     "datoDestacado": {
-      "cifra": "37.0%",
-      "etiqueta": "Probabilidad de Tiburones de sostener el Top 4 y evitar el Play-In"
+      "cifra": "47.1%",
+      "etiqueta": "Probabilidad de Leones (CAR) de clasificar a la Gran Final tras el Draft, con 8.38 victorias proyectadas"
     },
     "metricaArte": {
-      "valor": "37.0%",
-      "sub": "Probabilidad de Tiburones de sostener el Top 4 y evitar el Play-In",
+      "valor": "47.1%",
+      "sub": "Probabilidad de Leones (CAR) de clasificar a la Gran Final tras el Draft, con 8.38 victorias proyectadas",
       "acento": "navy"
     },
     "contenido": [
       {
         "tipo": "parrafo",
-        "texto": "Llegó diciembre y con él la tradición más puntual de la pelota venezolana: sacar la calculadora. Desde las gradas hasta las mesas de análisis, todos revisan combinaciones y tablas de eliminación, un terreno donde Héctor Cordido ha convertido el seguimiento del número mágico en una referencia obligada cada cierre de temporada."
-      },
-      {
-        "tipo": "parrafo",
-        "texto": "Hoy Tiburones de La Guaira ocupa el cuarto lugar de la tabla con marca de 22-21 (.512), en plena zona de clasificación directa al Round Robin. Sin embargo, el número mágico tradicional asume que todos los partidos valen lo mismo y que todos los rivales tienen la misma fuerza. Con 56 juegos pendientes en el calendario oficial hasta el 28 de diciembre, en Tibumétrico construimos un simulador probabilístico para responder una pregunta concreta: ¿qué necesita realmente La Guaira para defender ese cuarto puesto y no caer al Play-In?"
+        "texto": "Arranca el Round Robin de la LVBP 2026-27 y la conversación tradicional se divide entre cábalas, intuiciones de dogout y narrativas de prensa. En Tibumétrico preferimos medir el escenario con código: ejecutamos 10,000 simulaciones Monte Carlo sobre los 16 juegos de cada club en la postemporada, incorporando las adiciones del Draft oficial. El resultado muestra una pelea cerrada por los dos boletos a la Gran Final."
       },
       {
         "tipo": "subtitulo",
-        "texto": "1. Cómo calculamos la proyección: Power Ranking, Log5 y 10,000 temporadas"
+        "texto": "1. Probabilidades de clasificar a la Gran Final (Post-Draft)"
       },
       {
         "tipo": "parrafo",
-        "texto": "En lugar de proyectar porcentajes lineales sobre el récord acumulado, partimos de la calidad subyacente de los rosters activos. Tomamos el Power Score de cada franquicia —calculado a partir de sus nueve mejores bateadores y ocho mejores lanzadores en 2026— y lo transformamos mediante una curva logística centrada en el promedio de la liga (.500) para obtener la fuerza esperada de cada club."
+        "texto": "Los porcentajes del modelo suman 200% porque avanzan los dos mejores registros del Round Robin. Leones del Caracas (CAR) lidera la proyección con 47.1% de probabilidad de llegar a la Final y 8.38 victorias esperadas. Muy cerca aparecen Cardenales de Lara (LAR) con 45.5% y 8.31 victorias, seguidos por Tiburones de La Guaira (LAG) con 42.6% y 8.15 triunfos proyectados."
       },
       {
         "tipo": "parrafo",
-        "texto": "Con esa fuerza base aplicamos la fórmula Log5 partido a partido sobre los 56 encuentros reales que restan en el calendario oficial de MLB, sumando un ajuste de ventaja de localía de +3.5 puntos porcentuales. Luego ejecutamos 10,000 simulaciones completas del cierre de ronda regular para registrar cuántas veces cada equipo termina entre los cuatro primeros, en zona de Play-In (5.º y 6.º) o eliminado (7.º y 8.º)."
+        "texto": "Más atrás, pero plenamente en carrera dentro de un torneo corto de apenas 16 encuentros, se ubican Águilas del Zulia (ZUL) con 35.2% y 7.77 victorias proyectadas, y Tigres de Aragua (TIG) con 29.6% y 7.40 victorias estimadas. En términos prácticos, entre el primero y el tercero hay menos de un tercio de victoria de diferencia proyectada: una sola serie favorable en enero puede voltear por completo el orden de la tabla."
       },
       {
         "tipo": "cita",
-        "texto": "«Hoy La Guaira tiene el cuarto boleto en sus manos, pero la simulación Monte Carlo advierte que jugar para .500 no alcanzará para sostenerlo.»"
+        "texto": "«En un Round Robin de 16 juegos, 47.1% no es una garantía: significa que incluso el favorito del modelo se queda fuera de la Final en más de la mitad de los escenarios simulados.»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "2. El panorama de los ocho equipos: presión desde abajo sobre el cuarto lugar"
+        "texto": "2. Cómo funciona el motor detrás de Tibumétrico"
       },
       {
         "tipo": "parrafo",
-        "texto": "Al promediar los 10,000 escenarios, la tabla proyectada muestra por qué el puesto actual de Tiburones está bajo amenaza. En la cima, Leones del Caracas (25-16, proyección 32.6-23.4 y 97.3% de Top 4) y Tigres de Aragua (24-17, proyección 30.8-25.2 y 87.0%) marchan firmes. Detrás aparece el principal factor de presión: Navegantes del Magallanes, hoy quinto con marca de 21-21, posee el mejor Power Score del circuito (72.2) y el calendario más accesible (SoS de 0.481), proyectando un cierre de 30.0-26.0 que lo catapulta al Top 4 en el 78.9% de los escenarios."
+        "texto": "En lugar de predecir un único resultado fijo, una simulación de Monte Carlo modela miles de futuros posibles combinando la fuerza estimada de cada roster y el calendario pendiente. Cada escenario asigna probabilidades de victoria juego a juego, actualiza la tabla al final de los 16 compromisos y cuenta en cuántas de las 10,000 corridas cada franquicia termina entre los dos primeros lugares."
       },
       {
         "tipo": "parrafo",
-        "texto": "En el sótano, Águilas del Zulia (18-26, 90.1% de eliminación) y Bravos de Margarita (16-27, 95.2% de eliminación) quedan prácticamente fuera de carrera. Así, el último boleto directo se disputa en apenas 1.8 juegos proyectados entre Cardenales de Lara (hoy 3.º con 23-19, proyección 29.4-26.6 y 67.8% Top 4), Tiburones de La Guaira (hoy 4.º con 22-21, proyección 28.0-28.0 y 37.0% Top 4) y Caribes de Anzoátegui (hoy 6.º con 19-21, proyección 27.6-28.4 y 31.5% Top 4)."
+        "texto": "Todo el pipeline corre sobre Python y DuckDB, una base de datos columnar diseñada para consultas analíticas rápidas. Esa arquitectura nos permite auditar splits, actualizar el impacto de cada refuerzo del Draft y recalcular proyecciones sin depender de hojas de cálculo lentas ni de apreciaciones subjetivas."
       },
       {
         "tipo": "subtitulo",
-        "texto": "3. La ruta de Tiburones: avanzar es casi seguro, defender el Top 4 exige ritmo de .615"
+        "texto": "3. Guía rápida: las tres métricas que más verás en enero"
       },
       {
         "tipo": "parrafo",
-        "texto": "Para La Guaira el diagnóstico tiene dos caras. Si sumamos clasificación directa (37.0%) y serie de comodín (58.2%), Tiburones avanza a la siguiente fase en el 95.2% de las simulaciones. Quedar eliminado ocurre en menos de cinco de cada cien escenarios (4.8%)."
+        "texto": "Si llegaste aquí desde nuestros videos o hilos con la palabra DATOS, estas son las tres herramientas esenciales para leer los reportes del mes. La primera es wRC+ (Weighted Runs Created Plus), que evalúa cuánto produce un bateador ajustando por estadio y entorno de la liga: 100 representa exactamente el promedio, 125 equivale a un 25% por encima y 85 a un 15% por debajo."
       },
       {
         "tipo": "parrafo",
-        "texto": "El reto real es evitar que Magallanes lo desplace y esquivar la trampa de dos juegos del Play-In. A Tiburones le restan 13 compromisos con una dificultad de calendario neutra (SoS de 0.505). Si juega para .500 (6-7 o 7-6) y cierra alrededor de 28 o 29 victorias, en el 58.2% de los casos cede el cuarto lugar ante el empuje de Navegantes y Cardenales (29.4 victorias proyectadas), quedando además bajo el acoso de unos Caribes que tienen 16 juegos pendientes —tres más que La Guaira— y un calendario más benigno (SoS de 0.481). Para cruzar las 30 victorias y blindar su clasificación directa sin depender de combinaciones, Tiburones necesita ganar al menos 8 de sus últimos 13 juegos (ritmo de .615)."
+        "texto": "La segunda es RE24 (Run Expectancy 24), que mide el valor real de cada jugada según los 24 estados posibles de corredores y outs. Con corredor en primera y cero outs, un equipo anota en promedio 0.831 carreras hasta el cierre del inning; un toque de sacrificio que lo avanza a segunda con un out reduce esa expectativa a 0.644 carreras, regalando 0.187 carreras en el proceso. La tercera es FIP, que aísla la responsabilidad del lanzador enfocándose únicamente en ponches, boletos, golpeados y cuadrangulares."
       },
       {
         "tipo": "cita",
-        "texto": "«Tiburones tiene un 95.2% de probabilidad de seguir jugando en enero, pero jugar para .500 en diciembre lo saca del Top 4 casi seis de cada diez veces.»"
+        "texto": "«La sabermetría no busca reemplazar la emoción del béisbol invernal, sino quitar el ruido de las narrativas para ver con claridad qué decisiones realmente aumentan las probabilidades de ganar.»"
       },
       {
         "tipo": "subtitulo",
-        "texto": "4. Qué vigilar en las próximas dos semanas"
+        "texto": "4. Qué vigilar en el arranque del Round Robin"
       },
       {
         "tipo": "parrafo",
-        "texto": "Con menos de tres semanas en el calendario regular, cada serie directa frente a Cardenales, Magallanes y Caribes vale doble en la tabla de probabilidades. Si La Guaira logra sostener su racha reciente y cierra diciembre con marca de 8-5 o mejor, defenderá con éxito su cuarta casilla; de lo contrario, el Estadio Universitario volverá a vivir la tensión del comodín antes del Round Robin."
+        "texto": "Con Caracas, Lara y La Guaira separados por apenas 4.5 puntos porcentuales en la proyección inicial, el margen de error será mínimo. Cada entrada de bullpen, cada decisión táctica con corredores en base y cada ajuste en la rotación pesará el doble que en la ronda regular. A lo largo de enero seguiremos actualizando estos números y auditando a los protagonistas directamente con datos verificados en Tibumétrico."
       }
     ]
   },
   "destacados": [
+    {
+      "id": "que-necesita-tiburones-la-guaira-defender-cuarto-puesto-lvbp-2026",
+      "slug": "que-necesita-tiburones-la-guaira-defender-cuarto-puesto-lvbp-2026",
+      "categoria": "PROYECCIONES · LVBP 2026-27",
+      "fecha": "08 Diciembre 2026",
+      "fechaISO": "2026-12-08",
+      "autor": "Ernesto Marquez · Tibumetrico Research",
+      "lectura": "4 min de lectura",
+      "titulo": "¿Qué necesita Tiburones de La Guaira para defender el 4.º puesto en la LVBP?",
+      "seoDescription": "Tiburones de La Guaira ocupa el 4.º lugar de la LVBP (22-21), pero su boleto directo corre peligro. Simulamos 10,000 escenarios para calcular qué necesita para evita",
+      "keywords": "Tiburones de La Guaira, LVBP 2026, clasificacion directa LVBP, numero magico Hector Cordido, simulacion Monte Carlo beisbol, Play-In LVBP, Round Robin LVBP, Tibumetrico",
+      "bajada": "Tiburones hoy ocupa el cuarto lugar de la tabla (22-21), pero el margen es mínimo. Simulamos 10,000 cierres de calendario para medir qué necesita La Guaira para evitar el Play-In.",
+      "datoDestacado": {
+        "cifra": "37.0%",
+        "etiqueta": "Probabilidad de Tiburones de sostener el Top 4 y evitar el Play-In"
+      },
+      "metricaArte": {
+        "valor": "37.0%",
+        "sub": "Probabilidad de Tiburones de sostener el Top 4 y evitar el Play-In",
+        "acento": "navy"
+      },
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "texto": "Llegó diciembre y con él la tradición más puntual de la pelota venezolana: sacar la calculadora. Desde las gradas hasta las mesas de análisis, todos revisan combinaciones y tablas de eliminación, un terreno donde Héctor Cordido ha convertido el seguimiento del número mágico en una referencia obligada cada cierre de temporada."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hoy Tiburones de La Guaira ocupa el cuarto lugar de la tabla con marca de 22-21 (.512), en plena zona de clasificación directa al Round Robin. Sin embargo, el número mágico tradicional asume que todos los partidos valen lo mismo y que todos los rivales tienen la misma fuerza. Con 56 juegos pendientes en el calendario oficial hasta el 28 de diciembre, en Tibumétrico construimos un simulador probabilístico para responder una pregunta concreta: ¿qué necesita realmente La Guaira para defender ese cuarto puesto y no caer al Play-In?"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1. Cómo calculamos la proyección: Power Ranking, Log5 y 10,000 temporadas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En lugar de proyectar porcentajes lineales sobre el récord acumulado, partimos de la calidad subyacente de los rosters activos. Tomamos el Power Score de cada franquicia —calculado a partir de sus nueve mejores bateadores y ocho mejores lanzadores en 2026— y lo transformamos mediante una curva logística centrada en el promedio de la liga (.500) para obtener la fuerza esperada de cada club."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con esa fuerza base aplicamos la fórmula Log5 partido a partido sobre los 56 encuentros reales que restan en el calendario oficial de MLB, sumando un ajuste de ventaja de localía de +3.5 puntos porcentuales. Luego ejecutamos 10,000 simulaciones completas del cierre de ronda regular para registrar cuántas veces cada equipo termina entre los cuatro primeros, en zona de Play-In (5.º y 6.º) o eliminado (7.º y 8.º)."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«Hoy La Guaira tiene el cuarto boleto en sus manos, pero la simulación Monte Carlo advierte que jugar para .500 no alcanzará para sostenerlo.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2. El panorama de los ocho equipos: presión desde abajo sobre el cuarto lugar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al promediar los 10,000 escenarios, la tabla proyectada muestra por qué el puesto actual de Tiburones está bajo amenaza. En la cima, Leones del Caracas (25-16, proyección 32.6-23.4 y 97.3% de Top 4) y Tigres de Aragua (24-17, proyección 30.8-25.2 y 87.0%) marchan firmes. Detrás aparece el principal factor de presión: Navegantes del Magallanes, hoy quinto con marca de 21-21, posee el mejor Power Score del circuito (72.2) y el calendario más accesible (SoS de 0.481), proyectando un cierre de 30.0-26.0 que lo catapulta al Top 4 en el 78.9% de los escenarios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el sótano, Águilas del Zulia (18-26, 90.1% de eliminación) y Bravos de Margarita (16-27, 95.2% de eliminación) quedan prácticamente fuera de carrera. Así, el último boleto directo se disputa en apenas 1.8 juegos proyectados entre Cardenales de Lara (hoy 3.º con 23-19, proyección 29.4-26.6 y 67.8% Top 4), Tiburones de La Guaira (hoy 4.º con 22-21, proyección 28.0-28.0 y 37.0% Top 4) y Caribes de Anzoátegui (hoy 6.º con 19-21, proyección 27.6-28.4 y 31.5% Top 4)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3. La ruta de Tiburones: avanzar es casi seguro, defender el Top 4 exige ritmo de .615"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para La Guaira el diagnóstico tiene dos caras. Si sumamos clasificación directa (37.0%) y serie de comodín (58.2%), Tiburones avanza a la siguiente fase en el 95.2% de las simulaciones. Quedar eliminado ocurre en menos de cinco de cada cien escenarios (4.8%)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El reto real es evitar que Magallanes lo desplace y esquivar la trampa de dos juegos del Play-In. A Tiburones le restan 13 compromisos con una dificultad de calendario neutra (SoS de 0.505). Si juega para .500 (6-7 o 7-6) y cierra alrededor de 28 o 29 victorias, en el 58.2% de los casos cede el cuarto lugar ante el empuje de Navegantes y Cardenales (29.4 victorias proyectadas), quedando además bajo el acoso de unos Caribes que tienen 16 juegos pendientes —tres más que La Guaira— y un calendario más benigno (SoS de 0.481). Para cruzar las 30 victorias y blindar su clasificación directa sin depender de combinaciones, Tiburones necesita ganar al menos 8 de sus últimos 13 juegos (ritmo de .615)."
+        },
+        {
+          "tipo": "cita",
+          "texto": "«Tiburones tiene un 95.2% de probabilidad de seguir jugando en enero, pero jugar para .500 en diciembre lo saca del Top 4 casi seis de cada diez veces.»"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4. Qué vigilar en las próximas dos semanas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con menos de tres semanas en el calendario regular, cada serie directa frente a Cardenales, Magallanes y Caribes vale doble en la tabla de probabilidades. Si La Guaira logra sostener su racha reciente y cierra diciembre con marca de 8-5 o mejor, defenderá con éxito su cuarta casilla; de lo contrario, el Estadio Universitario volverá a vivir la tensión del comodín antes del Round Robin."
+        }
+      ]
+    },
     {
       "id": "juegos-sin-boletos-paciencia-tiburones-la-guaira-cafecito-lvbp-2026",
       "slug": "juegos-sin-boletos-paciencia-tiburones-la-guaira-cafecito-lvbp-2026",
