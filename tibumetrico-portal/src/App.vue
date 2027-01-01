@@ -1,5 +1,6 @@
 <script setup>
 import PublicarView from './components/PublicarView.vue'
+import SistemaView from './components/SistemaView.vue'
 import { ref, computed, onMounted } from 'vue'
 import {
   ARTICULOS_FIJADOS,
@@ -44,6 +45,10 @@ function actualizarMetaSeo() {
     title = 'Organizaciones LVBP 365 Días · Reservas, MLB, MiLB y LMBP · TIBUMÉTRICO'
     desc = 'Seguimiento completo de las 8 franquicias de la LVBP los 365 días del año: reservas criollas, actividad en MLB, Ligas Menores y Liga Mayor (LMBP).'
     path = '/organizaciones'
+  } else if (vistaActiva.value === 'sistema') {
+    title = 'Blueprint técnico: Pipeline de béisbol con Python y DuckDB · TIBUMÉTRICO'
+    desc = 'Descarga el Blueprint técnico de 5 páginas: la arquitectura real que usamos en Tibumétrico para procesar, validar y despachar reportes automáticos.'
+    path = '/sistema'
   }
 
   const canonicalUrl = `${base}${path}`
@@ -89,6 +94,9 @@ function sincronizarDesdeUrl() {
     articuloAbierto.value = null
   } else if (path === '/publicar') {
     vistaActiva.value = 'publicar'
+    articuloAbierto.value = null
+  } else if (path === '/sistema') {
+    vistaActiva.value = 'sistema'
     articuloAbierto.value = null
   } else if (path === '/caribe') {
     vistaActiva.value = 'caribe'
@@ -644,7 +652,8 @@ function headshotUrl(pid) {
 </script>
 
 <template>
-  <div class="min-h-screen bg-[#F4F4F2] text-[#18181B] flex flex-col" style="font-family: 'Inter', sans-serif">
+  <SistemaView v-if="vistaActiva === 'sistema'" @volver="cambiarVista('editorial')" />
+  <div v-else class="min-h-screen bg-[#F4F4F2] text-[#18181B] flex flex-col" style="font-family: 'Inter', sans-serif">
     <!-- CABECERA EDITORIAL MINIMALISTA -->
     <header class="border-b border-[#D4D4D8] bg-[#F4F4F2]/95 backdrop-blur sticky top-0 z-30">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-4">

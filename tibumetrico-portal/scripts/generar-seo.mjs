@@ -212,6 +212,14 @@ escribirPagina('organizaciones', {
   imageUrl: defaultOgUrl,
 })
 
+escribirPagina('sistema', {
+  title: 'Blueprint técnico: Pipeline de béisbol con Python y DuckDB · TIBUMÉTRICO',
+  description:
+    'La arquitectura real que usamos en Tibumétrico para procesar, validar y despachar reportes automáticos. Descarga el PDF técnico de 5 páginas.',
+  canonical: `${SITE_URL}/sistema`,
+  imageUrl: defaultOgUrl,
+})
+
 // 2. Una pagina pre-renderizada y una tarjeta PNG por cada articulo (/articulo/<slug>)
 const urlsSitemap = [
   { loc: `${SITE_URL}/`, priority: '1.0', changefreq: 'daily' },
@@ -219,6 +227,7 @@ const urlsSitemap = [
   { loc: `${SITE_URL}/caribe`, priority: '0.9', changefreq: 'daily' },
   { loc: `${SITE_URL}/historico`, priority: '0.85', changefreq: 'daily' },
   { loc: `${SITE_URL}/organizaciones`, priority: '0.85', changefreq: 'daily' },
+  { loc: `${SITE_URL}/sistema`, priority: '0.8', changefreq: 'monthly' },
 ]
 
 for (const art of TODOS_LOS_ARTICULOS) {

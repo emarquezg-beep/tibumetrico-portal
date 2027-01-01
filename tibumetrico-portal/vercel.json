@@ -7,6 +7,7 @@
     { "source": "/historico", "destination": "/historico/index.html" },
     { "source": "/publicar", "destination": "/publicar/index.html" },
     { "source": "/organizaciones", "destination": "/organizaciones/index.html" },
+    { "source": "/sistema", "destination": "/sistema/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
